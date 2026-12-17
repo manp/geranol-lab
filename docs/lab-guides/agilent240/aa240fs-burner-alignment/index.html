@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تنظیم زاویه و راستای مشعل/شعله در Agilent 240FS AA</title>
+<style>
+  body{font-family:Tahoma,Verdana,sans-serif;background:#f4f6f8;color:#17202a;margin:0;line-height:1.9}
+  header{background:#12355b;color:#fff;padding:26px 16px;text-align:center}
+  header h1{margin:0 0 6px;font-size:22px} header p{margin:0;opacity:.93;font-size:14px}
+  main{max-width:920px;margin:0 auto;padding:18px 14px 44px}
+  .warn{background:#fdecea;border:1px solid #e57373;border-radius:10px;padding:12px 16px;margin:16px 0;font-size:14px}
+  .info{background:#e8f3ff;border:1px solid #7fb2e5;border-radius:10px;padding:12px 16px;margin:16px 0;font-size:15px}
+  section{background:#fff;border:1px solid #dde3ea;border-radius:12px;padding:18px;margin:18px 0}
+  h2{margin:0 0 10px;font-size:18px;color:#12355b}
+  h2 .n{background:#12355b;color:#fff;border-radius:50%;display:inline-block;width:30px;height:30px;line-height:30px;text-align:center;margin-left:8px;font-size:15px}
+  figure{margin:14px 0;text-align:center}
+  figure img{max-width:100%;height:auto;border:1px solid #c9d2dd;border-radius:8px;background:#fff}
+  figcaption{font-size:13px;color:#52606d;margin-top:8px}
+  .row{display:flex;gap:16px;flex-wrap:wrap}.row figure{flex:1 1 320px}
+  ul,ol{margin:6px 0;padding-right:22px}
+  code,.ltr{direction:ltr;unicode-bidi:embed;font-family:Consolas,monospace;background:#eef2f7;padding:1px 6px;border-radius:5px}
+  table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d5dde6;padding:8px 10px;text-align:right} th{background:#e3ecf5}
+  footer{font-size:12.5px;color:#66788a;text-align:center;padding:0 16px 30px}
+  @media(max-width:640px){header h1{font-size:18px}section{padding:14px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>تنظیم زاویه شعله و راستای مشعل در Agilent 240FS AA</h1>
+  <p>زاویه شعله = زاویه چرخش سر مشعل (Burner Rotation) نسبت به مسیر نور؛ شعله خم نمی‌شود، خود مشعل می‌چرخد</p>
+</header>
+<main>
+
+<div class="info">
+  راستای مشعل سه درجه آزادی دارد: <b>۱) زاویه/چرخش (Rotational)</b> با دسته چرخش روی خود مشعل، <b>۲) ارتفاع (Vertical)</b> با ولوم ارتفاع Burner Adjuster یا عدد Burner Height در نرم‌افزار، و <b>۳) موقعیت افقی (Horizontal)</b> با ولوم افقی Burner Adjuster. هدف نهایی در هر سه: شیار مشعل دقیقاً موازی مسیر نور باشد و بیشترین Absorbance با کمترین Gain/Noise به دست بیاید.
+</div>
+
+<section>
+  <h2><span class="n">۱</span>کدام قطعه را برای «زاویه» تکان می‌دهیم؟</h2>
+  <div class="row">
+    <figure>
+      <img src="img/burner-top-centre-crop.png" alt="محفظه نمونه و محل Spray Chamber از روبه‌رو">
+      <figcaption>محفظه نمونه از روبه‌رو: مشعل روی Spray Chamber، پشت/بالای قاب خاکستری قرار دارد.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/fig4-burner-disassembled.png" alt="مجموعه مشعل بازشده و دسته چرخش آن">
+      <figcaption>شکل ۴ دفترچه: مجموعه مشعل بازشده (سمت راست تصویر)؛ دسته مشکی کنار بدنه مشعل همان دسته چرخش (Rotation Handle) است.</figcaption>
+    </figure>
+  </div>
+  <ul>
+    <li><b>دسته چرخش (Rotation Handle)</b> روی خود سر مشعل است — نه ولوم‌های پنل جلو. دو شاخه/انتهای دسته را با دست <b>به هم فشار دهید</b> تا دسته به مشعل قفل شود، بعد دسته را <b>کم‌کم چپ و راست</b> حرکت دهید؛ مشعل حول محور گردنش می‌چرخد. در پایان دست را رها کنید تا دسته آزاد شود.</li>
+    <li>این چرخش روی مشعل Mark 7 تا ۳۶۰ درجه ممکن است و <b>با شعله روشن</b> هم انجام می‌شود، بدون برداشتن کاورها — ولی فقط دسته را بگیرید؛ هرگز بدنه داغ مشعل یا شیار (Slot) بالای آن را لمس نکنید.</li>
+    <li>حرکت‌ها را <b>خیلی کم</b> انجام دهید (چند درجه، چند درجه) و بعد از هر حرکت نتیجه را روی سیگنال ببینید؛ چرخش زیاد یعنی خارج‌شدن کامل شیار از مسیر نور و افت شدید حساسیت.</li>
+  </ul>
+  <div class="warn">
+    ⚠️ «زاویه شعله» با «کج‌سوختن/یک‌طرفه‌سوختن شعله» فرق دارد: اگر شعله واقعاً به یک سمت خم شده، یک طرفش بلندتر است یا از یک سر شیار نمی‌سوزد، مشکل از زاویه نیست — معمولاً شیار مشعل کثیف/مسدود است، مشعل کامل جا ننشسته یا فشار گازها نامتناسب‌اند. شعله را خاموش کنید و آن موارد را بررسی کنید؛ با دست زدن به زاویه درست نمی‌شود.
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">۲</span>تنظیم دقیق با کارت هم‌راستایی (روش استاندارد، شعله خاموش)</h2>
+  <ol>
+    <li>شعله خاموش و مشعل خنک باشد؛ لامپ کاتد خالی (HCL) حدود ۱۰–۱۵ دقیقه گرم شده باشد و چیزی در مسیر نور نباشد.</li>
+    <li>کارت Burner Alignment/Cleaning را <b>در وسط شیار مشعل</b> بگذارید؛ خط عمودی روی کارت باید عمود بر شیار باشد و نقطه/ناحیه هدف (Target Area) کارت مسیر نور را نشان می‌دهد.</li>
+    <li>با فشار دادن دو شاخه دسته چرخش، مشعل را بچرخانید تا شیار موازی مسیر نور شود؛ با ولوم‌های Burner Adjuster موقعیت <b>افقی و عمودی</b> را طوری تنظیم کنید که نور در ناحیه هدف کارت بیفتد.</li>
+    <li>کارت را به <b>هر دو سر شیار</b> هم ببرید و چک کنید: نور باید در تمام طول شیار داخل ناحیه هدف بماند. اگر یک سر داخل و سر دیگر بیرون است، هنوز زاویه (چرخش) درست نیست.</li>
+    <li>بعد از این راستای اولیه، شعله را روشن کنید و با روش بخش بعد ریزتنظیم کنید.</li>
+  </ol>
+  <div class="info">کارت ندارید؟ اشکالی ندارد — روش بخش ۳ با خود سیگنال نرم‌افزار هم راستا را پیدا می‌کند؛ کارت فقط سریع‌ترین راه چک چشمی است.</div>
+</section>
+
+<section>
+  <h2><span class="n">۳</span>ریزتنظیم با شعله روشن و SpectrAA Optimize</h2>
+  <figure>
+    <img src="img/spectraa-optimize-signal.png" alt="پنجره Flame Optimization در SpectrAA">
+    <figcaption>پنجره Flame Optimization در SpectrAA: دکمه Optimize Signal، نوار سیگنال و فیلد Burner Height سمت راست تصویر دیده می‌شود.</figcaption>
+  </figure>
+  <ol>
+    <li>در نرم‌افزار: منوی <b>Instrument ← Optimize</b> و گزینه <b>Signal</b> (در پنجره Flame Optimization دکمه Optimize Signal). ابتدا لامپ (Optimize Lamps، نوار سبز) را مثل قبل روی بیشترین سیگنال و کمترین Gain تنظیم کنید.</li>
+    <li>اول <b>بلنک (آب مقطر/محلول بلنک)</b> را مکش کنید و Instrument Zero بگیرید (در SpectrAA: کلیدهای Alt+Read).</li>
+    <li>بعد یک <b>استاندارد</b> مکش کنید که Absorbance حدود <b>0.2 تا 0.8</b> بدهد (برای شروع سریع، مثلاً Cu حدود 5 mg/L مناسب است).</li>
+    <li>به‌ترتیب و با حرکت‌های <b>کوچک و رفت‌وبرگشتی</b> این سه را تنظیم کنید و نوار سیگنال/عدد Absorbance را نگاه کنید:
+      <ul>
+        <li><b>زاویه:</b> دو شاخه دسته چرخش مشعل را فشار دهید و کم‌کم چپ/راست بچرخانید ← نقطه بیشینه Absorbance.</li>
+        <li><b>افقی:</b> ولوم Horizontal روی Burner Adjuster را کم‌کم بچرخانید ← بیشینه Absorbance.</li>
+        <li><b>ارتفاع:</b> ولوم Height را بچرخانید — در مدل‌های خودکار ارتفاع از فیلد <span class="ltr">Burner Height</span> همین پنجره Optimize هم قابل تغییر است — تا بیشینه Absorbance؛ مشعل باید <b>زیر مسیر نور</b> بماند و پرتو را مسدود نکند.</li>
+      </ul>
+    </li>
+    <li>بین هر تنظیم یک‌بار بلنک و یک‌بار استاندارد را اندازه بگیرید؛ وقتی Absorbance خالص (استاندارد منهای بلنک) دیگر با حرکت‌های کوچک بیشتر نشد، راستا درست است. معمولاً همین موقعیت برای همه آنالیزهای بعدی همان روز قابل استفاده است.</li>
+    <li>در پایان (اختیاری) با پیچ تنظیم Impact Bead هم حول نقطه بیشینه Absorbance ریزتنظیم کنید.</li>
+  </ol>
+</section>
+
+<section>
+  <h2><span class="n">۴</span>از کجا بفهمیم زاویه درست شد؟</h2>
+  <table>
+    <tr><th>نشانه</th><th>معنی</th></tr>
+    <tr><td>شعله از روبه‌رو به‌صورت یک صفحه بلند و یکنواخت در تمام طول شیار دیده می‌شود</td><td>شیار موازی مسیر نور است ✔</td></tr>
+    <tr><td>شعله باریک/کوتاه دیده می‌شود یا فقط وسطش در مسیر نور است</td><td>مشعل چرخیده است؛ با دسته چرخش چند درجه اصلاح کنید</td></tr>
+    <tr><td>با چرخش کوچک، Absorbance استاندارد واضحاً بالا می‌رود</td><td>به زاویه درست نزدیک شده‌اید؛ همان حوالی ریزتنظیم کنید</td></tr>
+    <tr><td>Absorbance بالا ولی Gain بالا و نویز زیاد است</td><td>احتمالاً ارتفاع زیاد است و مشعل پرتو را می‌بندد؛ ارتفاع را کم کنید</td></tr>
+    <tr><td>شعله یک‌طرفه/کج می‌سوزد یا از یک سر شیار قطع است</td><td>مشکل زاویه نیست: شیار را (شعله خاموش و سرد) تمیز کنید، جا نشستن مشعل و O-ring را چک کنید</td></tr>
+  </table>
+  <div class="warn">بعد از هر بار برداشتن و جا زدن مشعل (مثلاً برای پر کردن تله)، راستا کمی به‌هم می‌خورد؛ پس از جاگذاری، بخش ۲ یا دست‌کم بخش ۳ را تکرار کنید.</div>
+</section>
+
+<section>
+  <h2><span class="n">۵</span>ویدیوی یوتیوب (رسمی Agilent)</h2>
+  <p><b>Atomic Absorption (AAS) Troubleshooting and Maintenance Part 2: Flame Atomic Absorption</b> — کانال رسمی <span class="ltr">Agilent Technologies</span>، مدت ۱۲:۵۵ دقیقه:</p>
+  <p style="text-align:center;margin:16px 0">
+    <a href="https://www.youtube.com/watch?v=cP5cDmYbnTc" target="_blank" rel="noopener" style="display:inline-block;background:#c00;color:#fff;text-decoration:none;font-weight:bold;padding:12px 22px;border-radius:10px">▶ تماشای ویدیو در یوتیوب</a>
+  </p>
+  <ul>
+    <li>موضوع ویدیو: بازکردن، تمیزکردن و بستن دوبارهٔ <b>مشعل (Burner)</b>، محفظه اسپری، نبولایزر، شیلد شعله، <b>تله مایع (Liquid Trap)</b> و لولهٔ تخلیه — با اجرای Eric Vanclay از Agilent. برای مرحلهٔ «برداشتن و جا زدن مشعل» و تمیزکاری دقیقاً به کارتان می‌آید.</li>
+    <li>این ویدیو در توضیحات رسمی‌اش فصل جدا و اختصاصی برای «فشار دادن دستهٔ چرخش و تنظیم زاویه» معرفی نمی‌کند؛ پس برای خودِ زاویه/راستاسازی، بخش‌های ۱ تا ۳ همین صفحه را دنبال کنید و با چشم و سیگنال نرم‌افزار چک کنید.</li>
+    <li>ویدیوی اختصاصی برداشتن/گذاشتن مشعل در راهنمای داخلی نرم‌افزار هم هست: در SpectrAA کلید <b>F1</b> ← بخش Maintenance مربوط به Burner.</li>
+    <li>زیرنویس فارسی خودکار یوتیوب را فعال کنید (تنظیمات ویدیو ← زیرنویس ← ترجمه خودکار ← فارسی)؛ ممکن است ترجمهٔ خودکار در بعضی اصطلاحات دقیق نباشد.</li>
+  </ul>
+</section>
+
+</main>
+<footer>
+  منبع: راهنمای کاربر Agilent سری 240/280 (نمای جلو: Burner adjustment handles و Burner height adjustment)، دستورالعمل Agilent Mark 7 Burner (چرخش ۳۶۰ درجه با دسته، حتی با شعله روشن)، روش Align the Burner و Optimize the Flame Signal در راهنمای Agilent AA، و SOP عملیاتی Varian AA240FS. تصاویر مشعل و پنجره Optimize از دفترچه 240/280 و اسکرین‌شات SpectrAA هستند.
+  این صفحه آموزشی است؛ اولویت با دفترچه همان دستگاه، SpectrAA Help (F1) و ایمنی آزمایشگاه شماست.
+</footer>
+</body>
+</html>

@@ -1,0 +1,57 @@
+Contents 
+4 
+Agilent 240/280 Series AA (including Zeeman) 
+What to do in the Event of a Flashback 
+25 
+Resuming Operation after a Flashback 
+25 
+Furnace and Zeeman operation 
+26 
+Gases 
+26 
+Heat hazards 
+26 
+Vapors and fumes 
+26 
+UV radiation 
+26 
+Magnetic field (Zeeman only) 
+26 
+2 
+Introduction 
+27 
+Instrument Overview 
+28 
+Flame instruments front view 
+28 
+Flame instruments back view 
+29 
+Furnace (Zeeman) instruments front view 
+30 
+Furnace (Zeeman) instrument back view 
+31 
+Furnace (D2) instruments front view (240FS with GTA 120 accessory 
+fitted) 
+32 
+Furnace (D2) instruments back view (240FS with GTA 120 accessory 
+fitted) 
+33 
+Installation requirements 
+33 
+Electrical Connections 
+34 
+Gas supplies 
+36 
+3 
+Installation 
+37 
+PC requirements 
+37 
+Installation procedure overview 
+38 
+GPIB communications 
+38 
+Installing the USB-GPIB converter 
+38 
+Connecting and configuring an Agilent AA spectrometer Duo system 
+39 

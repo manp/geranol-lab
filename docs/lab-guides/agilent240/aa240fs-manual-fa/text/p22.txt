@@ -1,0 +1,40 @@
+Safety Practices and Hazards 
+22 
+Agilent 240/280 Series AA (including Zeeman) 
+Do not use perchloric acid unless it is absolutely essential for sample preparation. 
+If perchloric acid must be used, it may be possible to reduce the risk of explosion 
+by taking the following measures: 
+ 
+Use an air-acetylene flame instead of a nitrous oxide-acetylene flame. 
+ 
+Reduce the concentration of perchloric acid and metal in all analytical 
+solutions to the lowest practicable level. The concentration of perchloric acid 
+should be reduced in the digestion stage and further reduced by extending the 
+fuming stage. 
+ 
+Aspirate all solutions for the shortest practicable period. 
+ 
+Aspirate distilled water between samples. Minimize the aspiration of air. 
+ 
+Use separate spray chamber/liquid trap and drain assemblies for perchloric 
+acid analyses and organic solvent analyses to prevent perchloric acid from 
+mixing with organic solvent residues. 
+NOTE 
+When solvent extractions of perchloric solutions are performed, some of the acid 
+may dissolve in the organic solvent that is subsequently aspirated. Also, if the 
+organic solution is aspirated while floating on the surface of the acid, do not allow 
+the capillary tube to drop below the organic layer and suck up aqueous perchloric 
+acid. 
+When using perchloric acid, wear approved ear protectors and approved safety 
+glasses and ensure that all instrument safety covers are in position. 
+Flashbacks 
+A flashback is an explosion of the gas mixture in the spray chamber, which can 
+occur for several reasons. For more details, refer to the SpectrAA software Help. 
+Agilent AA spectrometers have several safety features in place to prevent 
+flashbacks, and flashbacks are very rare in circumstances where instruments are 
+properly maintained.  
+In the rare event that a flashback does occur, the Agilent AA instrument safety 
+features are designed to safely relieve the pressure and minimize damage. In 
+addition to reading the list below, refer to the Maintenance section of this User’s 
+Guide and the SpectrAA software Help for recommended maintenance procedures 
+to prevent flashbacks. 

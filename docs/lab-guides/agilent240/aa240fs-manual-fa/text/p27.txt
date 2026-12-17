@@ -1,0 +1,39 @@
+Introduction 
+Agilent 240/280 Series AA (including Zeeman)  
+27 
+2 
+Introduction 
+Instrument Overview 
+28 
+Installation requirements 
+33 
+Electrical Connections 
+34 
+Gas supplies 
+36 
+The Agilent 200 series AA spectrometers are controlled by Agilent’s innovative AA 
+worksheet software. The Agilent series AA includes the following instruments: 
+This documentation is appropriate for the 240FS AA, 240Z AA, 280FS AA, and 
+280Z AA instruments. 
+The software is based on a spreadsheet that mimics an analyst’s workbook and 
+combines flame, furnace, Zeeman, and vapor operation in one integrated package. 
+The SpectrAA Base, PRO and CFR software versions run under Windows 10 64-bit 
+operating systems, and provides the following: 
+ 
+Innovative, easy to use interface 
+ 
+Dedicated function keys for critical functions 
+ 
+Extensive Help including audio and video demonstrations of how to set up 
+your instrument 
+ 
+“Tool Tips” state the allowed range for each field 
+ 
+Comprehensive error system 
+ 
+The capacity to simultaneously operate one flame and one furnace (deuterium 
+or Zeeman) spectrometer simultaneously from one computer (requires 
+SpectrAA PRO version software) 
+ 
+Features to assist users to achieve compliance with US FDA 21 CFR Part 11 
+requirements (optional CFR version only)  

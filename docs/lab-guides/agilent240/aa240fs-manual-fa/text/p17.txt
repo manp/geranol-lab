@@ -1,0 +1,36 @@
+Safety Practices and Hazards 
+Agilent 240/280 Series AA (including Zeeman)  
+17 
+WARNING 
+ 
+Explosion Hazard 
+Never use oxygen or oxygen-enriched air as the oxidant because this will result in 
+an explosion. 
+ 
+NEVER use any gas except acetylene as the fuel gas. 
+ 
+Acetylene 
+Unskilled, improper, or careless use of acetylene can create explosion hazards and 
+fire hazards that can result in death, severe personal injury, or burns. 
+Adhere to your local regulations governing the use of acetylene. 
+Use acetylene at pressures lower than 105 kPa (15 psig). At pressures above this 
+level, acetylene can explode spontaneously. Your Agilent AA is designed to operate 
+at fuel supply pressures between 65 and 100 kPa (9.5–14.5 psig). Refer to the 
+‘Specifications’ section or the rear of the instrument for the exact range and 
+recommended pressure. 
+Do not use any tubing or connector that reacts chemically with acetylene. Never 
+pass acetylene through copper tubing, or brass tubing or fittings containing more 
+than 65% copper, since this may provoke an explosion. Never bring acetylene into 
+direct contact with copper, silver, liquid mercury, gaseous chlorine, or grease, as an 
+explosion could result. 
+Use only acetylene that is packed in acetone. Some gas suppliers offer acetylene 
+packed in material other than acetone. While these alternatives may overcome 
+some of the disadvantages of acetone, they may also introduce the more serious 
+problem of corrosion in the gas control module and must not be used with Agilent 
+atomic absorption spectrometers. 
+WARNING 
+ 
+ 
+Explosion Hazard, Fire Hazard 
+Unskilled, improper, or careless use of acetylene can create explosion hazards 
+and fire hazards which can result in death, severe personal injury or burns. 

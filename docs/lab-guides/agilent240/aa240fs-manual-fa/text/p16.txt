@@ -1,0 +1,43 @@
+Safety Practices and Hazards 
+16 
+Agilent 240/280 Series AA (including Zeeman) 
+Ensure that your waste vessel is below the instrument and located in an open, 
+well-ventilated position where you can see it. Never locate the vessel in a 
+confined space. When your analytical program has been completed, or at the 
+end of the working day, always empty and rinse the waste vessel. 
+ 
+When your analytical program has been completed, or at the end of the 
+working day, always empty, clean, and refill the liquid trap. 
+ 
+Do not mix nitric or perchloric acid residues with organic solvent residues. 
+ 
+Keep the burner slot, spray chamber, and liquid trap clean. 
+ 
+Always use the internal igniter to light the flame as the flame will not operate 
+unless all the safety interlocks are satisfied. Do not attempt to bypass these 
+safety interlocks. 
+ 
+ 
+Figure 1. System setup diagram 
+Compressed gases and cylinders for flame operation 
+CAUTION 
+This spectrometer is to be used only with air, nitrous oxide, and acetylene for 
+flame operation.  
+ 
+Exhaust 
+system 
+operating 
+Chimney 
+Burner 
+adjuster 
+Vapor vent 
+Drain tubing must slope downwards 
+for full length with no kinks 
+Keep the end of the tube 
+above the highest liquid level 
+Large stable base 
+Wide waste vessel opening 
+Small, non-glass 
+waste vessel in  
+full view of the 
+operator 

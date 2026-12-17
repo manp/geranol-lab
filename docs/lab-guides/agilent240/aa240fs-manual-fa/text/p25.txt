@@ -1,0 +1,46 @@
+Safety Practices and Hazards 
+Agilent 240/280 Series AA (including Zeeman)  
+25 
+What to do in the Event of a Flashback 
+ 
+Turn off the gas supply at the regulator. 
+ 
+Turn off power to the instrument. 
+ 
+Ensure the general area around the instrument safe by cleaning up and spills 
+in the sample introduction area or on the instrument 
+ 
+Burners involved in a flashback event should not be re-used. 
+ 
+Contact and report the incident to your local Agilent service representative 
+before commencing operation of the instrument. 
+Resuming Operation after a Flashback 
+A burner that has experienced a flashback should be considered damaged and 
+destroyed. Once a flashback has occurred there is no guarantee that the slot of the 
+burner has not become distorted and/or enlarged to the point that it is out of 
+production specifications. 
+ 
+Inspect the sample introduction components including the spray chamber and 
+nebulizer. Clean or replace as necessary. 
+ 
+Check the new burner condition and O-ring for damage. 
+ 
+Check the glass impact bead.  
+ 
+Check the O-rings within the spraychamber, especially the pressure relief 
+bung for damage. 
+ 
+Check the nebulizer for damage. 
+ 
+Check the optical windows on either side of the flame area for damage.  
+ 
+Ensure the waste tubing is out of the liquid. 
+ 
+Check waste container. 
+Review the relevant Safety section in this manual or the section above for detailed 
+information on how to prevent flashbacks. 
+For applications that create high particulate deposits on the burner, it is 
+recommended that additional burner cleaning/maintenance be performed. 
+Contact Agilent for assistance if your application requires additional cleaning 
+procedures. 
+ 

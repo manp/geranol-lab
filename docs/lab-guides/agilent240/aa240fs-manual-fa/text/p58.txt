@@ -1,0 +1,32 @@
+Maintenance and Troubleshooting 
+58 
+Agilent 240/280 Series AA (including Zeeman) 
+WARNING 
+ 
+ 
+Sharp objects 
+Great care should be taken when working with glass or quartz parts to prevent 
+breakage and cuts.  
+Schedule 
+Daily – before operation 
+ Check that the exhaust system has positive extraction 
+ Check the gas supplies 
+ Check all hoses and connections for damage, leaks and wear 
+ Ensure end of the drain tube in not immersed below the liquid level in the drain 
+vessel 
+Daily – after operation 
+ Clean the instrument 
+ Clean the burner (Flame systems only) 
+ Rinse out the spray chamber and liquid trap (Flame systems only) 
+ Check graphite components including the shroud, electrode, and tube 
+(Furnace/Zeeman systems only) 
+ Clean the electrodes (Furnace/Zeeman systems only) 
+ Replace the tube if necessary (Furnace/Zeeman systems only)  
+ Empty the drain vessel 
+ Turn off the gas supplies at the regulator 
+Weekly 
+ Check for o-ring deterioration:  
+ 
+Three o-rings inside the burner, spray chamber, and the bung (see Figure 4) 
+ 
+Two o-rings that seal the gas inlets to the spray chamber (see Figure 5) 

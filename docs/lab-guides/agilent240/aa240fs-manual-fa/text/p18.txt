@@ -1,0 +1,44 @@
+Safety Practices and Hazards 
+18 
+Agilent 240/280 Series AA (including Zeeman) 
+Acetone in the spectrometer can damage seals, O-rings and hoses, degrade 
+analytical performance and precipitate flashbacks. Acetone maybe carried over 
+from the cylinder and into the spectrometer if either of the following conditions 
+occur:  
+ 
+Pressure in the acetylene cylinder falls below 700 kPa (100 psig). 
+ 
+Consumption is greater than 1/7 of the cylinder contents per hour. 
+Minimize the amount of acetone that is carried over with the acetylene by: 
+ 
+Replacing cylinders when their contents pressure drops below 700 kPa (100 
+psi) 
+ 
+Ensuring that the rate of acetylene drawn off from each cylinder is not 
+excessive. 
+ 
+If high rates of consumption are observed, then connect two or more cylinders 
+in parallel to a manifold. This reduces the rate at which acetylene is drawn 
+from each cylinder. 
+To reduce the possibility of fire or explosion: 
+ 
+Test the supply ‘plumbing’ regularly for leaks with a brush and soapy water or 
+a proprietary leak-detecting solution (never use a naked flame when testing for 
+leaks) 
+ 
+Keep the valve outlet free from dust and debris. Before assembling regulators 
+and fittings ensure there are no particles of dirt in the cylinder valve outlet. As 
+regulations covering preparation and handling of gas cylinders vary from 
+country to country, refer to local regulations to ensure compliance before 
+connecting to your instrument. 
+Use ‘Instrument Grade’ acetylene that is at least 99.5% pure. 
+Turn off fuel gas at the cylinder when you have completed your flame analysis. 
+Nitrous oxide 
+The decompression of high-pressure N2O gas at the regulator can cause 
+excessive cooling and eventual freezing of the regulator. To prevent regulator 
+malfunction and possible flashback, the gas should be heated with an in-line or 
+wrap-around heater. 
+Burners 
+Improper or careless use of burners can create explosion hazards and fire hazards 
+that can cause death, serious injury to personnel and damage to equipment and 
+property. 

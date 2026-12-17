@@ -1,0 +1,41 @@
+Software Overview 
+Agilent 240/280 Series AA (including Zeeman)  
+51 
+Help 
+The SpectrAA software contains extensive Help, which serves as your primary 
+source of information on how to use the software and the instrument. The Help 
+consists of contextual help and multimedia help. The Help also contains an 
+extensive ‘How To…’ section. This section provides many set by set instructions on 
+how to perform common procedures. 
+The contextual help is accessed from any window, page, or dialog box in the 
+SpectrAA software by pressing F1 (the Help function key), the ‘Help’ button (where 
+available), or by selecting ‘On-line Help’ from the Help menu at the top of any page 
+in the Worksheet window and provides help specific to that screen. 
+The multimedia help contains hardware-related information and other details to 
+help you set up, operate and maintain your Agilent AA instrument. 
+For example, the Help includes: 
+ 
+Installation procedures for the components of the instrument that are 
+customer-installable 
+ 
+Maintenance procedures for the parts of the spectrometer that are customer-
+serviceable 
+ 
+Checklists to help you ensure that you have correctly prepared your system for 
+analysis. 
+Searching for help 
+You can quickly get help on a specific topic using keywords and the Search facility. 
+To search for information on a particular subject: 
+1 
+Open the Help (if it is not already open). 
+2 
+Select the Search tab at the top of the SpectrAA Help window. 
+3 
+Enter the word(s) you want to search for in the field provided and select List 
+Topics. 
+4 
+A list of all the Help topics associated with the keyword(s) displays in the 
+second list. 
+5 
+Select the desired topic and click Display. 
+ 

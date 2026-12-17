@@ -1,0 +1,17 @@
+Maintenance and Troubleshooting 
+Agilent 240/280 Series AA (including Zeeman)  
+61 
+Preventing flashbacks 
+Instrument and consumable maintenance is important to prevent flashbacks or 
+unexpected flame events. See the Safety section on Page 22 for detailed 
+information on how to prevent flashbacks and Page 25 for what to do in the event 
+of a flashback.  
+Spare parts 
+See the Agilent website for ordering information. 
+Use only Agilent-supplied or approved spare parts with your instrument. 
+ 
+ 
+ 
+ 
+ 
+ 

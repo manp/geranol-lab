@@ -1,0 +1,27 @@
+Safety Practices and Hazards 
+14 
+Agilent 240/280 Series AA (including Zeeman) 
+I 
+Mains power on 
+0 
+Mains power off 
+Fuse 
+Single phase alternating current 
+Flame off 
+ 
+Flame on 
+Indicates lamp present 
+Disconnect all power plugs. 
+Caution, disconnect all supplies, risk of electric shock 
+Color coding 
+The various indicator lights appearing on Agilent instruments and associated 
+accessories are color coded to represent the status of the instrument or 
+accessory.  
+ 
+A green light indicates that the instrument is in normal/standby mode. 
+ 
+An orange light indicates that a potential hazard is present. 
+ 
+A blue light indicates that operator intervention is required. 
+ 
+A red light warns of danger or an emergency. 

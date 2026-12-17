@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تست شعله Agilent 240FS AA — راهنمای تصویری SpectrAA</title>
+<style>
+  body{font-family:Tahoma,Verdana,sans-serif;background:#f4f6f8;color:#17202a;margin:0;line-height:1.9}
+  header{background:#12355b;color:#fff;padding:26px 16px;text-align:center}
+  header h1{margin:0 0 6px;font-size:22px}
+  header p{margin:0;opacity:.92;font-size:14px}
+  main{max-width:920px;margin:0 auto;padding:18px 14px 44px}
+  .warn{background:#fff3cd;border:1px solid #e6c200;border-radius:10px;padding:12px 16px;margin:16px 0;font-size:14px}
+  .pressures{background:#e8f3ff;border:1px solid #7fb2e5;border-radius:10px;padding:12px 16px;margin:16px 0;font-size:15px}
+  .pressures b{direction:ltr;display:inline-block}
+  section{background:#fff;border:1px solid #dde3ea;border-radius:12px;padding:18px;margin:18px 0}
+  h2{margin:0 0 10px;font-size:18px;color:#12355b}
+  h2 .n{background:#12355b;color:#fff;border-radius:50%;display:inline-block;width:30px;height:30px;line-height:30px;text-align:center;margin-left:8px;font-size:15px}
+  figure{margin:14px 0;text-align:center}
+  figure img{max-width:100%;height:auto;border:1px solid #c9d2dd;border-radius:8px;background:#fff}
+  figcaption{font-size:13px;color:#52606d;margin-top:8px}
+  .row{display:flex;gap:16px;flex-wrap:wrap}
+  .row figure{flex:1 1 320px}
+  ul{margin:6px 0;padding-right:22px}
+  code,.ltr{direction:ltr;unicode-bidi:embed;font-family:Consolas,monospace;background:#eef2f7;padding:1px 6px;border-radius:5px}
+  .ok{color:#137333;font-weight:bold}
+  footer{font-size:12.5px;color:#66788a;text-align:center;padding:0 16px 30px}
+  @media(max-width:640px){header h1{font-size:18px} section{padding:14px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>تست شعله — Agilent 240FS AA</h1>
+  <p>راهنمای تصویری قدم‌به‌قدم در نرم‌افزار SpectrAA &nbsp;•&nbsp; فقط برای تست شعله (بدون آنالیز نمونه)</p>
+</header>
+<main>
+
+<div class="warn">
+  ⚠️ <b>قبل از هر چیز:</b> هود/فن روشن باشد، Liquid Trap پر از آب باشد، سر مشعل درست نصب شده باشد و Flame Shield سر جایش باشد.
+  هیچ اینترلاک ایمنی (Interlock) را دور نزنید. هنگام روشن‌بودن شعله، هوا را دستی قطع نکنید.
+</div>
+
+<div class="pressures">
+  فشار ورودی گازها روی رگلاتور:
+  &nbsp; <b>Air = 3.5 bar (50 psi)</b>
+  &nbsp;•&nbsp;
+  <b>C₂H₂ = 0.75 bar (11 psi)</b>
+  <div style="font-size:13px;color:#33506e">این فشارِ خروجی رگلاتور/ورودی دستگاه است، نه فشار اولیه داخل کپسول. دبی گاز در 240FS از داخل Method نرم‌افزار کنترل می‌شود، نه با رگلاتور.</div>
+</div>
+
+<section>
+  <h2><span class="n">۱</span>پنل جلوی دستگاه — دکمه‌های شعله کجاست؟</h2>
+  <figure>
+    <img src="img/00-front-panel.png" alt="پنل جلوی Agilent 240FS">
+    <figcaption>نمای جلوی دستگاه (راهنمای Agilent سری 240/280). دکمه‌ها پایینِ سمت چپ پنل هستند.</figcaption>
+  </figure>
+  <div class="row">
+    <figure>
+      <img src="img/00b-buttons-crop.png" alt="برش بزرگ دکمه‌های Flame On و Flame Off">
+      <figcaption>
+        از چپ به راست: <b style="color:#c5221f">دکمه قرمز = Flame-Off</b> (خاموش‌کردن) •
+        <b>دکمه مشکی با علامت شعله بالای آن = Flame-On / Ignite</b> (روشن‌کردن؛ باید نگه داشته شود) •
+        چراغ سبز = وضعیت دستگاه • کلید مشکی = Power
+      </figcaption>
+    </figure>
+  </div>
+  <ul>
+    <li>دستگاه را با کلید Power روشن کنید (چراغ سبز).</li>
+    <li>برای روشن‌کردن شعله، دکمه <b>مشکیِ علامت شعله‌دار</b> را فشار دهید و نگه دارید تا شعله برقرار شود.</li>
+    <li>برای خاموش‌کردن، دکمه <b>قرمز</b> کنار آن را بزنید.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="n">۲</span>آماده‌سازی مکش نمونه</h2>
+  <figure>
+    <img src="img/01-capillary-water.png" alt="لوله موئین در بشر آب و ظرف Mariotte">
+    <figcaption>لوله موئین داخل بشر آب دیونیزه/مقطر قرار می‌گیرد تا هنگام تست شعله، آب مکیده و مسیر Nebulizer و Spray Chamber شست‌وشو شود. ظرف سفید بزرگ، مخزن Mariotte است.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2><span class="n">۳</span>اجرای SpectrAA</h2>
+  <figure>
+    <img src="img/02-spectraa-start.png" alt="صفحه شروع نرم‌افزار SpectrAA">
+    <figcaption>پس از اجرای SpectrAA روی دکمه ورودیِ اول از سمت چپ (<span class="ltr">Worksheet</span>) کلیک کنید.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2><span class="n">۴</span>ساخت Worksheet جدید</h2>
+  <figure>
+    <img src="img/03-load-worksheet.png" alt="پنجره Load Worksheet">
+    <figcaption>در پنجره <span class="ltr">Load Worksheet</span> روی <span class="ltr">New…</span> کلیک کنید. (برای بازکردن فایل قبلی: <span class="ltr">Open…</span>)</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2><span class="n">۵</span>تب Develop و افزودن Method</h2>
+  <figure>
+    <img src="img/04-worksheet-window.png" alt="پنجره Worksheet و تب Develop">
+    <figcaption>در Worksheet چهار تب <span class="ltr">Filing / Develop / Labels / Analysis</span> دیده می‌شود. کار ما در تب <b>Develop</b> است: روی <span class="ltr">Add Method</span> کلیک کنید.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/05-add-methods.png" alt="پنجره Add Methods">
+    <figcaption>
+      در پنجره <span class="ltr">Add Methods</span>:
+      <ul style="text-align:right">
+        <li><span class="ltr">Load From = Cookbook</span> انتخاب شود.</li>
+        <li>در <span class="ltr">Method Type</span> فقط <b>Flame</b> تیک خورده باشد.</li>
+        <li>از لیست سمت راست، عنصر تست (مثلاً Cu یا Pb) انتخاب و <span class="ltr">OK</span> شود.</li>
+      </ul>
+    </figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2><span class="n">۶</span>بررسی تنظیمات Method (Edit Method)</h2>
+  <figure>
+    <img src="img/06-edit-method.png" alt="پنجره Edit Method">
+    <figcaption>
+      در <span class="ltr">Edit Method</span> تب <span class="ltr">Type/Mode</span> را بررسی کنید — نمونه عکس برای سرب (Pb) است:
+      <ul style="text-align:right">
+        <li>Method Type: <span class="ltr">Flame</span></li>
+        <li>Sampling Mode: <span class="ltr">Manual</span></li>
+        <li>Instrument Mode: <span class="ltr">Absorbance</span></li>
+        <li>Flame Type: <span class="ltr">Air/Acetylene</span></li>
+        <li>Air Flow: <span class="ltr">13.50 L/min</span> &nbsp;•&nbsp; Acetylene Flow: <span class="ltr">2.00 L/min</span> (مقدار دقیق از Cookbook عنصر می‌آید)</li>
+      </ul>
+      سپس <span class="ltr">OK</span> کنید.
+    </figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2><span class="n">۷</span>رفتن به Analysis و روشن‌کردن شعله</h2>
+  <figure>
+    <img src="img/07-analysis-window.png" alt="پنجره Analysis در SpectrAA">
+    <figcaption>تب <span class="ltr">Analysis</span> را باز کنید. دکمه‌های <span class="ltr">Optimize</span> و <span class="ltr">Start</span> در نوار سمت چپ دیده می‌شوند. <b>برای تست شعله هنوز Start نزنید.</b></figcaption>
+  </figure>
+  <ul>
+    <li>لوله موئین در آب دیونیزه باشد.</li>
+    <li>دکمه مشکی <b>Flame-On</b> روی پنل دستگاه (مرحله ۱) را فشار دهید و نگه دارید تا شعله برقرار شود، بعد رها کنید.</li>
+    <li>شعله فقط وقتی روشن می‌شود که یک Worksheet باز باشد و اینترلاک‌ها برقرار باشند.</li>
+    <li class="ok">شعله سالم: آبی، پایدار، با مخروط‌های آبی کوچک و یکنواخت بالای سر مشعل؛ بدون دود سیاه.</li>
+  </ul>
+  <figure>
+    <img src="img/08-flame-photo.png" alt="عکس واقعی شعله روشن پشت Flame Shield">
+    <figcaption>عکس واقعی شعله روشن هوا–استیلن که از پشت Flame Shield (پنجره محافظ شعله) دیده می‌شود.</figcaption>
+  </figure>
+  <h3>شعله سالم چه رنگی است و با چه ارتفاعی می‌سوزد؟ (هوا–استیلن)</h3>
+  <ul>
+    <li><b>رنگ:</b> بدنه شعله <b>آبی بسیار کم‌رنگ و تقریباً شفاف</b> است و در پایه‌ی شیار، <b>مخروط‌های داخلی آبی تیره‌ی کوچک، مشخص و یکنواخت</b> در تمام طول شیار دیده می‌شوند. رنگ را از پایه و مخروط‌ها قضاوت کنید، نه از بازتاب نور روی دیواره‌های استیل محفظه.</li>
+    <li><b>ارتفاع دیداری شعله:</b> دفترچه 240FS برای ارتفاع ظاهری شعله عدد ثابت سانتی‌متری نمی‌دهد؛ ارتفاع را دبی‌های گازِ متد تعیین می‌کنند (مثلاً روش Pb در SOP: هوا 13.50 و استیلن 2.00 لیتر بر دقیقه). نشانه سالم: مخروط‌های داخلی <b>کوتاه و یکنواخت</b> بالای شیار و بدنه‌ی کم‌رنگ شعله که چند سانتی‌متر بالای شیار ادامه دارد و در انتها محو می‌شود.</li>
+    <li><b>ارتفاع مشاهده (Burner Height) مهم‌تر از ارتفاع ظاهری است:</b> پرتو نور باید درست <b>بالای نوک مخروط‌های داخلی</b>، از ناحیه بین‌مخروطی (Interconal Zone) رد شود؛ آنجا اتم آزاد بیشترین است — معمولاً در یکی‌دو سانتی‌متر اول بالای سر مشعل، بسته به عنصر و متد. عدد Burner Height را از متد بگیرید (مثلاً در روش Pb همان SOP مقدار 0.0 mm است)، استاندارد مکش کنید و ارتفاع را با حرکت‌های کوچک برای <b>بیشینه Absorbance</b> تنظیم کنید؛ مشعل نباید آنقدر بالا بیاید که پرتو را ببندد (Gain و نویز بالا می‌رود).</li>
+  </ul>
+  <table>
+    <tr><th>ظاهر شعله</th><th>معنی احتمالی</th><th>اقدام</th></tr>
+    <tr><td>زرد/نارنجی درخشان (Luminous)، مخروط‌های بلند، دوده سیاه</td><td>استیلن زیاد (Rich)</td><td>دبی استیلن متد/Cookbook را چک کنید؛ برای تست عمومی به مقادیر استاندارد برگردید</td></tr>
+    <tr><td>آبی پریده، مخروط خیلی کوتاه یا محو، شعله ناپایدار یا بلندشده از شیار</td><td>استیلن کم (Lean) یا دبی/فشار نامناسب</td><td>دبی‌ها و فشارهای ورودی را با متد چک کنید؛ شعله نباید از شیار بلند شود</td></tr>
+    <tr><td>لبه دندانه‌دار، تکه‌تکه یا یک طرف کوتاه‌تر</td><td>شیار مشعل کثیف/نیمه‌مسدود یا مشعل درست جا ننشسته</td><td>شعله خاموش و مشعل سرد: شیار و جا نشستن مشعل را بررسی کنید</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="n">۸</span>اختیاری: بررسی بهینه‌سازی سیگنال (Optimize)</h2>
+  <figure>
+    <img src="img/09-flame-optimization.png" alt="پنجره Flame Optimization">
+    <figcaption>بعد از پایدارشدن شعله می‌توانید از تب Analysis روی <span class="ltr">Optimize</span> کلیک کنید. نوار سبز نشان‌دهنده سیگنال لامپ است؛ اگر از محدوده خارج بود، <span class="ltr">Rescale</span> بزنید. برای «تست شعله» این مرحله الزامی نیست.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2><span class="n">۹</span>خاموش‌کردن ایمن بعد از تست</h2>
+  <ul>
+    <li>بگذارید کمی آب دیونیزه مکیده شود.</li>
+    <li>دکمه <b style="color:#c5221f">قرمز Flame-Off</b> را بزنید.</li>
+    <li>بعد از خاموشی کامل شعله، شیر کپسول استیلن را ببندید، سپس هوای ورودی را قطع کنید.</li>
+  </ul>
+  <div class="warn" style="margin-bottom:0">
+    اگر شعله روشن نشد، این‌ها را چک کنید: Worksheet باز است؟ Liquid Trap پر از آب است؟ سر مشعل درست جا افتاده؟ Flame Shield سر جایش است؟ فشار هوا ۳٫۵ و استیلن ۰٫۷۵ بار است؟ هود روشن است؟ — و متن خطا روی صفحه را یادداشت کنید.
+  </div>
+</section>
+
+</main>
+<footer>
+  منبع تصاویر: عکس پنل از راهنمای کاربر Agilent سری 240/280 و اسکرین‌شات‌ها/عکس‌های نرم‌افزار از راهنمای عملیاتی Varian AA240FS (SpectrAA نسخه 5.1).
+  در نسخه‌های جدیدتر Agilent-SpectrAA ممکن است ظاهر پنجره‌ها کمی متفاوت باشد، ولی نام تب‌ها و دکمه‌ها همان است.
+  این صفحه صرفاً راهنمای آموزشی است؛ همیشه اولویت با دفترچه همان دستگاه و دستورالعمل ایمنی آزمایشگاه شماست.
+</footer>
+</body>
+</html>

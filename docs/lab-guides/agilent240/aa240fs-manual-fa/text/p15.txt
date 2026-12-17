@@ -1,0 +1,42 @@
+Safety Practices and Hazards 
+Agilent 240/280 Series AA (including Zeeman)  
+15 
+Flame operation 
+Flammable solvents 
+Unskilled, improper, or careless use of flammable solvents in or near an atomic 
+absorption spectrometer can create explosion hazards and fire hazards. This can 
+result in death, or severe personal injury or burns. 
+Remember always that the combination of a flame and flammable solvents can 
+present a serious hazard. All relevant safety practices governing the use of 
+flammable solvents must be strictly followed. 
+To reduce the possibility of fire or explosion: 
+ 
+When initially selecting an organic solvent, choose a solvent having the 
+highest flash point consistent with your analytical requirements. 
+ 
+Never use a solvent having a specific gravity lower than 0.75. 
+ 
+Never leave uncovered containers of flammable solvent standing near the 
+burner. When aspirating such solvents, always use a covered container and 
+feed the capillary tubing through a 2-mm diameter hole in the cover. Always 
+use the smallest volume of solvent consistent with your analytical 
+requirements. 
+ 
+Always use solvent-resistant tubing such as nitrile rubber for the drainage 
+system and the vapor vent. Lead the drainage tube to a suitable wide-necked 
+waste vessel (as described in the next paragraph).  
+The standard plastic laboratory tubing supplied with your instrument is not 
+suitable for draining organic solvents or venting organic vapors.  
+If organic or toxic solutions are being used in the spray chamber, vent tubing 
+must be connected to the vapor vent on the liquid trap, run parallel to the drain 
+tubing, and led to an active exhaust system. Do NOT lead the vapor tubing to 
+the waste vessel.  
+If you are not using toxic or hazardous liquids in the spray chamber, leave the 
+vapor vent uncovered. 
+ 
+Use small, wide-necked waste vessels and empty them frequently—do not 
+accumulate large volumes of flammable solvent.  
+Do not use glass waste vessels—use vessels made of a material that will not 
+shatter in the event of a flashback. See ‘Flashbacks’ on Page 22 for more 
+information. Metal vessels will corrode and it is difficult to determine the level 
+of liquid in them.  

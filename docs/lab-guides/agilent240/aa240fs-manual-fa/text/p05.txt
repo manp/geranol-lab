@@ -1,0 +1,54 @@
+Contents 
+Agilent 240/280 Series AA (including Zeeman)  
+5 
+Setting up for Duo operation and connecting the IEEE cables 
+39 
+Configuring the IEEE addresses for Agilent AA-Duo operation 
+40 
+Configuring the SPS 4 autosampler 
+41 
+Determining the SPS 4 COM port 
+42 
+Configuring the software to use manual sampling 
+42 
+USB to RS-232 interfaces 
+43 
+Starting the SpectrAA software 
+44 
+SpectrAA Release Notes and Software Status Bulletin 
+44 
+Installing the drivers for the Tube-CAM Furnace Camera option 
+45 
+Printer setup 
+45 
+Troubleshooting 
+45 
+Service installation module 
+45 
+4 
+Software Overview 
+47 
+Starting the SpectrAA software 
+47 
+SpectrAA windows 
+47 
+Index page 
+47 
+Worksheet window 
+48 
+Reports window 
+49 
+Administration window 
+50 
+Working with the SpectrAA software 
+50 
+Menu bar 
+50 
+Toolbar 
+50 
+Dialog boxes 
+50 
+Help 
+51 
+Searching for help 
+51 
