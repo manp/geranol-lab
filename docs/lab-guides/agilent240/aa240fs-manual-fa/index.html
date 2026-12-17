@@ -1,0 +1,1344 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ترجمه فارسی دفترچه راهنمای Agilent 240/280 Series AA (مدل 240FS)</title>
+<style>
+  @font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+  @font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+  @font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+  html{scroll-behavior:smooth}
+  body{font-family:'Vazirmatn',Tahoma,Verdana,sans-serif;background:#f4f6f8;color:#17202a;margin:0;line-height:1.9}
+  header{background:#12355b;color:#fff;padding:28px 16px;text-align:center}
+  header h1{margin:0 0 6px;font-size:23px} header p{margin:0;opacity:.93;font-size:14px}
+  #progress{position:fixed;top:0;right:0;height:4px;background:#2e7d32;width:0;z-index:1001}
+  .topbar{position:sticky;top:0;z-index:1000;background:#0d2440;color:#fff;display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding:7px 10px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+  .topbar a{color:#fff;text-decoration:none;font-size:13px;padding:5px 10px;border-radius:16px;background:rgba(255,255,255,.12);white-space:nowrap}
+  .topbar a:hover{background:rgba(255,255,255,.3)}
+  .topbar .search{margin-right:auto;display:flex;gap:4px;align-items:center}
+  .topbar input{border:none;border-radius:8px;padding:6px 10px;font-family:inherit;font-size:13px;min-width:150px}
+  .topbar button{border:none;border-radius:8px;padding:6px 12px;font-family:inherit;font-size:13px;background:#2e7d32;color:#fff;cursor:pointer}
+  nav.toc{background:#fff;border:1px solid #dde3ea;border-radius:12px;padding:14px 22px;max-width:920px;margin:18px auto 0}
+  nav.toc summary{font-size:17px;font-weight:bold;color:#12355b;cursor:pointer}
+  nav.toc>details>ul{margin:10px 0 4px;padding-right:20px}
+  nav.toc ul ul{padding-right:18px;font-size:13.5px}
+  nav.toc a{color:#12355b;text-decoration:none} nav.toc a:hover{text-decoration:underline}
+  nav.toc .tocchap{font-weight:bold}
+  main{max-width:920px;margin:0 auto;padding:6px 14px 44px}
+  section.chapbox{background:#fff;border:1px solid #dde3ea;border-radius:12px;padding:18px;margin:18px 0;scroll-margin-top:96px}
+  h2.chap{font-size:21px;color:#12355b;border-bottom:3px solid #12355b;padding-bottom:8px;margin:0 0 14px;scroll-margin-top:96px}
+  h2{font-size:18px;color:#12355b;margin:20px 0 8px;scroll-margin-top:96px}
+  h3,h4{scroll-margin-top:96px}
+  h3{font-size:16px;color:#17456e;margin:18px 0 6px}
+  h4{font-size:14.5px;color:#17456e;margin:12px 0 4px}
+  h3.subchap{font-size:17px;color:#12355b;border-bottom:2px solid #b9c9da;padding-bottom:5px}
+  .pageanchor{scroll-margin-top:96px}
+  .warn{background:#fdecea;border:1px solid #e57373;border-radius:10px;padding:12px 16px;margin:14px 0;font-size:14px}
+  .caution{background:#fff4e0;border:1px solid #e6a817;border-radius:10px;padding:12px 16px;margin:14px 0;font-size:14px}
+  .note{background:#e8f3ff;border:1px solid #7fb2e5;border-radius:10px;padding:12px 16px;margin:14px 0;font-size:14px}
+  figure{margin:14px 0;text-align:center}
+  figure img{max-width:100%;height:auto;border:1px solid #c9d2dd;border-radius:8px;background:#fff}
+  figure img.pagerender{max-height:460px;width:auto;cursor:zoom-in}
+  figcaption{font-size:13px;color:#52606d;margin-top:8px}
+  ul,ol{margin:6px 0;padding-right:22px}
+  code,.ltr{direction:ltr;unicode-bidi:embed;font-family:Consolas,monospace;background:#eef2f7;padding:1px 6px;border-radius:5px}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;margin:12px 0} td,th{border:1px solid #d5dde6;padding:7px 9px;text-align:right;vertical-align:top} th{background:#e3ecf5}
+  table img{max-width:60px;height:auto}
+  .chapnav{display:flex;justify-content:space-between;gap:10px;border-top:2px solid #dde3ea;margin-top:22px;padding-top:12px;flex-wrap:wrap}
+  .chapnav a{display:inline-block;background:#12355b;color:#fff;text-decoration:none;font-weight:bold;padding:9px 16px;border-radius:10px;font-size:13.5px}
+  .chapnav a:hover{background:#1d4e7a}
+  #toTop{position:fixed;left:16px;bottom:16px;z-index:1000;background:#2e7d32;color:#fff;border:none;border-radius:50%;width:48px;height:48px;font-size:20px;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.3);display:none}
+  footer{font-size:12.5px;color:#66788a;text-align:center;padding:0 16px 30px;max-width:920px;margin:0 auto}
+  @media(max-width:640px){
+    body{font-size:15px;line-height:1.85}
+    header{padding:20px 12px} header h1{font-size:18px} header p{font-size:12.5px}
+    .topbar{flex-wrap:wrap;padding:7px 8px}
+    .topbar a{flex:0 0 auto;font-size:12.5px;padding:7px 12px;min-height:34px;display:inline-flex;align-items:center}
+    .topbar .search{margin-right:0;flex:1 1 100%}
+    .topbar input{flex:1;min-width:0;width:auto;font-size:16px}
+    section.chapbox,h2.chap,h2,h3,h4,.pageanchor{scroll-margin-top:150px}
+    nav.toc{margin:12px 10px 0;padding:12px 14px}
+    nav.toc summary{font-size:15px}
+    main{padding:2px 8px 36px}
+    section.chapbox{padding:14px;margin:14px 0}
+    h2.chap{font-size:18px} h3{font-size:15px}
+    table{display:block;overflow-x:auto;max-width:100%;font-size:13px;-webkit-overflow-scrolling:touch}
+    td,th{overflow-wrap:break-word}
+    .chapnav a{flex:1 1 100%;text-align:center;padding:12px 16px;font-size:14px}
+    #toTop{left:12px;bottom:12px;width:52px;height:52px}
+    figure img.pagerender{max-height:340px}
+    figcaption{font-size:12px}
+  }
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header>
+  <h1>دفترچه راهنمای Agilent سری 240/280 AA — ترجمه فارسی کامل (همراه تصاویر)</h1>
+  <p>ترجمه فارسی دفترچه کاربر Agilent 240/280 Series AA (شامل 240FS) — فصل‌های ۱ تا ۶: ایمنی، معرفی دستگاه، نصب، نرم‌افزار، شروع کار، نگهداری و عیب‌یابی</p>
+</header>
+<div class="topbar">
+  <a href="#intro">جلد و فهرست مطالب دفترچه</a><a href="#ch1">فصل ۱ ـ رویه‌های ایمنی و خطرات</a><a href="#ch2">فصل ۲ ـ معرفی دستگاه</a><a href="#ch3">فصل ۳ ـ نصب</a><a href="#ch4">فصل ۴ ـ مروری بر نرم‌افزار</a><a href="#ch5">فصل ۵ ـ شروع کار</a><a href="#ch6">فصل ۶ ـ نگهداری و عیب‌یابی</a>
+  <span class="search"><input id="q" type="search" placeholder="جست‌وجو در متن ترجمه…"><button id="qbtn" type="button">بگرد</button><span id="qstatus" style="font-size:12px"></span></span>
+</div>
+<nav class="toc">
+  <details open>
+  <summary>فهرست کامل فصل‌ها و بخش‌ها (برای پرش سریع کلیک کنید)</summary>
+  <ul><li><a class="tocchap" href="#intro">جلد و فهرست مطالب دفترچه</a><ul><li><a href="#s1">Agilent 240/280 Series AA (including Zeeman) — راهنمای کاربر</a></li><li><a href="#s2">اعلان‌ها (Notices)</a></li><li><a href="#s10">فهرست مطالب (Contents)</a></li><li><a href="#s11">فهرست مطالب</a></li><li><a href="#s12">فهرست مطالب (ادامه)</a></li><li><a href="#s13">فهرست مطالب (ادامه)</a></li><li><a href="#s14">فهرست مطالب (ادامه)</a></li></ul></li><li><a class="tocchap" href="#ch1">فصل ۱ ـ رویه‌های ایمنی و خطرات</a><ul><li><a href="#s15">عمومی (General)</a></li><li><a href="#s16">مستندات Agilent AA</a></li><li><a href="#s17">قراردادها (Conventions)</a></li><li><a href="#s18">پیام‌های دیگر (Other messages)</a></li><li><a href="#s19">تأیید وضعیت ایمن (Verifying safe state)</a></li><li><a href="#s20">خطرات الکتریکی (Electrical hazards)</a></li><li><a href="#s21">گرما، بخارها و دودها (Heat, vapors and fumes)</a></li><li><a href="#s22">ذخیره‌سازی و جابه‌جایی سیلندر گاز فشرده (Compressed gas cylinder storage and handling)</a></li><li><a href="#s24">شلنگ‌ها و اتصالات گاز (Gas hoses and connections)</a></li><li><a href="#s25">تابش فرابنفش (Ultraviolet radiation)</a></li><li><a href="#s26">نمادهای هشدار (Warning symbols)</a></li><li><a href="#s27">کدبندی رنگی (Color coding)</a></li><li><a href="#s28">عملیات با شعله (Flame operation)</a></li><li><a href="#s30">گازها و سیلندرهای فشرده برای عملیات با شعله (Compressed gases and cylinders for flame operation)</a></li><li><a href="#s31">استیلن (Acetylene)</a></li><li><a href="#s32">اکسید نیتروژن (Nitrous oxide)</a></li><li><a href="#s33">مشعل‌ها (Burners)</a></li><li><a href="#s34">نبولایزر (Nebulizer)</a></li><li><a href="#s35">تله مایع (Liquid trap)</a></li><li><a href="#s36">خطرات حرارتی (Heat hazards)</a></li><li><a href="#s37">اسید پرکلریک (Perchloric acid)</a></li><li><a href="#s38">فلش‌بک‌ها (Flashbacks)</a></li><li><a href="#s41">کار با کوره و زیمن (Furnace and Zeeman operation)</a></li></ul></li><li><a class="tocchap" href="#ch2">فصل ۲ ـ معرفی دستگاه</a><ul><li><a href="#s47">مرور کلی دستگاه (Instrument Overview)</a></li><li><a href="#s53">الزامات نصب</a></li><li><a href="#s54">اتصالات الکتریکی</a></li><li><a href="#s58">فیوزها</a></li><li><a href="#s59">تأمین گازها</a></li></ul></li><li><a class="tocchap" href="#ch3">فصل ۳ ـ نصب</a><ul><li><a href="#s61">الزامات رایانه شخصی (PC)</a></li><li><a href="#s62">مروری بر روش نصب</a></li><li><a href="#s63">ارتباطات GPIB</a></li><li><a href="#s65">اتصال و پیکربندی سیستم دوتایی (Duo) طیف‌سنج Agilent AA</a></li><li><a href="#s67">پیکربندی آدرس‌های IEEE برای کارکرد دوتایی Agilent AA</a></li><li><a href="#s68">پیکربندی خودکار نمونه‌بردار SPS 4</a></li><li><a href="#s69">تعیین درگاه COM مربوط به SPS 4</a></li><li><a href="#s70">پیکربندی نرم‌افزار برای نمونه‌برداری دستی</a></li><li><a href="#s71">رابط‌های USB به RS-232</a></li><li><a href="#s72">راه‌اندازی نرم‌افزار SpectrAA</a></li><li><a href="#s73">یادداشت‌های انتشار و بولتن وضعیت نرم‌افزار SpectrAA</a></li><li><a href="#s74">نصب درایورهای گزینه دوربین کوره Tube-CAM</a></li><li><a href="#s75">راه‌اندازی چاپگر</a></li><li><a href="#s76">عیب‌یابی</a></li><li><a href="#s78">ماژول نصب خدمات</a></li></ul></li><li><a class="tocchap" href="#ch4">فصل ۴ ـ مروری بر نرم‌افزار</a><ul><li><a href="#s79">راه‌اندازی نرم‌افزار SpectrAA</a></li><li><a href="#s80">پنجره‌های SpectrAA</a></li><li><a href="#s82">پنجره Worksheet</a></li><li><a href="#s87">مرور نرم‌افزار (Software Overview) — ادامه</a></li><li><a href="#s88">منوهای کاربرگ (Worksheet menus)</a></li><li><a href="#s89">پنجرهٔ گزارش‌ها (Reports window)</a></li><li><a href="#s94">پنجرهٔ مدیریت (Administration window)</a></li><li><a href="#s95">کار با نرم‌افزار SpectrAA</a></li><li><a href="#s99">راهنما (Help)</a></li></ul></li><li><a class="tocchap" href="#ch5">فصل ۵ ـ شروع کار</a><ul><li><a href="#s101">راه‌اندازی دستگاه (Instrument setup)</a></li><li><a href="#s104">شیلنگ‌های گاز (Gas hoses)</a></li><li><a href="#s105">لوازم جانبی (Accessories)</a></li><li><a href="#s106">برق (Power)</a></li><li><a href="#s109">جابه‌جایی دستگاه (Moving your instrument)</a></li><li><a href="#s110">شروع سیستم (Starting the system)</a></li><li><a href="#s111">چک‌لیست پیش از آنالیز (Pre-analysis checklist)</a></li></ul></li><li><a class="tocchap" href="#ch6">فصل ۶ ـ نگهداری و عیب‌یابی</a><ul><li><a href="#s112">برنامهٔ زمانی (Schedule)</a></li><li><a href="#s117">تمیز کردن (Cleaning)</a></li><li><a href="#s121">سیلندرهای گاز (Gas cylinders)</a></li><li><a href="#s122">پیشگیری از پس‌زدن شعله (Preventing flashbacks)</a></li><li><a href="#s123">قطعات یدکی (Spare parts)</a></li><li><a href="#s124">در این راهنما (In this guide)</a></li></ul></li></ul>
+  </details>
+  <div class="note" style="margin-bottom:0">این ترجمه از روی دفترچه اصلی Agilent 240/280 Series AA User's Guide (نسخه 17) تهیه شده و تصاویر هر بخش از همان دفترچه برداشته شده‌اند. اصطلاحات فنی انگلیسی در داخل متن نگه داشته شده‌اند تا با دفترچه اصلی و نرم‌افزار SpectrAA تطبیق دقیق داشته باشد. روی شکل‌های صفحه کامل کلیک کنید تا در اندازه واقعی باز شوند. در صورت هر اختلاف، متن انگلیسی دفترچه و راهنمای داخل نرم‌افزار (کلید F1) ملاک است.</div>
+</nav>
+<main>
+<section class="chapbox" id="intro">
+<a id="p1" class="pageanchor"></a>
+<h3 class="subchap" id="s1"><span class="ltr">Agilent 240/280 Series AA (including Zeeman)</span> — راهنمای کاربر</h3>
+<p><span class="ltr">User&rsquo;s Guide</span> (راهنمای کاربر)</p>
+<figure><img src="img/p01-01.png" alt="لوگوی Agilent"><figcaption>لوگوی <span class="ltr">Agilent</span> (صفحهٔ ۱ دفترچه)</figcaption></figure>
+<figure><img src="img/p01-02.png" alt="دستگاه Agilent 240Z AA"><figcaption>تصویر دستگاه (صفحهٔ ۱ دفترچه؛ مدل روی دستگاه: <span class="ltr">240Z AA</span>)</figcaption></figure>
+
+<a id="p2" class="pageanchor"></a>
+<h3 id="s2">اعلان‌ها (<span class="ltr">Notices</span>)</h3>
+<h4 id="s3">شمارهٔ قطعهٔ دفترچه (<span class="ltr">Manual part number</span>)</h4>
+<p><span class="ltr">8510154700</span><br>ویرایش <span class="ltr">17</span>، دسامبر <span class="ltr">2021</span></p>
+<h4 id="s4">حق نشر (<span class="ltr">Copyright</span>)</h4>
+<p>© <span class="ltr">Agilent Technologies, Inc. 1997, 2000–2004, 2010–2013, 2015, 2016, 2018, 2021</span></p>
+<p>هیچ بخشی از این دفترچه را نمی‌توان به هیچ شکلی و با هیچ وسیله‌ای (از جمله ذخیره‌سازی و بازیابی الکترونیکی یا ترجمه به زبان خارجی) بدون توافق قبلی و رضایت کتبی <span class="ltr">Agilent Technologies, Inc.</span>، مطابق قوانین حق نشر ایالات متحده و قوانین بین‌المللی حق نشر، بازتولید کرد.</p>
+<p><span class="ltr">Agilent Technologies Australia [M] Pty Ltd</span><br><span class="ltr">679 Springvale Road</span><br><span class="ltr">Mulgrave, Victoria 3170, Australia</span><br><span class="ltr">www.agilent.com</span></p>
+<h4 id="s5">بیانیهٔ اصلاحیه (<span class="ltr">Errata statement</span>)</h4>
+<div class="note"><b>توجه:</b> این سند حاوی ارجاعاتی به <span class="ltr">Varian</span> است. لطفاً توجه داشته باشید که <span class="ltr">Varian, Inc.</span> اکنون بخشی از <span class="ltr">Agilent Technologies</span> است. برای اطلاعات بیشتر به <span class="ltr">www.agilent.com</span> مراجعه کنید.</div>
+<h4 id="s6">ضمانت (<span class="ltr">Warranty</span>)</h4>
+<p>مطالب مندرج در این سند «به همان صورتی که هست» (<span class="ltr">as is</span>) ارائه می‌شود و ممکن است بدون اطلاع قبلی در ویرایش‌های آینده تغییر کند. افزون بر این، تا حداکثر حدی که قانون قابل اعمال اجازه می‌دهد، <span class="ltr">Agilent</span> کلیهٔ ضمانت‌ها، خواه صریح و خواه ضمنی، را در مورد این دفترچه و هرگونه اطلاعاتی که در اینجا آمده است سلب می‌کند؛ از جمله، اما نه محدود به، ضمانت‌های ضمنی قابلیت فروش و تناسب برای هدفی خاص. <span class="ltr">Agilent</span> در قبال خطاها یا خسارات اتفاقی یا تبعی ناشی از تهیه، استفاده یا عملکرد این سند یا هرگونه اطلاعاتی که در اینجا آمده است، مسئولیتی نخواهد داشت. چنانچه میان <span class="ltr">Agilent</span> و کاربر توافق کتبی جداگانه‌ای با شرایط ضمانت در مورد مطالب این سند وجود داشته باشد که با این شرایط در تضاد باشد، شرایط ضمانتِ مندرج در توافق جداگانه حاکم خواهد بود.</p>
+<h4 id="s7">مجوزهای فناوری (<span class="ltr">Technology licenses</span>)</h4>
+<p>سخت‌افزار و/یا نرم‌افزار شرح داده‌شده در این سند تحت یک مجوز عرضه می‌شوند و فقط مطابق شرایط آن مجوز قابل استفاده یا کپی‌کردن هستند.</p>
+<h4 id="s8">افسانهٔ حقوق محدود (<span class="ltr">Restricted rights legend</span>)</h4>
+<p>حقوق محدود دولت ایالات متحده (<span class="ltr">U.S. Government Restricted Rights</span>). حقوق نرم‌افزار و داده‌های فنی که به دولت فدرال اعطا می‌شود تنها شامل همان حقوقی است که به‌طور معمول به مشتریان نهایی ارائه می‌شود. <span class="ltr">Agilent</span> این مجوز تجاری معمول را در مورد نرم‌افزار و داده‌های فنی بر اساس <span class="ltr">FAR 12.211</span> (داده‌های فنی) و <span class="ltr">12.212</span> (نرم‌افزار رایانه‌ای) و، برای وزارت دفاع، <span class="ltr">DFARS 252.227-7015</span> (داده‌های فنی ـ اقلام تجاری) و <span class="ltr">DFARS 227.7202-3</span> (حقوق در مورد نرم‌افزار رایانه‌ای تجاری یا مستندات نرم‌افزار رایانه‌ای تجاری) ارائه می‌دهد.</p>
+<h4 id="s9">اعلان‌های ایمنی (<span class="ltr">Safety notices</span>)</h4>
+<div class="caution"><b>احتیاط:</b> یک اعلان <span class="ltr">CAUTION</span> (احتیاط) خطر را نشان می‌دهد. این اعلان توجه را به یک روش بهره‌برداری، رویه یا مورد مشابه جلب می‌کند که اگر به‌درستی انجام نشود یا رعایت نگردد، ممکن است به آسیب به محصول یا از دست رفتن داده‌های مهم منجر شود. تا زمانی که شرایط مشخص‌شده کاملاً درک نشده و برآورده نشده است، از اعلان <span class="ltr">CAUTION</span> فراتر نروید.</div>
+<div class="warn"><b>هشدار:</b> یک اعلان <span class="ltr">WARNING</span> (هشدار) خطر را نشان می‌دهد. این اعلان توجه را به یک روش بهره‌برداری، رویه یا مورد مشابه جلب می‌کند که اگر به‌درستی انجام نشود یا رعایت نگردد، ممکن است به جراحت شخصی یا مرگ منجر شود. تا زمانی که شرایط مشخص‌شده کاملاً درک نشده و برآورده نشده است، از اعلان <span class="ltr">WARNING</span> فراتر نروید.</div>
+
+<a id="p3" class="pageanchor"></a>
+<h3 class="subchap" id="s10">فهرست مطالب (<span class="ltr">Contents</span>)</h3>
+<p><span class="ltr">Agilent 240/280 Series AA (including Zeeman)</span></p>
+<h3 id="s11">فهرست مطالب</h3>
+<table>
+<tr><th>عنوان</th><th>صفحه</th></tr>
+<tr><td><b>۱ ـ رویه‌های ایمنی و خطرات (<span class="ltr">Safety Practices and Hazards</span>)</b></td><td><span class="ltr">7</span></td></tr>
+<tr><td>عمومی (<span class="ltr">General</span>)</td><td><span class="ltr">7</span></td></tr>
+<tr><td>مستندات <span class="ltr">Agilent AA</span></td><td><span class="ltr">8</span></td></tr>
+<tr><td>قراردادها / نشانه‌گذاری (<span class="ltr">Conventions</span>)</td><td><span class="ltr">8</span></td></tr>
+<tr><td>پیام‌های دیگر (<span class="ltr">Other messages</span>)</td><td><span class="ltr">8</span></td></tr>
+<tr><td>تأیید وضعیت ایمن (<span class="ltr">Verifying safe state</span>)</td><td><span class="ltr">8</span></td></tr>
+<tr><td>خطرات الکتریکی (<span class="ltr">Electrical hazards</span>)</td><td><span class="ltr">9</span></td></tr>
+<tr><td>گرما، بخارها و دودها (<span class="ltr">Heat, vapors and fumes</span>)</td><td><span class="ltr">10</span></td></tr>
+<tr><td>ذخیره‌سازی و جابه‌جایی سیلندر گاز فشرده (<span class="ltr">Compressed gas cylinder storage and handling</span>)</td><td><span class="ltr">11</span></td></tr>
+<tr><td>شلنگ‌ها و اتصالات گاز (<span class="ltr">Gas hoses and connections</span>)</td><td><span class="ltr">12</span></td></tr>
+<tr><td>تابش فرابنفش (<span class="ltr">Ultraviolet radiation</span>)</td><td><span class="ltr">12</span></td></tr>
+<tr><td>نمادهای هشدار (<span class="ltr">Warning symbols</span>)</td><td><span class="ltr">13</span></td></tr>
+<tr><td>کدبندی رنگی (<span class="ltr">Color coding</span>)</td><td><span class="ltr">14</span></td></tr>
+<tr><td>عملیات با شعله (<span class="ltr">Flame operation</span>)</td><td><span class="ltr">15</span></td></tr>
+<tr><td>حلال‌های قابل اشتعال (<span class="ltr">Flammable solvents</span>)</td><td><span class="ltr">15</span></td></tr>
+<tr><td>گازها و سیلندرهای فشرده برای عملیات با شعله (<span class="ltr">Compressed gases and cylinders for flame operation</span>)</td><td><span class="ltr">16</span></td></tr>
+<tr><td>استیلن (<span class="ltr">Acetylene</span>)</td><td><span class="ltr">17</span></td></tr>
+<tr><td>اکسید نیترو (<span class="ltr">Nitrous oxide</span>)</td><td><span class="ltr">18</span></td></tr>
+<tr><td>مشعل‌ها (<span class="ltr">Burners</span>)</td><td><span class="ltr">18</span></td></tr>
+<tr><td>مه‌پاش (<span class="ltr">Nebulizer</span>)</td><td><span class="ltr">19</span></td></tr>
+<tr><td>تلهٔ مایع (<span class="ltr">Liquid trap</span>)</td><td><span class="ltr">20</span></td></tr>
+<tr><td>خطرات گرمایی (<span class="ltr">Heat hazards</span>)</td><td><span class="ltr">21</span></td></tr>
+<tr><td>اسید پرکلریک (<span class="ltr">Perchloric acid</span>)</td><td><span class="ltr">21</span></td></tr>
+<tr><td>بازگشت شعله (<span class="ltr">Flashbacks</span>)</td><td><span class="ltr">22</span></td></tr>
+</table>
+
+<a id="p4" class="pageanchor"></a>
+<h3 id="s12">فهرست مطالب (ادامه)</h3>
+<table>
+<tr><th>عنوان</th><th>صفحه</th></tr>
+<tr><td>در صورت وقوع بازگشت شعله چه باید کرد (<span class="ltr">What to do in the Event of a Flashback</span>)</td><td><span class="ltr">25</span></td></tr>
+<tr><td>از سرگیری عملیات پس از بازگشت شعله (<span class="ltr">Resuming Operation after a Flashback</span>)</td><td><span class="ltr">25</span></td></tr>
+<tr><td>عملیات کوره و زیمن (<span class="ltr">Furnace and Zeeman operation</span>)</td><td><span class="ltr">26</span></td></tr>
+<tr><td>گازها (<span class="ltr">Gases</span>)</td><td><span class="ltr">26</span></td></tr>
+<tr><td>خطرات گرمایی (<span class="ltr">Heat hazards</span>)</td><td><span class="ltr">26</span></td></tr>
+<tr><td>بخارها و دودها (<span class="ltr">Vapors and fumes</span>)</td><td><span class="ltr">26</span></td></tr>
+<tr><td>تابش <span class="ltr">UV</span> (<span class="ltr">UV radiation</span>)</td><td><span class="ltr">26</span></td></tr>
+<tr><td>میدان مغناطیسی (فقط زیمن) (<span class="ltr">Magnetic field (Zeeman only)</span>)</td><td><span class="ltr">26</span></td></tr>
+<tr><td><b>۲ ـ مقدمه (<span class="ltr">Introduction</span>)</b></td><td><span class="ltr">27</span></td></tr>
+<tr><td>مروری بر دستگاه (<span class="ltr">Instrument Overview</span>)</td><td><span class="ltr">28</span></td></tr>
+<tr><td>نمای جلوِ دستگاه‌های شعله‌ای (<span class="ltr">Flame instruments front view</span>)</td><td><span class="ltr">28</span></td></tr>
+<tr><td>نمای پشت دستگاه‌های شعله‌ای (<span class="ltr">Flame instruments back view</span>)</td><td><span class="ltr">29</span></td></tr>
+<tr><td>نمای جلوِ دستگاه‌های کوره‌ای (زیمن) (<span class="ltr">Furnace (Zeeman) instruments front view</span>)</td><td><span class="ltr">30</span></td></tr>
+<tr><td>نمای پشت دستگاه کوره‌ای (زیمن) (<span class="ltr">Furnace (Zeeman) instrument back view</span>)</td><td><span class="ltr">31</span></td></tr>
+<tr><td>نمای جلوِ دستگاه‌های کوره‌ای (<span class="ltr">D2</span>) (با نصب لوازم جانبی <span class="ltr">240FS with GTA 120 accessory fitted</span>)</td><td><span class="ltr">32</span></td></tr>
+<tr><td>نمای پشت دستگاه‌های کوره‌ای (<span class="ltr">D2</span>) (با نصب لوازم جانبی <span class="ltr">240FS with GTA 120 accessory fitted</span>)</td><td><span class="ltr">33</span></td></tr>
+<tr><td>الزامات نصب (<span class="ltr">Installation requirements</span>)</td><td><span class="ltr">33</span></td></tr>
+<tr><td>اتصالات الکتریکی (<span class="ltr">Electrical Connections</span>)</td><td><span class="ltr">34</span></td></tr>
+<tr><td>تأمین گازها (<span class="ltr">Gas supplies</span>)</td><td><span class="ltr">36</span></td></tr>
+<tr><td><b>۳ ـ نصب (<span class="ltr">Installation</span>)</b></td><td><span class="ltr">37</span></td></tr>
+<tr><td>الزامات رایانه (<span class="ltr">PC requirements</span>)</td><td><span class="ltr">37</span></td></tr>
+<tr><td>مروری بر رویهٔ نصب (<span class="ltr">Installation procedure overview</span>)</td><td><span class="ltr">38</span></td></tr>
+<tr><td>ارتباطات <span class="ltr">GPIB</span></td><td><span class="ltr">38</span></td></tr>
+<tr><td>نصب مبدل <span class="ltr">USB-GPIB</span> (<span class="ltr">Installing the USB-GPIB converter</span>)</td><td><span class="ltr">38</span></td></tr>
+<tr><td>اتصال و پیکربندی سیستم دوتایی اسپکترومتر <span class="ltr">Agilent AA Duo</span></td><td><span class="ltr">39</span></td></tr>
+</table>
+
+<a id="p5" class="pageanchor"></a>
+<h3 id="s13">فهرست مطالب (ادامه)</h3>
+<table>
+<tr><th>عنوان</th><th>صفحه</th></tr>
+<tr><td>راه‌اندازی برای عملیات دوتایی و اتصال کابل‌های <span class="ltr">IEEE</span> (<span class="ltr">Setting up for Duo operation and connecting the IEEE cables</span>)</td><td><span class="ltr">39</span></td></tr>
+<tr><td>پیکربندی نشانی‌های <span class="ltr">IEEE</span> برای عملیات <span class="ltr">Agilent AA-Duo</span></td><td><span class="ltr">40</span></td></tr>
+<tr><td>پیکربندی نمونه‌بردار خودکار <span class="ltr">SPS 4</span></td><td><span class="ltr">41</span></td></tr>
+<tr><td>تعیین درگاه <span class="ltr">COM</span> مربوط به <span class="ltr">SPS 4</span></td><td><span class="ltr">42</span></td></tr>
+<tr><td>پیکربندی نرم‌افزار برای استفاده از نمونه‌برداری دستی</td><td><span class="ltr">42</span></td></tr>
+<tr><td>رابط‌های <span class="ltr">USB</span> به <span class="ltr">RS-232</span></td><td><span class="ltr">43</span></td></tr>
+<tr><td>راه‌اندازی نرم‌افزار <span class="ltr">SpectrAA</span></td><td><span class="ltr">44</span></td></tr>
+<tr><td>یادداشت‌های انتشار و بولتن وضعیت نرم‌افزار <span class="ltr">SpectrAA</span></td><td><span class="ltr">44</span></td></tr>
+<tr><td>نصب درایورهای گزینهٔ دوربین کورهٔ <span class="ltr">Tube-CAM</span></td><td><span class="ltr">45</span></td></tr>
+<tr><td>راه‌اندازی چاپگر (<span class="ltr">Printer setup</span>)</td><td><span class="ltr">45</span></td></tr>
+<tr><td>عیب‌یابی (<span class="ltr">Troubleshooting</span>)</td><td><span class="ltr">45</span></td></tr>
+<tr><td>ماژول نصب خدمات (<span class="ltr">Service installation module</span>)</td><td><span class="ltr">45</span></td></tr>
+<tr><td><b>۴ ـ مروری بر نرم‌افزار (<span class="ltr">Software Overview</span>)</b></td><td><span class="ltr">47</span></td></tr>
+<tr><td>راه‌اندازی نرم‌افزار <span class="ltr">SpectrAA</span></td><td><span class="ltr">47</span></td></tr>
+<tr><td>پنجره‌های <span class="ltr">SpectrAA</span></td><td><span class="ltr">47</span></td></tr>
+<tr><td>صفحهٔ نمایه (<span class="ltr">Index page</span>)</td><td><span class="ltr">47</span></td></tr>
+<tr><td>پنجرهٔ برگهٔ کاری (<span class="ltr">Worksheet window</span>)</td><td><span class="ltr">48</span></td></tr>
+<tr><td>پنجرهٔ گزارش‌ها (<span class="ltr">Reports window</span>)</td><td><span class="ltr">49</span></td></tr>
+<tr><td>پنجرهٔ مدیریت (<span class="ltr">Administration window</span>)</td><td><span class="ltr">50</span></td></tr>
+<tr><td>کار با نرم‌افزار <span class="ltr">SpectrAA</span></td><td><span class="ltr">50</span></td></tr>
+<tr><td>نوار منو (<span class="ltr">Menu bar</span>)</td><td><span class="ltr">50</span></td></tr>
+<tr><td>نوار ابزار (<span class="ltr">Toolbar</span>)</td><td><span class="ltr">50</span></td></tr>
+<tr><td>جعبه‌های محاوره‌ای (<span class="ltr">Dialog boxes</span>)</td><td><span class="ltr">50</span></td></tr>
+<tr><td>راهنما (<span class="ltr">Help</span>)</td><td><span class="ltr">51</span></td></tr>
+<tr><td>جست‌وجو در راهنما (<span class="ltr">Searching for help</span>)</td><td><span class="ltr">51</span></td></tr>
+</table>
+
+<a id="p6" class="pageanchor"></a>
+<h3 id="s14">فهرست مطالب (ادامه)</h3>
+<table>
+<tr><th>عنوان</th><th>صفحه</th></tr>
+<tr><td><b>۵ ـ شروع کار (<span class="ltr">Getting Started</span>)</b></td><td><span class="ltr">53</span></td></tr>
+<tr><td>راه‌اندازی دستگاه (<span class="ltr">Instrument setup</span>)</td><td><span class="ltr">53</span></td></tr>
+<tr><td>اتصالات (<span class="ltr">Connections</span>)</td><td><span class="ltr">53</span></td></tr>
+<tr><td>برق (<span class="ltr">Power</span>)</td><td><span class="ltr">54</span></td></tr>
+<tr><td>جابه‌جایی دستگاه (<span class="ltr">Moving your instrument</span>)</td><td><span class="ltr">55</span></td></tr>
+<tr><td>راه‌اندازی سیستم (<span class="ltr">Starting the system</span>)</td><td><span class="ltr">55</span></td></tr>
+<tr><td>چک‌لیست پیش از تجزیه (<span class="ltr">Pre-analysis checklist</span>)</td><td><span class="ltr">55</span></td></tr>
+<tr><td><b>۶ ـ نگهداری و عیب‌یابی (<span class="ltr">Maintenance and Troubleshooting</span>)</b></td><td><span class="ltr">57</span></td></tr>
+<tr><td>برنامهٔ زمانی (<span class="ltr">Schedule</span>)</td><td><span class="ltr">58</span></td></tr>
+<tr><td>روزانه ـ پیش از بهره‌برداری (<span class="ltr">Daily – before operation</span>)</td><td><span class="ltr">58</span></td></tr>
+<tr><td>روزانه ـ پس از بهره‌برداری (<span class="ltr">Daily – after operation</span>)</td><td><span class="ltr">58</span></td></tr>
+<tr><td>هفتگی (<span class="ltr">Weekly</span>)</td><td><span class="ltr">58</span></td></tr>
+<tr><td>سالانه (<span class="ltr">Yearly</span>)</td><td><span class="ltr">59</span></td></tr>
+<tr><td>تمیزکاری (<span class="ltr">Cleaning</span>)</td><td><span class="ltr">59</span></td></tr>
+<tr><td>سطوح دستگاه (<span class="ltr">Instrument surfaces</span>)</td><td><span class="ltr">59</span></td></tr>
+<tr><td>پنجره‌ها (<span class="ltr">Windows</span>)</td><td><span class="ltr">60</span></td></tr>
+<tr><td>فیلترها (<span class="ltr">Filters</span>)</td><td><span class="ltr">60</span></td></tr>
+<tr><td>سیلندرهای گاز (<span class="ltr">Gas cylinders</span>)</td><td><span class="ltr">60</span></td></tr>
+<tr><td>پیشگیری از بازگشت شعله (<span class="ltr">Preventing flashbacks</span>)</td><td><span class="ltr">61</span></td></tr>
+<tr><td>قطعات یدکی (<span class="ltr">Spare parts</span>)</td><td><span class="ltr">61</span></td></tr>
+</table>
+
+<a id="p7" class="pageanchor"></a>
+<div class="chapnav"><a href="#ch1">فصل ۱ ـ رویه‌های ایمنی و خطرات →</a></div>
+</section>
+<section class="chapbox" id="ch1">
+<h2 class="chap">۱ ـ رویه‌های ایمنی و خطرات (<span class="ltr">Safety Practices and Hazards</span>)</h2>
+<ul>
+<li>عمومی (<span class="ltr">General</span>) ـ <span class="ltr">7</span></li>
+<li>مستندات <span class="ltr">Agilent AA</span> ـ <span class="ltr">8</span></li>
+<li>تأیید وضعیت ایمن (<span class="ltr">Verifying safe state</span>) ـ <span class="ltr">8</span></li>
+<li>خطرات الکتریکی (<span class="ltr">Electrical hazards</span>) ـ <span class="ltr">9</span></li>
+<li>گرما، بخارها و دودها (<span class="ltr">Heat, vapors and fumes</span>) ـ <span class="ltr">10</span></li>
+<li>ذخیره‌سازی و جابه‌جایی سیلندر گاز فشرده (<span class="ltr">Compressed gas cylinder storage and handling</span>) ـ <span class="ltr">11</span></li>
+<li>شلنگ‌ها و اتصالات گاز (<span class="ltr">Gas hoses and connections</span>) ـ <span class="ltr">12</span></li>
+<li>تابش فرابنفش (<span class="ltr">Ultraviolet radiation</span>) ـ <span class="ltr">12</span></li>
+<li>نمادهای هشدار (<span class="ltr">Warning symbols</span>) ـ <span class="ltr">13</span></li>
+<li>کدبندی رنگی (<span class="ltr">Color coding</span>) ـ <span class="ltr">14</span></li>
+<li>عملیات با شعله (<span class="ltr">Flame operation</span>) ـ <span class="ltr">15</span></li>
+<li>بازگشت شعله (<span class="ltr">Flashbacks</span>) ـ <span class="ltr">22</span></li>
+<li>عملیات کوره و زیمن (<span class="ltr">Furnace and Zeeman operation</span>) ـ <span class="ltr">26</span></li>
+</ul>
+<h3 id="s15">عمومی (<span class="ltr">General</span>)</h3>
+<p>دستگاه <span class="ltr">Agilent AA</span> و لوازم جانبی آن با دقت طراحی شده‌اند تا هنگامی که به‌درستی استفاده شوند، سامانه‌ای تحلیلی دقیق، سریع، انعطاف‌پذیر و ایمن داشته باشید. اگر تجهیزات به شیوه‌ای غیر از شیوهٔ مشخص‌شده توسط سازنده استفاده شوند، حفاظت ارائه‌شده توسط تجهیزات ممکن است مختل شود.</p>
+<p>بهره‌برداری از یک اسپکترومتر جذب اتمی می‌تواند شامل استفاده از گازهای فشرده، شعله‌ها و مواد خطرناک، از جمله مایعات خورنده و مایعات قابل اشتعال، باشد. استفادهٔ ناشیانه، نادرست یا بی‌احتیاط از این دستگاه می‌تواند خطرات انفجار، خطرات آتش‌سوزی یا خطرات دیگری ایجاد کند که می‌توانند باعث مرگ، جراحت جدی پرسنل، یا آسیب شدید به تجهیزات و اموال شوند.</p>
+<p>اطلاعات مربوط به رویه‌های ایمنی همراه با دستگاه و دفترچه‌های بهره‌برداری شما ارائه می‌شود و همچنین در دفترچه‌های لوازم جانبی <span class="ltr">Agilent</span> شما مورد ارجاع قرار می‌گیرد. پیش از استفاده از دستگاه یا لوازم جانبی خود، این رویه‌های ایمنی را به‌طور کامل بخوانید. همهٔ رویه‌های ایمنی مربوط را همیشه رعایت کنید. رویه‌های ایمنی شرح داده‌شده در زیر برای کمک به بهره‌برداری ایمن از دستگاه ارائه شده‌اند. پیش از اقدام به بهره‌برداری از دستگاه، هر موضوع ایمنی را به‌طور کامل بخوانید</p>
+
+<a id="p8" class="pageanchor"></a>
+<p>(ادامهٔ صفحهٔ قبل) دستگاه و همیشه اسپکترومتر را مطابق با این رویه‌های ایمنی بهره‌برداری کنید. فقط اپراتورهای آموزش‌دیده باید از این دستگاه استفاده کنند.</p>
+<h3 id="s16">مستندات <span class="ltr">Agilent AA</span></h3>
+<p>این دفترچه نصب دستگاه‌های سری <span class="ltr">240/280</span> ‏<span class="ltr">Agilent AA</span> را پوشش می‌دهد. دستورالعمل‌های نصب، بهره‌برداری و نگهداری دستگاه‌ها و اجزا در راهنمای <span class="ltr">SpectrAA Help</span> (نگاه کنید به صفحهٔ <span class="ltr">51</span>) آمده است. دستورالعمل‌های بهره‌برداری از سامانهٔ پمپ ورود نمونه (<span class="ltr">SIPS</span>) و سایر لوازم جانبی <span class="ltr">AA</span> در دفترچه‌های همراه لوازم جانبی یا در راهنمای <span class="ltr">SpectrAA Help</span> ارائه شده است.</p>
+<h3 id="s17">قراردادها (<span class="ltr">Conventions</span>)</h3>
+<p>قراردادهای زیر در سراسر این دفترچه به کار رفته‌اند:</p>
+<ul>
+<li>گیومه‌های تکی (‘ ’) نشان‌دهندهٔ انتخابی هستند که می‌توانید از میان چند گزینه انجام دهید، مانند دکمه‌های رادیویی، کادرهای انتخاب (چک‌باکس‌ها) و اقلام نرم‌افزاری.</li>
+<li>حروف بزرگ (<span class="ltr">ALL CAPITALS</span>) نشان‌دهندهٔ متنی هستند که باید از روی صفحه‌کلید تایپ کنید (برای مثال، در پرامپت <span class="ltr">SETUP</span> را تایپ کنید).</li>
+</ul>
+<h3 id="s18">پیام‌های دیگر (<span class="ltr">Other messages</span>)</h3>
+<p>پیام‌های دیگر در دفترچه و در راهنمای برخط، در جاهایی که مناسب است، ظاهر می‌شوند و توصیه‌ها، اطلاعات خاصِ مربوط به موضوع، یا نکته‌های مفید را توضیح می‌دهند.</p>
+<div class="note"><b>توجه:</b> پیام «توجه» (<span class="ltr">Note</span>) برای ارائهٔ توصیه یا اطلاعات به کار می‌رود.</div>
+<h3 id="s19">تأیید وضعیت ایمن (<span class="ltr">Verifying safe state</span>)</h3>
+<p>احتیاط‌های ایمنی عمومی زیر باید در همهٔ مراحل بهره‌برداری، نگهداری و سرویس این دستگاه رعایت شوند. برای اطمینان از ایمنی مستمر دستگاه پس از رویه‌های نگهداری یا سرویس، تأیید کنید که دستگاه برای کاربر به وضعیت ایمن بازگردانده شده است. این کار شامل انجام بررسی‌های عملکردی برای تأیید این است که سامانه‌های ایمنی دستگاه</p>
+
+<a id="p9" class="pageanchor"></a>
+<p>(ادامه) به‌درستی کار می‌کنند. وضعیت عمومی دستگاه را در حین بهره‌برداری از نظر فرسودگی یا نشانه‌های خوردگی که احتمالاً عملکرد یا ایمنی را مختل می‌کنند بررسی کنید. عدم رعایت این احتیاط‌ها یا هشدارهای خاص در جاهای دیگر این دفترچه، استانداردهای ایمنیِ طراحی، ساخت و کاربرد موردنظر دستگاه را نقض می‌کند. <span class="ltr">Agilent Technologies</span> در قبال عدم رعایت این الزامات توسط مشتری هیچ مسئولیتی نمی‌پذیرد.</p>
+<h3 id="s20">خطرات الکتریکی (<span class="ltr">Electrical hazards</span>)</h3>
+<p>دستگاه و لوازم جانبی حاوی مدارها، دستگاه‌ها و قطعاتی هستند که در ولتاژهای خطرناک کار می‌کنند. تماس با این مدارها، دستگاه‌ها و قطعات می‌تواند باعث مرگ، جراحت جدی یا شوک الکتریکی دردناک شود. پنل‌ها و پوشش‌هایی که با بست‌هایی نگه داشته شده‌اند و برای برداشتن آن‌ها استفاده از ابزار لازم است، باید فقط توسط مهندسان خدمات میدانی <span class="ltr">Agilent</span> باز شوند. برای تعیین اینکه کدام بخش‌ها در دسترس اپراتور هستند، به دفترچه‌ها یا برچسب‌های محصولِ همراه رایانه، نمایشگر، چاپگر/رسم‌کننده (پلاتر)، سامانهٔ خنک‌کننده با آب و پمپ خلأ (در صورت نیاز) خود مراجعه کنید.</p>
+<p>اعمال ولتاژ تغذیهٔ نادرست، اتصال دستگاه به یک پریز تغذیهٔ نادرست‌سیم‌کشی‌شده، یا نبودِ اتصال زمین الکتریکی مناسب می‌تواند خطر آتش‌سوزی یا خطر شوک بالقوهٔ جدی ایجاد کند. این امر می‌تواند به دستگاه و هرگونه تجهیزات جانبی متصل به آن آسیب جدی برساند.</p>
+<p>همیشه از یک پریز سه‌سیمه با اتصال زمین استفاده کنید که برای بار به اندازهٔ کافی مجاز باشد. نصب باید با مقررات ایمنی محلی و ملی مطابقت داشته باشد. فقط از سیم برق عرضه‌شده توسط <span class="ltr">Agilent</span> استفاده کنید. سیم برق را فقط با سیمی معادل سیم مشخص‌شده در راهنمای آماده‌سازی محل <span class="ltr">AA Site Preparation Guide</span> تعویض کنید.</p>
+<p>دستگاه را به منبع تغذیهٔ برق شهر متصل نکنید تا زمانی که مطمئن شده‌اید ولتاژ بهره‌برداری برای منبع تغذیهٔ برق شهر در پریز خاص آزمایشگاه شما که تجهیزات به آن متصل می‌شود، به‌درستی تنظیم شده است.</p>
+<div class="warn"><b>هشدار:</b> خطر شوک الکتریکی. برای جلوگیری از شوک الکتریکی، این تجهیزات باید پیش از سرویس از منبع تغذیهٔ برق شهر جدا شوند.</div>
+
+<a id="p10" class="pageanchor"></a>
+<h3 id="s21">گرما، بخارها و دودها (<span class="ltr">Heat, vapors and fumes</span>)</h3>
+<p>گرما، بخارها و دودهای تولیدشده توسط روش‌های شعله، کوره و تولید بخار می‌توانند برای پرسنل خطرناک باشند.</p>
+<p>گرما، بخارها و دودها باید توسط یک سامانهٔ اگزاست (هواکش) از دستگاه خارج شوند. دستگاه باید به یک آرایش خودبسنده شامل هود جمع‌آوری، کانال‌ها و فن اگزاست تهویه شود. سامانه باید به هوای بیرون تهویه شود، هرگز در داخل ساختمان تهویه نشود. خروجی سامانه را چنان قرار دهید که اگزاست نتواند از طریق هیچ در، پنجره، ورودی تهویهٔ مطبوع یا هواکش دیگری دوباره وارد ساختمان شود. سامانه را مطابق قوانین و مقررات محلی تهویه احداث کنید.</p>
+<p>سامانهٔ اگزاست باید نرخ تهویهٔ اگزاستی حداقل <span class="ltr">6</span> متر مکعب در دقیقه (<span class="ltr">200 cfm</span>) فراهم کند. فن اگزاست را حداقل <span class="ltr">3</span> متر (<span class="ltr">10</span> فوت) دورتر از شعله و تا حد امکان نزدیک به خروجی قرار دهید. موتور باید دور از گازهای داغ نصب شود و نباید از قطعات پلاستیکی استفاده شود زیرا ذوب خواهند شد. در انتهای خروجی سامانه یک دمپر برگشت (ضد جریان برگشتی) نصب کنید. منبع تغذیهٔ فن اگزاست را به یک نشانگر نزدیک دستگاه مجهز کنید تا روشن یا خاموش بودن فن اگزاست را نشان دهد. همیشه پیش از روشن‌کردن شعله، فن اگزاست را روشن کنید.</p>
+<p>از کانال‌های نسوز مطابق با مقررات محلی پیشگیری از آتش‌سوزی خود استفاده کنید. کانال‌ها را دور از اعلام‌کننده‌های آتش، سرهای آب‌پاش و سایر دستگاه‌های حساس به گرما قرار دهید. در کانال‌ها اتصال لحیمی ایجاد نکنید ــ اگزاست داغ در کانال ممکن است اتصال را ذوب کند.</p>
+<p>سامانه را به‌طور منظم با آزمایش دود بررسی کنید تا از کارکرد سامانهٔ اگزاست اطمینان حاصل شود.</p>
+<p>هنگام بهره‌برداری از اسپکترومتر جذب اتمی، همیشه دودکش (<span class="ltr">Chimney</span>) را در جای خود داشته باشید تا تهویهٔ صحیح تضمین شود.</p>
+
+<a id="p11" class="pageanchor"></a>
+<h3 id="s22">ذخیره‌سازی و جابه‌جایی سیلندر گاز فشرده (<span class="ltr">Compressed gas cylinder storage and handling</span>)</h3>
+<p>همهٔ گازهای فشرده (غیر از هوا) در صورت نشت به اتمسفر می‌توانند خطر ایجاد کنند.</p>
+<div class="warn"><b>هشدار:</b> خطر انفجار، خطر آتش‌سوزی، گاز سمی. حتی نشت‌های کوچک در سامانه‌های تأمین گاز نیز می‌توانند خطرناک باشند. یک نشت می‌تواند خطر انفجار، خطر آتش‌سوزی ایجاد کند یا می‌تواند به اتمسفر کم‌اکسیژن منجر شود. چنین خطرهایی می‌توانند باعث مرگ، جراحت جدی، خفگی، اثرات بیهوش‌کننده و آسیب جدی به تجهیزات و اموال شوند.</div>
+<h4 id="s23">الزامات سیلندر (<span class="ltr">Cylinder requirements</span>):</h4>
+<ul>
+<li>دقیقاً مطابق با قوانین و مقررات ایمنی محلی ذخیره و جابه‌جا شوند.</li>
+<li>فقط در وضعیت عمودی استفاده و ذخیره شوند.</li>
+<li>به یک سازهٔ ثابت یا یک پایهٔ سیلندرِ به‌درستی ساخته‌شده مهار شوند.</li>
+<li>در ناحیه‌ای با تهویهٔ کافی ذخیره شوند تا از تجمع سمی یا انفجاری جلوگیری شود.</li>
+<li>فقط روی یک ترولی (چرخ‌دستی) به‌درستی ساخته‌شده جابه‌جا شوند.</li>
+<li>هرگز سیلندرهای گاز را نزدیک منبع اشتعال یا در وضعیتی که در معرض گرمای مستقیم باشد قرار ندهید.</li>
+<li>سیلندرها را خنک نگه دارید. این قاعده در مورد هر سیلندر گاز فشرده اعمال می‌شود. سیلندرها دارای وسایل تخلیهٔ فشار هستند که در صورتی که دما از <span class="ltr">52 °C (125 °F)</span> فراتر رود، محتویات سیلندر را آزاد خواهند کرد.</li>
+<li>اطمینان حاصل کنید که همهٔ سیلندرها به‌وضوح برچسب‌گذاری شده‌اند تا هیچ تردیدی دربارهٔ محتویات آن‌ها وجود نداشته باشد. اگر برچسب سیلندر خوانا نیست، از سیلندر استفاده نکنید ــ آن را به تأمین‌کنندهٔ خود بازگردانید.</li>
+<li>همیشه پیش از اتصال سیلندر به دستگاه، اطمینان حاصل کنید که سیلندر درست را دارید.</li>
+<li>فقط از رگولاتورها و اتصال‌دهنده‌های شلنگ تأییدشده استفاده کنید.</li>
+<li>هرگز تلاش نکنید سیلندری را دوباره پر کنید.</li>
+</ul>
+
+<a id="p12" class="pageanchor"></a>
+<p>برای اتصالات سیلندر، برای سوخت از اتصالات رزوهٔ چپ‌گرد و برای گازهای پشتیبان از اتصالات رزوهٔ راست‌گرد استفاده می‌شود.</p>
+<p>هنگامی که برنامهٔ تحلیلی شما کامل شد، یا در پایان روز کاری، همیشه اطمینان حاصل کنید که همهٔ منابع گاز در سیلندر خاموش شده‌اند.</p>
+<p>اگر هوا از یک کمپرسور تأمین می‌شود، همهٔ رطوبت باید پیش از تأمین هوا به ماژول کنترل گاز از آن گرفته شود. رطوبت می‌تواند بر لوله‌ها و اجزای داخلی سامانهٔ کنترل گاز اثر بگذارد و موقعیت بالقوهٔ خطرناکی ایجاد کند.</p>
+<h3 id="s24">شلنگ‌ها و اتصالات گاز (<span class="ltr">Gas hoses and connections</span>)</h3>
+<p>فقط از رگولاتورها، اتصال‌دهنده‌ها و فیتینگ‌های تأییدشده استفاده کنید. در صورت هرگونه تردید، با تأمین‌کنندهٔ گاز محلی یا نمایندهٔ <span class="ltr">Agilent</span> خود مشورت کنید.</p>
+<p>اطمینان حاصل کنید که همهٔ اتصال‌دهنده‌ها و شلنگ‌های گاز به‌درستی مونتاژ شده‌اند.</p>
+<p>شلنگ‌های گاز را چنان بچینید که آسیب نبینند، روی آن‌ها پا گذاشته نشود، یا چیزی روی آن‌ها نیفتد.</p>
+<p>هرگز از شلنگ‌های ریش‌ریش‌شده یا آسیب‌دیده استفاده نکنید.</p>
+<p>پیش از استفاده از دستگاه، هر روز آزمایش نشت را در همهٔ اتصالات و آب‌بندها انجام دهید. نشت را با برس و آب صابون یا با محلول اختصاصی نشت‌یابی آزمایش کنید. هرگز هنگام آزمایش نشت از شعلهٔ برهنه استفاده نکنید.</p>
+<h3 id="s25">تابش فرابنفش (<span class="ltr">Ultraviolet radiation</span>)</h3>
+<p>شعله‌ها، لامپ‌های کاتد توخالی و لامپ‌های دوتریم تابش فرابنفش خطرناک منتشر می‌کنند. این تابش می‌تواند به چشم‌ها و پوست انسان آسیب جدی برساند.</p>
+<ul>
+<li>همیشه عینک ایمنی منطبق بر یک استاندارد تأییدشده بپوشید که برای محافظت از چشم‌ها در برابر تابش فرابنفش گواهی شده یا به‌نحوی دیگر تضمین شده باشد.</li>
+<li>هرگز مستقیماً به نوری که لامپ کاتد توخالی منتشر می‌کند نگاه نکنید.</li>
+<li>هنگام استفاده از شعله، همیشه اسپکترومتر خود را با سپر شعله (<span class="ltr">Flame Shield</span>) بسته، و با پنل جلویی محفظهٔ نمونه و دودکش در جای خود بهره‌برداری کنید.</li>
+</ul>
+
+<a id="p13" class="pageanchor"></a>
+<h3 id="s26">نمادهای هشدار (<span class="ltr">Warning symbols</span>)</h3>
+<p>در زیر فهرستی از نمادهایی آمده است که همراه با هشدارها در این دفترچه و روی اسپکترومتر ظاهر می‌شوند. خطر توصیف‌شده توسط آن‌ها نیز نشان داده شده است. یک آیکن هشدار نشان‌دهندهٔ آغاز متن هشدار است:</p>
+<div class="warn"><b>هشدار:</b> <span class="ltr">WARNING</span> — یک نماد مثلثی نشان‌دهندهٔ هشدار است. معنای نمادهایی که در کنار هشدارها در مستندات یا روی خود دستگاه ظاهر می‌شوند به شرح زیر است:</div>
+<figure><a href="img/pages/page-13.png" target="_blank" rel="noopener"><img class="pagerender" src="img/pages/page-13.png" alt="صفحهٔ نمادهای هشدار دفترچه"></a><figcaption>نمادهای هشدار (شکل دفترچه، صفحهٔ <span class="ltr">13</span>؛ تصویر کامل صفحه با نمادهای مثلثی)</figcaption></figure>
+<table>
+<tr><th>نماد هشدار</th><th>معنا</th></tr>
+<tr><td>مایعات خورنده (<span class="ltr">Corrosive liquids</span>)</td><td>مایعات خورنده</td></tr>
+<tr><td>شوک الکتریکی (<span class="ltr">Electrical shock</span>)</td><td>شوک الکتریکی</td></tr>
+<tr><td>خطر انفجار (<span class="ltr">Explosion hazard</span>)</td><td>خطر انفجار</td></tr>
+<tr><td>خطر برای چشم (<span class="ltr">Eye hazard</span>)</td><td>خطر برای چشم</td></tr>
+<tr><td>خطر آتش‌سوزی (<span class="ltr">Fire hazard</span>)</td><td>خطر آتش‌سوزی</td></tr>
+<tr><td>وزن سنگین (خطر برای پاها) (<span class="ltr">Heavy weight (danger to feet)</span>)</td><td>وزن سنگین (خطر برای پاها)</td></tr>
+<tr><td>وزن سنگین (خطر برای دست‌ها) (<span class="ltr">Heavy weight (danger to hands)</span>)</td><td>وزن سنگین (خطر برای دست‌ها)</td></tr>
+<tr><td>سطح داغ (<span class="ltr">Hot surface</span>)</td><td>سطح داغ</td></tr>
+<tr><td>میدان مغناطیسی (<span class="ltr">Magnetic field</span>)</td><td>میدان مغناطیسی</td></tr>
+<tr><td>قطعهٔ متحرک (<span class="ltr">Moving part</span>)</td><td>قطعهٔ متحرک</td></tr>
+<tr><td>گازهای سمی (<span class="ltr">Noxious gases</span>)</td><td>گازهای سمی</td></tr>
+<tr><td>شیء تیز (<span class="ltr">Sharp object</span>)</td><td>شیء تیز</td></tr>
+<tr><td>مادهٔ سمی (<span class="ltr">Toxic material</span>)</td><td>مادهٔ سمی</td></tr>
+</table>
+<p>همهٔ هشدارها و احتیاط‌ها را با دقت بخوانید و همیشه آن‌ها را رعایت کنید.</p>
+<p>نماد زیر ممکن است روی برچسب‌های هشدار چسبیده به دستگاه استفاده شود. هنگامی که این نماد را می‌بینید، برای یافتن رویهٔ صحیحِ مورد اشاره در آن برچسب هشدار، به دفترچهٔ بهره‌برداری یا سرویس مربوط مراجعه کنید. (این نماد یک مثلث هشدار سیاه با علامت تعجب است؛ نگاه کنید به تصویر کامل صفحهٔ بالا.)</p>
+<p>نمادهای زیر ممکن است روی دستگاه برای اطلاع شما ظاهر شوند.</p>
+
+<a id="p14" class="pageanchor"></a>
+<table>
+<tr><th>نماد</th><th>معنا</th></tr>
+<tr><td><span class="ltr">I</span></td><td>برق شهر روشن (<span class="ltr">Mains power on</span>)</td></tr>
+<tr><td><span class="ltr">0</span></td><td>برق شهر خاموش (<span class="ltr">Mains power off</span>)</td></tr>
+<tr><td><img src="img/p14-01.png" alt="نماد فیوز"></td><td>فیوز (<span class="ltr">Fuse</span>)</td></tr>
+<tr><td><img src="img/p14-02.png" alt="نماد جریان متناوب تک‌فاز"></td><td>جریان متناوب تک‌فاز (<span class="ltr">Single phase alternating current</span>)</td></tr>
+<tr><td><span class="ltr">&#9608;</span></td><td>شعله خاموش (<span class="ltr">Flame off</span>)</td></tr>
+<tr><td><img src="img/p14-03.png" alt="نماد شعله روشن"></td><td>شعله روشن (<span class="ltr">Flame on</span>)</td></tr>
+<tr><td><span class="ltr">&#9728;</span></td><td>نشان‌دهندهٔ وجود لامپ (<span class="ltr">Indicates lamp present</span>)</td></tr>
+<tr><td><img src="img/p14-04.png" alt="نماد جداکردن همهٔ دوشاخه‌های برق"></td><td>همهٔ دوشاخه‌های برق را جدا کنید. (<span class="ltr">Disconnect all power plugs.</span>)</td></tr>
+<tr><td><img src="img/p14-05.png" alt="نماد احتیاط: جداکردن همهٔ منابع، خطر شوک الکتریکی"><div class="caution"><b>احتیاط:</b> همهٔ منابع را جدا کنید، خطر شوک الکتریکی (<span class="ltr">Caution, disconnect all supplies, risk of electric shock</span>)</div></td><td>احتیاط: همهٔ منابع را جدا کنید، خطر شوک الکتریکی</td></tr>
+</table>
+<h3 id="s27">کدبندی رنگی (<span class="ltr">Color coding</span>)</h3>
+<p>چراغ‌های نشانگر مختلفی که روی دستگاه‌های <span class="ltr">Agilent</span> و لوازم جانبی مرتبط ظاهر می‌شوند، برای نشان دادن وضعیت دستگاه یا لوازم جانبی، رنگ‌کدگذاری شده‌اند.</p>
+<ul>
+<li>چراغ سبز نشان می‌دهد که دستگاه در حالت عادی/آماده‌به‌کار (<span class="ltr">normal/standby mode</span>) است.</li>
+<li>چراغ نارنجی نشان می‌دهد که یک خطر بالقوه وجود دارد.</li>
+<li>چراغ آبی نشان می‌دهد که مداخلهٔ اپراتور لازم است.</li>
+<li>چراغ قرمز خطر یا وضعیت اضطراری را هشدار می‌دهد.</li>
+</ul>
+
+<a id="p15" class="pageanchor"></a>
+<h3 id="s28">عملیات با شعله (<span class="ltr">Flame operation</span>)</h3>
+<h4 id="s29">حلال‌های قابل اشتعال (<span class="ltr">Flammable solvents</span>)</h4>
+<p>استفادهٔ ناشیانه، نادرست یا بی‌احتیاط از حلال‌های قابل اشتعال در داخل یا نزدیک یک اسپکترومتر جذب اتمی می‌تواند خطرات انفجار و خطرات آتش‌سوزی ایجاد کند. این امر می‌تواند به مرگ، یا جراحت شخصی شدید یا سوختگی منجر شود.</p>
+<p>همیشه به یاد داشته باشید که ترکیب یک شعله و حلال‌های قابل اشتعال می‌تواند خطر جدی ایجاد کند. همهٔ رویه‌های ایمنی مربوط به استفاده از حلال‌های قابل اشتعال باید به‌طور دقیق رعایت شوند.</p>
+<p>برای کاهش احتمال آتش‌سوزی یا انفجار:</p>
+<ul>
+<li>هنگام انتخاب اولیهٔ یک حلال آلی، حلالی با بالاترین نقطهٔ اشتعالِ سازگار با الزامات تحلیلی خود انتخاب کنید.</li>
+<li>هرگز از حلالی با وزن مخصوص کمتر از <span class="ltr">0.75</span> استفاده نکنید.</li>
+<li>هرگز ظروف بدون پوششِ حاوی حلال قابل اشتعال را نزدیک مشعل رها نکنید. هنگام مکش چنین حلال‌هایی، همیشه از یک ظرف پوشیده استفاده کنید و لولهٔ مویین را از سوراخی به قطر <span class="ltr">2-mm</span> در پوشش عبور دهید. همیشه کمترین حجم حلال را که با الزامات تحلیلی شما سازگار است استفاده کنید.</li>
+<li>همیشه برای سامانهٔ تخلیه و دریچهٔ بخار از لوله‌های مقاوم در برابر حلال مانند لاستیک نیتریل استفاده کنید. لولهٔ تخلیه را به یک ظرف پسماند مناسب با گردن پهن هدایت کنید (همان‌طور که در پاراگراف بعدی شرح داده شده است).</li>
+</ul>
+<p>لولهٔ پلاستیکی استاندارد آزمایشگاهی عرضه‌شده همراه دستگاه شما برای تخلیهٔ حلال‌های آلی یا تهویهٔ بخارهای آلی مناسب نیست.</p>
+<p>اگر از محلول‌های آلی یا سمی در محفظهٔ پاشش استفاده می‌شود، لولهٔ تهویه باید به دریچهٔ بخار روی تلهٔ مایع (<span class="ltr">Liquid Trap</span>) متصل شود، موازی با لولهٔ تخلیه کشیده شود و به یک سامانهٔ اگزاست فعال هدایت شود. لولهٔ بخار را به ظرف پسماند هدایت نکنید.</p>
+<p>اگر از مایعات سمی یا خطرناک در محفظهٔ پاشش استفاده نمی‌کنید، دریچهٔ بخار را بدون پوشش رها کنید.</p>
+<ul>
+<li>از ظروف پسماند کوچک با گردن پهن استفاده کنید و آن‌ها را مرتب خالی کنید ــ حجم‌های زیاد حلال قابل اشتعال را انباشته نکنید.</li>
+</ul>
+<p>از ظروف پسماند شیشه‌ای استفاده نکنید ــ از ظرف‌هایی ساخته‌شده از ماده‌ای استفاده کنید که در صورت بازگشت شعله خرد نشود. برای اطلاعات بیشتر نگاه کنید به «بازگشت شعله» (<span class="ltr">Flashbacks</span>) در صفحهٔ <span class="ltr">22</span>. ظروف فلزی خورده می‌شوند و تعیین سطح مایع در آن‌ها دشوار است.</p>
+
+<a id="p16" class="pageanchor"></a>
+<p>(ادامه) اطمینان حاصل کنید که ظرف پسماند شما پایین‌تر از دستگاه و در موقعیتی باز و با تهویهٔ خوب قرار دارد که بتوانید آن را ببینید. هرگز ظرف را در فضای محصور قرار ندهید. هنگامی که برنامهٔ تحلیلی شما کامل شد، یا در پایان روز کاری، همیشه ظرف پسماند را خالی و آبکشی کنید.</p>
+<ul>
+<li>هنگامی که برنامهٔ تحلیلی شما کامل شد، یا در پایان روز کاری، همیشه تلهٔ مایع (<span class="ltr">Liquid Trap</span>) را خالی، تمیز و دوباره پر کنید.</li>
+<li>بقایای اسید نیتریک یا پرکلریک را با بقایای حلال آلی مخلوط نکنید.</li>
+<li>شیار مشعل، محفظهٔ پاشش و تلهٔ مایع را تمیز نگه دارید.</li>
+<li>همیشه برای روشن‌کردن شعله از جرقه‌زن داخلی استفاده کنید، زیرا شعله تا زمانی که همهٔ اینترلاک‌های ایمنی برآورده نشوند کار نخواهد کرد. تلاش نکنید این اینترلاک‌های ایمنی را دور بزنید.</li>
+</ul>
+<figure><a href="img/pages/page-16.png" target="_blank" rel="noopener"><img class="pagerender" src="img/pages/page-16.png" alt="نمودار چیدمان سامانه"></a><figcaption>نمودار چیدمان سامانه (شکل <span class="ltr">1</span> دفترچه، صفحهٔ <span class="ltr">16</span>؛ تصویر کامل صفحه، زیرا نمودار از چند قطعه تشکیل شده است)</figcaption></figure>
+<h3 id="s30">گازها و سیلندرهای فشرده برای عملیات با شعله (<span class="ltr">Compressed gases and cylinders for flame operation</span>)</h3>
+<div class="caution"><b>احتیاط:</b> این اسپکترومتر فقط باید با هوا، اکسید نیترو و استیلن برای عملیات با شعله استفاده شود.</div>
+
+<a id="p17" class="pageanchor"></a>
+<h3 id="s31">استیلن (<span class="ltr">Acetylene</span>)</h3>
+<div class="warn"><b>هشدار — خطر انفجار:</b> هرگز از اکسیژن یا هوای غنی‌شده با اکسیژن به‌عنوان اکسیدکننده استفاده نکنید، زیرا این کار منجر به انفجار خواهد شد.<br>هرگز از هیچ گازی به‌جز استیلن به‌عنوان گاز سوخت استفاده نکنید.</div>
+<p>استفاده بی‌مهارتانه، نادرست یا بی‌دقت از استیلن می‌تواند خطرات انفجار و خطرات آتش‌سوزی ایجاد کند که می‌توانند منجر به مرگ، صدمه شدید شخصی یا سوختگی شوند.</p>
+<p>به مقررات محلی حاکم بر استفاده از استیلن پایبند باشید.</p>
+<p>از استیلن در فشارهایی پایین‌تر از <span class="ltr">105 kPa (15 psig)</span> استفاده کنید. در فشارهای بالاتر از این سطح، استیلن می‌تواند خودبه‌خود منفجر شود. دستگاه <span class="ltr">Agilent AA</span> شما طوری طراحی شده است که در فشارهای تأمین سوخت بین <span class="ltr">65</span> تا <span class="ltr">100 kPa (9.5–14.5 psig)</span> کار کند. برای دامنه دقیق و فشار توصیه‌شده به بخش «مشخصات» (<span class="ltr">Specifications</span>) یا پشت دستگاه مراجعه کنید.</p>
+<p>از هیچ لوله یا رابطی که به‌صورت شیمیایی با استیلن واکنش می‌دهد استفاده نکنید. هرگز استیلن را از لوله مسی، یا لوله و اتصالات برنجی حاوی بیش از <span class="ltr">65%</span> مس عبور ندهید، زیرا این کار ممکن است انفجار را تحریک کند. هرگز استیلن را در تماس مستقیم با مس، نقره، جیوه مایع، کلر گازی یا گریس قرار ندهید، زیرا ممکن است انفجار رخ دهد.</p>
+<p>فقط از استیلنی استفاده کنید که در استون بسته‌بندی شده باشد. برخی تأمین‌کنندگان گاز، استیلن بسته‌بندی‌شده در ماده‌ای غیر از استون عرضه می‌کنند. درحالی‌که این جایگزین‌ها ممکن است بر برخی معایب استون غلبه کنند، ممکن است مشکل جدی‌تری یعنی خوردگی در ماژول کنترل گاز را نیز ایجاد کنند و نباید با اسپکترومترهای جذب اتمی <span class="ltr">Agilent</span> استفاده شوند.</p>
+<div class="warn"><b>هشدار — خطر انفجار، خطر آتش‌سوزی:</b> استفاده بی‌مهارتانه، نادرست یا بی‌دقت از استیلن می‌تواند خطرات انفجار و خطرات آتش‌سوزی ایجاد کند که می‌توانند منجر به مرگ، صدمه شدید شخصی یا سوختگی شوند.</div>
+
+<a id="p18" class="pageanchor"></a>
+<p>استون موجود در اسپکترومتر می‌تواند به سیل‌ها (<span class="ltr">seals</span>)، حلقه‌های اورینگ (<span class="ltr">O-rings</span>) و شلنگ‌ها آسیب برساند، عملکرد تحلیلی را کاهش دهد و موجب بروز فلش‌بک‌ها (<span class="ltr">flashbacks</span>) شود. استون ممکن است در صورت وقوع هر یک از شرایط زیر از سیلندر به اسپکترومتر منتقل شود:</p>
+<ul>
+<li>فشار در سیلندر استیلن به پایین‌تر از <span class="ltr">700 kPa (100 psig)</span> برسد.</li>
+<li>مصرف در هر ساعت بیش از <span class="ltr">1/7</span> محتوای سیلندر باشد.</li>
+</ul>
+<p>مقدار استونی را که همراه با استیلن منتقل می‌شود، به روش‌های زیر به حداقل برسانید:</p>
+<ul>
+<li>وقتی فشار محتوای سیلندرها به پایین‌تر از <span class="ltr">700 kPa (100 psi)</span> رسید، آن‌ها را تعویض کنید.</li>
+<li>اطمینان حاصل کنید که نرخ برداشت استیلن از هر سیلندر بیش از حد نباشد.</li>
+<li>اگر نرخ مصرف بالا مشاهده شد، دو یا چند سیلندر را به‌صورت موازی به یک مانیفولد متصل کنید. این کار نرخ برداشت استیلن از هر سیلندر را کاهش می‌دهد.</li>
+</ul>
+<p>برای کاهش احتمال آتش‌سوزی یا انفجار:</p>
+<ul>
+<li>لوله‌کشی (<span class="ltr">plumbing</span>) تأمین را به‌طور منظم برای نشت با برس و آب صابون یا محلول اختصاصی نشت‌یابی آزمایش کنید (هنگام آزمایش نشت هرگز از شعله لخت استفاده نکنید).</li>
+<li>خروجی شیر را عاری از گرد و غبار و بقایا نگه دارید. پیش از مونتاژ رگولاتورها و اتصالات اطمینان حاصل کنید که هیچ ذره‌ای از کثیفی در خروجی شیر سیلندر نباشد. ازآنجا که مقررات پوشش‌دهنده آماده‌سازی و جابه‌جایی سیلندرهای گاز از کشوری به کشور دیگر متفاوت است، برای اطمینان از انطباق، پیش از اتصال به دستگاه خود به مقررات محلی مراجعه کنید.</li>
+</ul>
+<p>از استیلن «درجه دستگاه» (<span class="ltr">Instrument Grade</span>) استفاده کنید که دست‌کم <span class="ltr">99.5%</span> خلوص داشته باشد.</p>
+<p>پس از پایان آنالیز شعله‌ای، گاز سوخت را در سیلندر ببندید.</p>
+<h3 id="s32">اکسید نیتروژن (<span class="ltr">Nitrous oxide</span>)</h3>
+<p>انبساط گاز پرفشار <span class="ltr">N<sub>2</sub>O</span> در رگولاتور می‌تواند باعث سرمایش بیش از حد و در نهایت یخ‌زدگی رگولاتور شود. برای جلوگیری از خرابی رگولاتور و فلش‌بک احتمالی، گاز باید با یک گرم‌کننده درون‌خطی (<span class="ltr">in-line</span>) یا دورپیچ (<span class="ltr">wrap-around</span>) گرم شود.</p>
+<h3 id="s33">مشعل‌ها (<span class="ltr">Burners</span>)</h3>
+<p>استفاده نادرست یا بی‌دقت از مشعل‌ها می‌تواند خطرات انفجار و خطرات آتش‌سوزی ایجاد کند که می‌توانند باعث مرگ، صدمه جدی به پرسنل و آسیب به تجهیزات و اموال شوند.</p>
+
+<a id="p19" class="pageanchor"></a>
+<div class="warn"><b>هشدار — سطح داغ:</b> مشعل تا مدتی پس از خاموش‌شدن شعله داغ باقی خواهد ماند. هنگام جابه‌جایی مشعل‌های داغ همیشه از دستکش‌های محافظ استفاده کنید.</div>
+<p>مشعل‌ها به‌وضوح براساس ترکیب سوخت/اکسیدکننده‌ای که برای آن در نظر گرفته شده‌اند شناسایی می‌شوند. همیشه مشعل صحیح را نصب کنید. هرگز تلاش نکنید از مشعل هوا-استیلن برای اکسید نیتروژن-استیلن استفاده کنید، زیرا این کار باعث فلش‌بک می‌شود.</p>
+<p>اگر پهنای شیار مشعل (<span class="ltr">burner slot</span>) از <span class="ltr">0.47 mm (0.0185 in)</span> برای مشعل اکسید نیتروژن/استیلن یا از <span class="ltr">0.54 mm (0.021 in)</span> برای مشعل هوا/استیلن بیشتر شود، مشعل قابل بازسازی نیست و باید با مشعل جدید جایگزین شود.</p>
+<p>برای اطمینان از کارکرد ایمن مشعل‌ها:</p>
+<ul>
+<li>فقط از استیلن به‌عنوان گاز سوخت استفاده کنید.</li>
+<li>فقط از هوا یا اکسید نیتروژن به‌عنوان اکسیدکننده استفاده کنید. هرگز تلاش نکنید از اکسیژن یا هوای غنی‌شده با اکسیژن استفاده کنید، زیرا این کار باعث فلش‌بک می‌شود.</li>
+<li>اینترلاک‌های مشعل (<span class="ltr">Burner interlocks</span>) برای به حداقل رساندن احتمال استفاده از مشعل اشتباه تعبیه شده‌اند. هرگز اینترلاکی را که بر روی این دستگاه نصب شده است دست‌کاری نکنید یا تلاش نکنید آن را دور بزنید.</li>
+<li>برای به حداقل رساندن نرخ گرفتگی مشعل، شیار مشعل باید همان‌گونه که در بخش «نگهداری» (<span class="ltr">Maintenance</span>) شرح داده شده است تمیز و پولیش شود.</li>
+<li>هرگز اجازه ندهید مشعل‌ها مسدود شوند. گرفتگی تدریجی مشعل می‌تواند فشار استاتیک در تله مایع (<span class="ltr">liquid trap</span>) را تا نقطه‌ای افزایش دهد که سیل مایع نقض شود. این می‌تواند باعث فلش‌بک شود و خطر انفجار یا خطر آتش‌سوزی ایجاد کند.</li>
+<li>هرگز اجازه ندهید کربن روی شیار انباشته شود، زیرا ذرات گداخته می‌توانند جدا شوند و از میان شیار سقوط کنند و باعث فلش‌بک شوند.</li>
+<li>همیشه پیش از تلاش برای تمیزکردن شیار مشعل، شعله را خاموش کنید. هرگز شیار مشعل را درحالی‌که شعله روشن است تمیز نکنید.</li>
+<li>هرگز شعله را بی‌مراقب رها نکنید.</li>
+<li>هرگز مشعل را باز نکنید یا تغییر ندهید. هرگز از مشعل آسیب‌دیده استفاده نکنید.</li>
+</ul>
+<h3 id="s34">نبولایزر (<span class="ltr">Nebulizer</span>)</h3>
+<p>مونتاژ و نصب نادرست نبولایزرها بر روی اسپکترومتر جذب اتمی می‌تواند خطرات انفجار و خطرات آتش‌سوزی ایجاد کند که می‌توانند باعث صدمه جدی به پرسنل و آسیب به تجهیزات و اموال شوند.</p>
+
+<a id="p20" class="pageanchor"></a>
+<p>اطمینان حاصل کنید که نبولایزر پیش از روشن‌کردن شعله به‌درستی مونتاژ شده و به‌درستی بر روی محفظه اسپری (<span class="ltr">spray chamber</span>) نصب شده باشد. نبولایزرها باید پیش از روشن‌کردن شعله به‌درستی تنظیم شده باشند.</p>
+<p>هرگز نبولایزر را درحالی‌که شعله روشن است از محفظه اسپری خارج نکنید و برای تمیزکردن مویین (<span class="ltr">capillary</span>) نبولایزر درحالی‌که شعله در حال کار است از وسیله مکانیکی (برای مثال یک سیم) استفاده نکنید. همیشه پیش از خارج‌کردن نبولایزر از محفظه اسپری، شعله را خاموش کنید.</p>
+<p>همه اتصالات را به‌طور منظم برای نشت آزمایش کنید. پیش از روشن‌کردن شعله همه نشت‌ها را برطرف کنید.</p>
+<h3 id="s35">تله مایع (<span class="ltr">Liquid trap</span>)</h3>
+<div class="warn"><b>هشدار — خطر انفجار، خطر آتش‌سوزی، گاز زیان‌آور:</b> استفاده نادرست از تله مایع می‌تواند خطرات انفجار، خطرات آتش‌سوزی و خطرات بخار سمی ایجاد کند که می‌توانند منجر به مرگ یا صدمه شدید شخصی شوند.<br>هرگز از محلول یا حلالی با وزن مخصوص کمتر از <span class="ltr">0.75</span> استفاده نکنید، در غیر این صورت سیل مایع می‌تواند نقض شود. این می‌تواند فلش‌بک ایجاد کند و خطر انفجار یا خطر آتش‌سوزی به وجود آورد.</div>
+<p>اینترلاک تله مایع برای به حداقل رساندن احتمال تلاش برای کار با دستگاه با تله خالی یا با لوله تخلیه گم‌شده تعبیه شده است. هرگز این اینترلاک را دست‌کاری نکنید. هرگز تلاش نکنید این اینترلاک را دور بزنید.</p>
+<p>همیشه تله مایع را با همان حلالی پر کنید که برای نمونه‌های شما استفاده می‌شود.</p>
+<p>تله طوری طراحی شده است که در همه شرایط عادی با محلول‌هایی با وزن مخصوص بیشتر از <span class="ltr">0.75</span>، سیل مایع فراهم کند.</p>
+<p>یک قطعه لوله باید به خروجی تخلیه (<span class="ltr">drain outlet</span>) روی تله متصل شود و به یک ظرف ضایعات مناسب هدایت شود. انتهای آزاد لوله باید بالای مایع موجود در ظرف ضایعات باقی بماند. از ظروف ضایعات شیشه‌ای استفاده نکنید — از ظروفی از جنسی استفاده کنید که در صورت فلش‌بک خرد نشوند.</p>
+<p>هنگامی که مایعات آلی یا سمی را آنالیز می‌کنید، یک قطعه لوله باید به دریچه بخار (<span class="ltr">vapor vent</span>) (نیپل بالایی) روی تله مایع متصل شود. این لوله باید از محفظه نمونه (<span class="ltr">sample compartment</span>)، موازی با لوله تخلیه، به بیرون هدایت شود و باید به سمت پایین شیب داشته باشد تا هر سرریز مایع بتواند تخلیه شود و از مسدودشدن لوله جلوگیری شود و لوله از
+
+<a id="p21" class="pageanchor"></a>
+مسدودشدن باز بماند. لوله بخار را به ظرف ضایعات هدایت نکنید. در صورت نیاز، باید از یک سامانه اگزاست فعال برای مکش بخارات سمی استفاده شود. اگر محلول‌های با ماهیت سمی را آنالیز نمی‌کنید، خروجی بخار را بدون پوشش رها کنید.</p>
+<h3 id="s36">خطرات حرارتی (<span class="ltr">Heat hazards</span>)</h3>
+<p>شعله باز، مشعل‌ها و دیگر سطوح داغ می‌توانند خطرات حرارتی ایجاد کنند که می‌توانند منجر به سوختگی شدید شوند.</p>
+<p>هنگام کار با سامانه شعله‌ای، همیشه اسپکترومتر خود را با سپر شعله (<span class="ltr">flame shield</span>) بسته و پنل جلوی محفظه نمونه در جای خود کار کنید. درحالی‌که شعله می‌سوزد دست‌های خود را بیرون از محفظه نمونه نگه دارید.</p>
+<p>هنگام کار با سامانه شعله‌ای اطمینان حاصل کنید که دودکش (<span class="ltr">chimney</span>) در جای خود باشد. پیش از لمس‌کردن دودکش دستگاه، شعله را خاموش کنید و اجازه دهید دودکش خنک شود.</p>
+<div class="warn"><b>هشدار — سطح داغ:</b> مشعل و محفظه شعله در حین کار دستگاه بسیار داغ می‌شوند و تا مدتی پس از خاموش‌شدن دستگاه داغ باقی می‌مانند.<br>پیش از تلاش برای دسترسی به مشعل یا اجزای محفظه نمونه، به سامانه فرصت دهید تا خنک شود.<br>هنگام خارج‌کردن مشعل از دستگاه همیشه از دستکش‌های محافظ استفاده کنید.</div>
+<h3 id="s37">اسید پرکلریک (<span class="ltr">Perchloric acid</span>)</h3>
+<div class="warn"><b>هشدار — خطر انفجار، خطر آتش‌سوزی:</b> مکش اسید پرکلریک و پرکلرات‌ها به داخل شعله اکسید نیتروژن-استیلن می‌تواند خطر انفجار ایجاد کند که می‌تواند منجر به مرگ یا صدمه جدی، ازجمله اختلال موقت یا دائمی شنوایی، شود.</div>
+
+<a id="p22" class="pageanchor"></a>
+<p>از اسید پرکلریک استفاده نکنید مگر اینکه برای آماده‌سازی نمونه کاملاً ضروری باشد.</p>
+<p>اگر اسید پرکلریک باید استفاده شود، ممکن است بتوان خطر انفجار را با اتخاذ اقدامات زیر کاهش داد:</p>
+<ul>
+<li>به‌جای شعله اکسید نیتروژن-استیلن از شعله هوا-استیلن استفاده کنید.</li>
+<li>غلظت اسید پرکلریک و فلز را در همه محلول‌های تحلیلی تا پایین‌ترین سطح عملی ممکن کاهش دهید. غلظت اسید پرکلریک باید در مرحله هضم (<span class="ltr">digestion</span>) کاهش یابد و با طولانی‌کردن مرحله دودکردن (<span class="ltr">fuming</span>) بیشتر کاهش یابد.</li>
+<li>همه محلول‌ها را برای کوتاه‌ترین دوره عملی مکش کنید.</li>
+<li>بین نمونه‌ها آب مقطر مکش کنید. مکش هوا را به حداقل برسانید.</li>
+<li>برای آنالیزهای اسید پرکلریک و آنالیزهای حلال آلی از مجموعه‌های جداگانه محفظه اسپری/تله مایع و تخلیه استفاده کنید تا از مخلوط‌شدن اسید پرکلریک با باقی‌مانده‌های حلال آلی جلوگیری شود.</li>
+</ul>
+<div class="note"><b>توجه:</b> هنگامی که استخراج با حلال از محلول‌های پرکلریک انجام می‌شود، ممکن است بخشی از اسید در حلال آلی حل شود که بعداً مکش می‌شود. همچنین، اگر محلول آلی درحالی‌که روی سطح اسید شناور است مکش می‌شود، اجازه ندهید لوله مویین به زیر لایه آلی بیفتد و اسید پرکلریک آبی را بمکد.</div>
+<p>هنگام استفاده از اسید پرکلریک، از محافظ‌های گوش تأییدشده و عینک‌های ایمنی تأییدشده استفاده کنید و اطمینان حاصل کنید که همه پوشش‌های ایمنی دستگاه در جای خود باشند.</p>
+<h3 id="s38">فلش‌بک‌ها (<span class="ltr">Flashbacks</span>)</h3>
+<p>فلش‌بک عبارت است از انفجار مخلوط گاز در محفظه اسپری، که می‌تواند به دلایل مختلفی رخ دهد. برای جزئیات بیشتر به راهنمای (<span class="ltr">Help</span>) نرم‌افزار <span class="ltr">SpectrAA</span> مراجعه کنید.</p>
+<p>اسپکترومترهای <span class="ltr">Agilent AA</span> چندین ویژگی ایمنی برای جلوگیری از فلش‌بک‌ها دارند و فلش‌بک‌ها در شرایطی که دستگاه‌ها به‌درستی نگهداری شوند بسیار نادر هستند.</p>
+<p>در رویداد نادر وقوع فلش‌بک، ویژگی‌های ایمنی دستگاه <span class="ltr">Agilent AA</span> طوری طراحی شده‌اند که فشار را به‌طور ایمن تخلیه کنند و آسیب را به حداقل برسانند. علاوه بر خواندن فهرست زیر، برای رویه‌های نگهداری توصیه‌شده برای جلوگیری از فلش‌بک‌ها به بخش نگهداری (<span class="ltr">Maintenance</span>) این راهنمای کاربر و راهنمای (<span class="ltr">Help</span>) نرم‌افزار <span class="ltr">SpectrAA</span> مراجعه کنید.</p>
+
+<a id="p23" class="pageanchor"></a>
+<p>آنالیز در طول سال‌های متمادی نشان داده است که در بیشتر موارد، فلش‌بک‌ها با یک یا چند مورد از نکات زیر مرتبط هستند. اگر فلش‌بکی را تجربه کردید، این فهرست را بررسی کنید تا ببینید آیا هیچ‌یک از نکات مرتبط هستند و برای رفع وضعیت اقدام کنید.</p>
+<ol>
+<li>مشعل را تمیز نگه دارید. نباید اجازه داد رسوبات در شیار مشعل یا روی آن انباشته شوند، زیرا می‌توانند آن را جزئیاً مسدود کنند. گرفتگی‌ها می‌توانند باعث افزایش فشار در محفظه اسپری و نقض سیل فراهم‌شده توسط تله مایع شوند. به‌عنوان جایگزین، ذرات گداخته می‌توانند از میان شیار به داخل محفظه اسپری سقوط کنند و مخلوط گاز قابل‌احتراق داخل آن را مشتعل کنند.
+<p>به‌ویژه مراقب رسوبات بسیار کوچک در انتهای شیار مشعل باشید، زیرا جریان گاز لایه‌ای (لامینار) را مختل می‌کنند و اجازه می‌دهند شعله در وضعیت «شعله خاموش» (<span class="ltr">Flame Off</span>) هنگام کاهش جریان گاز، به داخل محفظه اسپری برگردد.</p>
+<p>استفاده از جسم سخت برای برس‌زدن ذرات کربن گداخته در حین کار با شعله به دلیل افزایش خطر انداختن یکی از ذرات به داخل شیار توصیه نمی‌شود.</p>
+<p>هنگام استفاده از حلال آلی، باید از نرخ مکش کاهش‌یافته استفاده شود تا مقدار سوخت مایع تغذیه‌شده به شعله محدود شود.</p></li>
+<li>پهنای شیار مشعل نباید از حداکثر مشخصات طراحی فراتر رود:
+<ul>
+<li><span class="ltr">Mark 7: 0.46 mm (0.0181 in)</span> برای مشعل <span class="ltr">N<sub>2</sub>O</span>/استیلن</li>
+<li><span class="ltr">Mark 7: 0.54 mm (0.021 in)</span> برای مشعل هوا/استیلن</li>
+</ul>
+<p>حتی افزایش کوچک در پهنا می‌تواند احتمال وقوع فلش‌بک را به‌ شدت افزایش دهد.</p>
+<p>شیار مشعل باید طبق دستورالعمل‌های مندرج در فصل «نگهداری» (<span class="ltr">Maintenance</span>) این دفترچه به‌طور منظم تمیز شود.</p></li>
+<li>اطمینان حاصل کنید که محفظه اسپری و تله مایع تمیز نگه داشته شوند.
+<p>اگر محلول‌های کثیف آنالیز می‌شوند (برای مثال روغن‌های موتور)، اطمینان حاصل کنید که محفظه اسپری، تله مایع، شناور (<span class="ltr">float</span>) و لوله تخلیه به‌طور منظم با یک حلال مناسب تمیز و شست‌وشو داده شوند تا لجن در قطعات انباشته نشود.</p></li>
+<li>اطمینان حاصل کنید که اورینگ‌های صحیح روی مشعل، بلوک نبولایزر و نبولایزر استفاده شده باشند و آسیب‌ندیده باقی بمانند.
+<p>آسیب به اورینگ‌ها در محفظه اسپری می‌تواند منجر به نشت گاز شود که می‌تواند توسط شعله مشتعل شود و به نوبه خود محفظه اسپری را آتش بزند.</p>
+<p>آسیب به اورینگ‌ها در نبولایزر می‌تواند اجازه نشت اکسیدکننده را بدهد که می‌تواند جریان کل گاز از میان شیار مشعل را کاهش دهد و در نتیجه احتمال وقوع فلش‌بک را افزایش دهد. هر اورینگ ترک‌خورده یا تغییرشکل‌یافته باید بلافاصله تعویض شود.</p>
+<p>اطمینان حاصل کنید که اورینگ‌ها پیش از مونتاژ مجدد، به‌درستی در محفظه اسپری، مشعل و
+
+<a id="p24" class="pageanchor"></a>
+میله‌های اتصال تنظیم‌کننده شعله (<span class="ltr">flame adjuster barbs</span>) قرار گرفته باشند. (بخش نگهداری و عیب‌یابی (<span class="ltr">Maintenance and Troubleshooting</span>) در صفحه 57 را ببینید.)</p></li>
+<li>تله مایع باید با همان محلولی پر شود که ماتریس (<span class="ltr">matrix</span>) مورد استفاده برای استانداردها و نمونه‌ها است.</li>
+<li>لوله تخلیه باید به نیپل پایینی تله مایع متصل شود. لوله باید در تمام مسیر تا ظرف تخلیه به سمت پایین شیب داشته باشد تا مایع ضایعات به‌طور روان تخلیه شود.
+<p>انتهای لوله تخلیه نباید اجازه یابد به زیر سطح مایع در ظرف بیفتد. (برعکس، سطح مایع نباید اجازه یابد آن‌قدر بالا بیاید که انتهای لوله را بپوشاند.)</p>
+<p>هنگام استفاده از مایعات آلی یا سمی در محفظه اسپری، لوله دریچه باید به نیپل دریچه بالایی تله مایع متصل شود. باید به سمت پایین شیب داشته باشد (موازی با لوله تخلیه امتداد یابد) تا در صورت تخلیه هر مایعی از مسدودشدن آن جلوگیری شود و به یک سامانه اگزاست فعال دریچه شود.</p>
+<p>همه نکات بالا باید رعایت شوند، زیرا هجوم ناگهانی مایع ضایعات می‌تواند بر فشار در محفظه اسپری تأثیر بگذارد و منجر به فلش‌بک شود.</p></li>
+<li>ازآنجا که <span class="ltr">N<sub>2</sub>O</span> در سیلندر تحت فشار به‌صورت مایع ذخیره می‌شود، هنگامی که از میان رگولاتور منبسط می‌شود، می‌تواند رگولاتور را آن‌قدر سرد کند که در بیرون آن یخ تشکیل شود و از کارکرد درست آن جلوگیری کند.
+<p>با استفاده از یک گرم‌کننده روی رگولاتور <span class="ltr">N<sub>2</sub>O</span> روی سیلندر تأمین، از یخ‌زدگی جلوگیری کنید. برای یک گرم‌کننده مناسب با تأمین‌کننده رگولاتور تماس بگیرید.</p></li>
+<li>ازآنجا که استیلن آزاد در فشار بالا ناپایدار است، باید با حل‌کردن آن در استون در سیلندر ذخیره شود.
+<p>اگر گاز خیلی سریع برداشت شود، یا اجازه داده شود فشار سیلندر به پایین‌تر از <span class="ltr">700 kPa</span> بیفتد، ممکن است استون در مقادیری برداشت شود که بر عملکرد تحلیلی تأثیر بگذارد، به سیل‌ها، اورینگ‌ها و شلنگ‌ها آسیب برساند یا حتی باعث فلش‌بک شود. توصیه‌های مربوط به استفاده از استیلن را رعایت کنید.</p></li>
+<li>در صورت امکان، هضم‌ها را با اسید پرکلریک انجام ندهید. ازآنجا که این اسید به تشکیل نمک‌های ناپایدار معروف است، اپراتورهایی که از این اسید استفاده می‌کنند باید اطمینان حاصل کنند که حداقل مقدار اجازه یابد به اسپکترومتر برسد و مشعل، محفظه اسپری و تله مایع پس از هر آنالیز به‌طور کامل تمیز شوند تا اطمینان حاصل شود که نمک‌های ناپایدار اجازه نیابند انباشته شوند. عدم انجام این کار می‌تواند منجر به فلش‌بک‌های غیرقابل پیش‌بینی شود.</li>
+<li>مکش محلول‌هایی (به‌ویژه محلول‌های قلیایی/آمونیاکی) که حاوی غلظت‌های بالای <span class="ltr">Ag</span> و <span class="ltr">Cu</span> هستند می‌تواند منجر به تشکیل استیلیدهایی شود که می‌توانند خودبه‌خود تجزیه شوند و باعث فلش‌بک شوند.</li>
+</ol>
+
+<a id="p25" class="pageanchor"></a>
+<h4 id="s39">در صورت وقوع فلش‌بک چه باید کرد؟ (<span class="ltr">What to do in the Event of a Flashback</span>)</h4>
+<ul>
+<li>تأمین گاز را در رگولاتور ببندید.</li>
+<li>برق دستگاه را خاموش کنید.</li>
+<li>با تمیزکردن ریخت‌وپاش‌ها در ناحیه ورود نمونه یا روی دستگاه، ناحیه عمومی اطراف دستگاه را ایمن کنید.</li>
+<li>مشعل‌های درگیر در رویداد فلش‌بک نباید دوباره استفاده شوند.</li>
+<li>پیش از آغاز کار دستگاه، با نماینده خدمات محلی <span class="ltr">Agilent</span> خود تماس بگیرید و حادثه را گزارش کنید.</li>
+</ul>
+<h4 id="s40">از سرگیری کار پس از فلش‌بک (<span class="ltr">Resuming Operation after a Flashback</span>)</h4>
+<p>مشعلی که فلش‌بک را تجربه کرده است باید آسیب‌دیده و نابود تلقی شود. پس از وقوع فلش‌بک هیچ تضمینی نیست که شیار مشعل دچار اعوجاج و/یا بزرگ‌شدگی تا نقطه‌ای نشده باشد که خارج از مشخصات تولید باشد.</p>
+<ul>
+<li>اجزای ورود نمونه، ازجمله محفظه اسپری و نبولایزر، را بازرسی کنید. در صورت نیاز تمیز یا تعویض کنید.</li>
+<li>وضعیت مشعل جدید و اورینگ آن را از نظر آسیب بررسی کنید.</li>
+<li>مهره برخورد شیشه‌ای (<span class="ltr">glass impact bead</span>) را بررسی کنید.</li>
+<li>اورینگ‌های داخل محفظه اسپری، به‌ویژه بونگ تخلیه فشار (<span class="ltr">pressure relief bung</span>)، را از نظر آسیب بررسی کنید.</li>
+<li>نبولایزر را از نظر آسیب بررسی کنید.</li>
+<li>پنجره‌های نوری در دو طرف ناحیه شعله را از نظر آسیب بررسی کنید.</li>
+<li>اطمینان حاصل کنید که لوله ضایعات بیرون از مایع باشد.</li>
+<li>ظرف ضایعات را بررسی کنید.</li>
+</ul>
+<p>برای اطلاعات دقیق درباره نحوه جلوگیری از فلش‌بک‌ها، بخش ایمنی مربوطه در این دفترچه یا بخش بالا را مرور کنید.</p>
+<p>برای کاربردهایی که رسوبات ذرات بالا روی مشعل ایجاد می‌کنند، توصیه می‌شود تمیزکاری/نگهداری اضافی مشعل انجام شود.</p>
+<p>اگر کاربرد شما به رویه‌های تمیزکاری اضافی نیاز دارد، برای کمک با <span class="ltr">Agilent</span> تماس بگیرید.</p>
+
+<a id="p26" class="pageanchor"></a>
+<h3 id="s41">کار با کوره و زیمن (<span class="ltr">Furnace and Zeeman operation</span>)</h3>
+<h4 id="s42">گازها (<span class="ltr">Gases</span>)</h4>
+<p>سامانه تأمین گاز اتمایزر لوله گرافیتی برای استفاده با گازهای بی‌اثر و هوا طراحی شده است.</p>
+<p>هرگز از هیدروژن خالص با اتمایزر لوله گرافیتی استفاده نکنید، زیرا این کار می‌تواند منجر به نشت و تجمع بالقوه انفجاری هیدروژن شود. بااین‌حال، می‌توانید از یک مخلوط اختصاصیِ از پیش بسته‌بندی‌شده از <span class="ltr">95%</span> آرگون (یا نیتروژن) و <span class="ltr">5%</span> هیدروژن استفاده کنید. هرگز تلاش نکنید مخلوط خودتان از هیدروژن و یک گاز بی‌اثر را برای استفاده با سامانه <span class="ltr">GTA</span> بسازید.</p>
+<h4 id="s43">خطرات حرارتی (<span class="ltr">Heat hazards</span>)</h4>
+<p>اتمایزر کوره داغ می‌تواند خطرات حرارتی ایجاد کند که می‌توانند منجر به سوختگی شدید پرسنل شوند. هرگز درحالی‌که کوره خود را کار می‌اندازید دست‌های خود را در محفظه نمونه قرار ندهید.</p>
+<p>پیش از خارج‌کردن اتمایزر کوره از محفظه نمونه، اجازه دهید خنک شود.</p>
+<h4 id="s44">بخارات و دودها (<span class="ltr">Vapors and fumes</span>)</h4>
+<p>هرگز سر خود را درحالی‌که اتمایزر لوله گرافیتی در حال کار است روی آن قرار ندهید. این می‌تواند باعث استنشاق دودهای خطرناک یا سمی شود، یا پوست و چشمان شما ممکن است توسط بخارات یا دودهای خورنده آسیب ببینند.</p>
+<p>دودکش یا اکسسوری اگزاست اختیاری باید برای کار با کوره در جای خود باشد تا اطمینان حاصل شود که بخارات سمی و گرما تخلیه می‌شوند.</p>
+<h4 id="s45">تابش فرابنفش (<span class="ltr">UV radiation</span>)</h4>
+<p>هنگام مشاهده نمونه در مرحله خشک‌کردن (<span class="ltr">drying</span>)، فقط از آینه پوشش‌دار پشتی (همان‌که تأمین شده است) یا گزینه <span class="ltr">Tube-CAM</span> استفاده کنید. هرگز در هیچ‌یک از مراحل خاکسترکردن (<span class="ltr">ash</span>) یا اتم‌سازی (<span class="ltr">atomize</span>) مستقیماً به کوره نگاه نکنید.</p>
+<h4 id="s46">میدان مغناطیسی (فقط زیمن) (<span class="ltr">Magnetic field (Zeeman only)</span>)</h4>
+<p>آهنربا یک میدان مغناطیسی متغیر با حداکثر <span class="ltr">0.8 Tesla</span> پیک در فرکانس برق شهر در هدکار (<span class="ltr">workhead</span>) در طول مرحله خوانش (<span class="ltr">read</span>) تولید می‌کند.</p>
+<p>برای جلوگیری از تداخل با ضربان‌سازهای قلب یا رسانه‌های ذخیره‌سازی مغناطیسی، آن‌ها را دست‌کم <span class="ltr">300 mm</span> از آهنربا دور نگه دارید.</p>
+
+<a id="p27" class="pageanchor"></a>
+<div class="chapnav"><a href="#intro">← جلد و فهرست مطالب دفترچه</a><a href="#ch2">فصل ۲ ـ معرفی دستگاه →</a></div>
+</section>
+<section class="chapbox" id="ch2">
+<h2 class="chap">۲ — معرفی دستگاه (<span class="ltr">Introduction</span>)</h2>
+<p><span class="ltr">Instrument Overview</span> — مرور کلی دستگاه — <span class="ltr">28</span><br>
+<span class="ltr">Installation requirements</span> — الزامات نصب — <span class="ltr">33</span><br>
+<span class="ltr">Electrical Connections</span> — اتصالات الکتریکی — <span class="ltr">34</span><br>
+<span class="ltr">Gas supplies</span> — منابع تأمین گاز — <span class="ltr">36</span></p>
+<p>اسپکترومترهای سری <span class="ltr">Agilent 200</span> توسط نرم‌افزار کاربرگ نوآورانه <span class="ltr">AA</span> شرکت <span class="ltr">Agilent</span> کنترل می‌شوند. سری <span class="ltr">Agilent AA</span> شامل دستگاه‌های زیر است:</p>
+<p>این مستندات برای دستگاه‌های <span class="ltr">240FS AA</span>، <span class="ltr">240Z AA</span>، <span class="ltr">280FS AA</span> و <span class="ltr">280Z AA</span> مناسب است.</p>
+<p>نرم‌افزار مبتنی بر یک صفحه‌گسترده است که دفتر کار یک آنالیست را تقلید می‌کند و کار با شعله، کوره، زیمن و بخار را در یک بسته یکپارچه ترکیب می‌کند.</p>
+<p>نسخه‌های نرم‌افزار <span class="ltr">SpectrAA Base</span>، <span class="ltr">PRO</span> و <span class="ltr">CFR</span> تحت سیستم‌های عامل <span class="ltr">Windows 10 64-bit</span> اجرا می‌شوند و موارد زیر را فراهم می‌کنند:</p>
+<ul>
+<li>رابط نوآورانه و آسان برای استفاده</li>
+<li>کلیدهای عملکرد اختصاصی برای عملکردهای حیاتی</li>
+<li>راهنمای (<span class="ltr">Help</span>) گسترده، ازجمله نمایش‌های صوتی و ویدیویی نحوه راه‌اندازی دستگاه شما</li>
+<li>«راهنمای ابزارها» (<span class="ltr">Tool Tips</span>) دامنه مجاز هر فیلد را بیان می‌کند</li>
+<li>سامانه خطای جامع</li>
+<li>توانایی کار هم‌زمان با یک اسپکترومتر شعله‌ای و یک اسپکترومتر کوره‌ای (دوتریوم یا زیمن) به‌طور هم‌زمان از یک رایانه (نیازمند نرم‌افزار نسخه <span class="ltr">SpectrAA PRO</span>)</li>
+<li>ویژگی‌هایی برای کمک به کاربران جهت دستیابی به انطباق با الزامات <span class="ltr">US FDA 21 CFR Part 11</span> (فقط نسخه اختیاری <span class="ltr">CFR</span>)</li>
+</ul>
+
+<a id="p28" class="pageanchor"></a>
+<h3 id="s47">مرور کلی دستگاه (<span class="ltr">Instrument Overview</span>)</h3>
+<h4 id="s48">نمای جلوی دستگاه‌های شعله‌ای (<span class="ltr">Flame instruments front view</span>)</h4>
+<figure><a href="img/pages/page-28.png" target="_blank" rel="noopener"><img class="pagerender" src="img/pages/page-28.png" alt="نمای جلوی دستگاه‌های شعله‌ای (صفحه ۲۸ دفترچه)"></a><figcaption>نمای جلوی دستگاه‌های شعله‌ای — صفحه کامل ۲۸ دفترچه (شکل/صفحه 28 دفترچه)</figcaption></figure>
+<p>راهنما (<span class="ltr">Where</span>):</p>
+<ol>
+<li>سپر شعله (<span class="ltr">Flame shield</span>)</li>
+<li>دسته‌های تنظیم مشعل (<span class="ltr">Burner adjustment handles</span>)</li>
+<li>تنظیم ارتفاع مشعل (<span class="ltr">Burner height adjustment</span>)</li>
+<li>تنظیم نبولایزر و جریان (<span class="ltr">Nebulizer and flow adjustment</span>)</li>
+<li>تنظیم مهره برخورد (<span class="ltr">Impact bead adjustment</span>)</li>
+<li>دکمه خاموش‌کردن شعله (<span class="ltr">Flame-off button</span>)</li>
+<li>دکمه روشن‌کردن شعله (<span class="ltr">Flame-on button</span>)</li>
+<li>LED وضعیت دستگاه (<span class="ltr">Instrument status LED</span>)</li>
+<li>کلید برق (<span class="ltr">Power switch</span>)</li>
+<li>مجموعه محفظه اسپری و تله مایع (پشت پوشش خاکستری) (<span class="ltr">Spray chamber and liquid trap assembly (behind the grey cover)</span>)</li>
+<li>محفظه لامپ (در اینجا چهار لامپ نشان داده شده است. محفظه هشت لامپ نیز موجود است.) (<span class="ltr">Lamp compartment (Four lamps are shown here. An eight lamp compartment is also available.)</span>)</li>
+</ol>
+
+<a id="p29" class="pageanchor"></a>
+<h4 id="s49">نمای پشت دستگاه‌های شعله‌ای (<span class="ltr">Flame instruments back view</span>)</h4>
+<figure><a href="img/pages/page-29.png" target="_blank" rel="noopener"><img class="pagerender" src="img/pages/page-29.png" alt="نمای پشت دستگاه‌های شعله‌ای (صفحه ۲۹ دفترچه)"></a><figcaption>نمای پشت دستگاه‌های شعله‌ای — صفحه کامل ۲۹ دفترچه (شکل/صفحه 29 دفترچه)</figcaption></figure>
+<p>راهنما (<span class="ltr">Where</span>):</p>
+<ol>
+<li>درگاه سریال اکسسوری‌ها، مانند اکسسوری مشاهده <span class="ltr">GTA</span>/استخراج دود (<span class="ltr">Accessories serial port, such as the GTA Viewing/Fume Extraction accessory</span>)</li>
+<li>درگاه کابل دوربین <span class="ltr">USB</span> (<span class="ltr">USB camera cable port</span>)</li>
+<li>درگاه کابل <span class="ltr">IEEE 488</span> (<span class="ltr">IEEE 488 cable port</span>)</li>
+<li>کابل برق (<span class="ltr">Power cable</span>)</li>
+<li>محفظه فیوز و تنظیم برق (<span class="ltr">Fuse and power setting housing</span>)</li>
+<li>درگاه‌های گزینه لامپ <span class="ltr">UltrAA</span> (<span class="ltr">UltrAA lamp option ports</span>)</li>
+<li>خط گاز استیلن (<span class="ltr">C<sub>2</sub>H<sub>2</sub></span>) (<span class="ltr">Acetylene (C2H2) gas line</span>)</li>
+<li>خط گاز هوا (<span class="ltr">Air gas line</span>)</li>
+<li>خط گاز اکسید نیتروژن (<span class="ltr">N<sub>2</sub>O</span>) (<span class="ltr">Nitrous oxide (N2O) gas line</span>)</li>
+<li>درگاه پاک‌سازی هوا (<span class="ltr">Air purge port</span>)</li>
+<li>درگاه گزینه پمپ <span class="ltr">SIPS</span> (<span class="ltr">SIPS pump option port</span>)</li>
+</ol>
+
+<a id="p30" class="pageanchor"></a>
+<h4 id="s50">نمای جلوی دستگاه‌های کوره‌ای (زیمن) (<span class="ltr">Furnace (Zeeman) instruments front view</span>)</h4>
+<figure><a href="img/pages/page-30.png" target="_blank" rel="noopener"><img class="pagerender" src="img/pages/page-30.png" alt="نمای جلوی دستگاه‌های کوره‌ای (زیمن) (صفحه ۳۰ دفترچه)"></a><figcaption>نمای جلوی دستگاه‌های کوره‌ای (زیمن) — صفحه کامل ۳۰ دفترچه (شکل/صفحه 30 دفترچه)</figcaption></figure>
+<p>راهنما (<span class="ltr">Where</span>):</p>
+<ol>
+<li>اتمایزر لوله گرافیتی <span class="ltr">GTA 120</span> (<span class="ltr">GTA 120 Graphite Tube Atomizer</span>)</li>
+<li>هدکار زیمن (<span class="ltr">Zeeman workhead</span>)</li>
+<li>سینی نمونه <span class="ltr">PSD 120</span> (<span class="ltr">PSD 120 sample tray</span>)</li>
+<li>توزیع‌کننده نمونه قابل‌برنامه‌ریزی <span class="ltr">PSD 120</span> (<span class="ltr">PSD 120 Programmable Sample Dispenser</span>)</li>
+<li>محلول شست‌وشو (<span class="ltr">Rinse solution</span>)</li>
+<li>LED وضعیت دستگاه و کلید برق <span class="ltr">GTA 120</span> (<span class="ltr">GTA 120 instrument status LED and power switch</span>)</li>
+<li>LED وضعیت دستگاه و کلید برق دستگاه <span class="ltr">Zeeman AA</span> (<span class="ltr">Zeeman AA instrument status LED and power switch</span>)</li>
+<li>درگاه ضایعات <span class="ltr">PSD 120</span> (<span class="ltr">PSD 120 waste port</span>)</li>
+<li>لوله شست‌وشوی <span class="ltr">PSD 120</span> (<span class="ltr">PSD 120 rinse tube</span>)</li>
+<li>پروب <span class="ltr">PSD 120</span> (<span class="ltr">PSD 120 probe</span>)</li>
+<li>محفظه لامپ (در اینجا هشت لامپ نشان داده شده است. محفظه چهار لامپ نیز موجود است.) (<span class="ltr">Lamp compartment (Eight lamps are shown here. A four lamp compartment is also available.)</span>)</li>
+</ol>
+<p>برای اطلاعات بیشتر درباره آن اکسسوری‌ها به راهنماهای کاربر همراه <span class="ltr">GTA 120</span> و <span class="ltr">PSD 120</span> مراجعه کنید.</p>
+
+<a id="p31" class="pageanchor"></a>
+<h4 id="s51">نمای پشت دستگاه کوره‌ای (زیمن) (<span class="ltr">Furnace (Zeeman) instrument back view</span>)</h4>
+<figure><a href="img/pages/page-31.png" target="_blank" rel="noopener"><img class="pagerender" src="img/pages/page-31.png" alt="نمای پشت دستگاه کوره‌ای (زیمن) (صفحه ۳۱ دفترچه)"></a><figcaption>نمای پشت دستگاه کوره‌ای (زیمن) — صفحه کامل ۳۱ دفترچه (شکل/صفحه 31 دفترچه)</figcaption></figure>
+<p>راهنما (<span class="ltr">Where</span>):</p>
+<ol>
+<li>درگاه سریال اکسسوری‌ها، مانند اکسسوری مشاهده <span class="ltr">GTA</span>/استخراج دود (<span class="ltr">Accessories serial port, such as the GTA Viewing/Fume Extraction accessory</span>)</li>
+<li>درگاه کابل دوربین <span class="ltr">USB</span> (<span class="ltr">USB camera cable port</span>)</li>
+<li>درگاه کابل <span class="ltr">IEEE 488</span> دستگاه <span class="ltr">AA</span> (<span class="ltr">AA instrument IEEE 488 cable port</span>)</li>
+<li>کابل برق (<span class="ltr">Power cable</span>)</li>
+<li>درگاه گزینه لامپ <span class="ltr">UltrAA</span> (<span class="ltr">UltrAA lamp option port</span>)</li>
+<li>اکسسوری و فیوزهای <span class="ltr">UltrAA</span> (<span class="ltr">UltrAA accessory and fuses</span>)</li>
+<li>درگاه پاک‌سازی هوا (<span class="ltr">Air purge port</span>)</li>
+<li>کابل برق <span class="ltr">GTA 120</span> (<span class="ltr">GTA 120 power cable</span>)</li>
+<li>فیوزهای <span class="ltr">GTA 120</span> (<span class="ltr">GTA 120 fuses</span>)</li>
+<li>ورودی آب (<span class="ltr">Water in</span>)</li>
+<li>خروجی آب (<span class="ltr">Water out</span>)</li>
+<li>ورودی گاز جایگزین، معمولاً نیتروژن یا هوا (<span class="ltr">Alternate gas inlet, typically nitrogen or air</span>)</li>
+<li>ورودی گاز عادی، معمولاً آرگون (<span class="ltr">Normal gas inlet, typically argon</span>)</li>
+<li>درگاه کابل <span class="ltr">IEEE 488</span> مربوط به <span class="ltr">GTA 120</span> (<span class="ltr">GTA 120 IEEE 488 cable port</span>)</li>
+</ol>
+
+<a id="p32" class="pageanchor"></a>
+<h4 id="s52">نمای جلوی دستگاه‌های کوره‌ای (D2) (<span class="ltr">Furnace (D2) instruments front view</span>) (<span class="ltr">240FS</span> با اکسسوری <span class="ltr">GTA 120</span> نصب‌شده)</h4>
+<figure><a href="img/pages/page-32.png" target="_blank" rel="noopener"><img class="pagerender" src="img/pages/page-32.png" alt="نمای جلوی دستگاه‌های کوره‌ای (D2) (صفحه ۳۲ دفترچه)"></a><figcaption>نمای جلوی دستگاه‌های کوره‌ای (D2) (240FS با اکسسوری GTA 120 نصب‌شده) — صفحه کامل ۳۲ دفترچه (شکل/صفحه 32 دفترچه)</figcaption></figure>
+<p>راهنما (<span class="ltr">Where</span>):</p>
+<ol>
+<li>اتمایزر لوله گرافیتی <span class="ltr">GTA 120</span> (<span class="ltr">GTA 120 Graphite Tube Atomizer</span>)</li>
+<li>سپر شعله (<span class="ltr">Flame shield</span>)</li>
+<li>دسته‌های تنظیم مشعل (<span class="ltr">Burner adjustment handles</span>)</li>
+<li>LED وضعیت دستگاه و کلید برق <span class="ltr">GTA 120</span> (<span class="ltr">GTA 120 instrument status LED and power switch</span>)</li>
+<li>دکمه خاموش‌کردن شعله (<span class="ltr">Flame-off button</span>)</li>
+<li>دکمه روشن‌کردن شعله (<span class="ltr">Flame-on button</span>)</li>
+<li>LED وضعیت دستگاه (<span class="ltr">Instrument status LED</span>)</li>
+<li>کلید برق دستگاه <span class="ltr">AA</span> (<span class="ltr">AA instrument power switch</span>)</li>
+<li>تنظیم ارتفاع مشعل (<span class="ltr">Burner height adjustment</span>)</li>
+<li>تنظیم مهره برخورد (<span class="ltr">Impact bead adjustment</span>)</li>
+<li>تنظیم نبولایزر و جریان (<span class="ltr">Nebulizer and flow adjustment</span>)</li>
+<li>مجموعه محفظه اسپری و تله مایع (پشت پوشش خاکستری) (<span class="ltr">Spray chamber and liquid trap assembly (behind the grey cover)</span>)</li>
+<li>محفظه لامپ (در اینجا چهار لامپ نشان داده شده است. محفظه هشت لامپ نیز موجود است.) (<span class="ltr">Lamp compartment (Four lamps are shown here. An eight lamp compartment is also available.)</span>)</li>
+</ol>
+<p>برای اطلاعات بیشتر درباره این اکسسوری به راهنمای کاربر همراه <span class="ltr">GTA 120</span> مراجعه کنید.</p>
+
+<a id="p33" class="pageanchor"></a>
+<p><span class="ltr">Introduction — Agilent 240/280 Series AA (including Zeeman) — 33</span></p>
+<figure><img src="img/p33-01.png" alt="نمای پشتی ابزارهای Furnace (D2) — 240FS با تجهیز جانبی GTA 120 نصب‌شده"><figcaption>نمای پشتی ابزارهای Furnace (D<sub>2</sub>) (‏240FS با تجهیز جانبی <span class="ltr">GTA 120</span> نصب‌شده) (صفحه ۳۳ دفترچه)</figcaption></figure>
+<p>در جایی که:</p>
+<table>
+<tr><td>۱. درگاه سریال تجهیزات جانبی، مانند تجهیز جانبی مشاهده / مکش بخار <span class="ltr">GTA Viewing/Fume Extraction Accessory</span></td><td><span class="ltr">10. SIPS pump option port</span> — ۱۰. درگاه گزینه پمپ <span class="ltr">SIPS</span></td></tr>
+<tr><td>۲. درگاه کابل دوربین <span class="ltr">USB</span></td><td>۱۱. درگاه تخلیه هوای <span class="ltr">Air purge</span></td></tr>
+<tr><td>۳. درگاه کابل <span class="ltr">IEEE 488</span> ابزار <span class="ltr">AA</span></td><td>۱۲. کابل برق <span class="ltr">GTA 120</span></td></tr>
+<tr><td>۴. کابل برق ابزار <span class="ltr">AA</span></td><td>۱۳. فیوزهای <span class="ltr">GTA 120</span></td></tr>
+<tr><td>۵. محفظه فیوز و تنظیم برق ابزار <span class="ltr">AA</span></td><td>۱۴. آب ورودی</td></tr>
+<tr><td>۶. درگاه‌های گزینه لامپ <span class="ltr">UltrAA</span></td><td>۱۵. آب خروجی</td></tr>
+<tr><td>۷. خط گاز استیلن (<span class="ltr">C<sub>2</sub>H<sub>2</sub></span>)</td><td>۱۶. ورودی گاز جایگزین، معمولاً نیتروژن یا هوا</td></tr>
+<tr><td>۸. خط گاز هوا</td><td>۱۷. ورودی گاز عادی، معمولاً آرگون</td></tr>
+<tr><td>۹. خط گاز اکسید نیتروژن (<span class="ltr">N<sub>2</sub>O</span>)</td><td>۱۸. درگاه کابل <span class="ltr">IEEE 488</span> مربوط به <span class="ltr">GTA 120</span></td></tr>
+</table>
+<h3 id="s53">الزامات نصب</h3>
+<p>پیش از دریافت ابزار، <span class="ltr">Agilent AA Site Preparation Guide</span> (راهنمای آماده‌سازی سایت Agilent AA) به شما داده می‌شود؛ این راهنما الزامات محیطی و عملیاتی سیستم <span class="ltr">Agilent AA</span> را شرح می‌دهد. آزمایشگاه خود را پیش از آنکه <span class="ltr">Agilent AA</span> بتواند نصب شود، مطابق آن دستورالعمل‌ها آماده کنید. <span class="ltr">Site Preparation Guide</span> را برای مراجعه آینده نگه دارید. اگر نسخه خود را گم کرده‌اید، می‌توانید نمونه جایگزین آن را از دفتر محلی <span class="ltr">Agilent</span> یا وب‌سایت <span class="ltr" dir="ltr">www.agilent.com</span> تهیه کنید.</p>
+
+<a id="p34" class="pageanchor"></a>
+<p><span class="ltr">Introduction — Agilent 240/280 Series AA (including Zeeman) — 34</span></p>
+<h3 id="s54">اتصالات الکتریکی</h3>
+<h4 id="s55">پشت ابزار:</h4>
+<ul>
+<li><span class="ltr">IEEE 488</span></li>
+<li>تجهیز جانبی، نوع <span class="ltr">D</span> نه‌پین ماده (<span class="ltr">9-way female</span>)</li>
+<li>تجهیز جانبی، <span class="ltr">MCA</span>، نوع <span class="ltr">DIN</span> شش‌پین (فقط <span class="ltr">AA280FS</span> و <span class="ltr">AA280Z</span>)</li>
+<li>درگاه <span class="ltr">USB</span>، اختیاری</li>
+<li>اتصالات لامپ <span class="ltr">UltrAA</span>: نوع دایره‌ای <span class="ltr">Burndy</span> شش‌پین، اختیاری (تعداد واقعی به مدل و گزینه انتخاب‌شده بستگی دارد)</li>
+</ul>
+<div class="warn"><b>هشدار:</b> <b>خطر شوک الکتریکی</b> — ولتاژ بالا: برای حفظ ایمنی، در این اتصالات فقط باید از منابع تغذیه لامپ <span class="ltr">UltrAA</span> استفاده شود. هنگامی که یک لامپ <span class="ltr">UltrAA</span> در سوکت منطبق قرار دارد، برخی پین‌ها برقدار می‌شوند (<span class="ltr" dir="ltr">300 VDC</span>). برای جلوگیری از مرگ یا شوک الکتریکی، هرگز به پین‌های در معرض دست نزنید. <span class="ltr" dir="ltr">(متن فرانسوی در دفترچه: «Certaines broches du culot des lampes sont sous tension (300 VCC) à la mise en place d’une UltrAA lampe. Pour éviter l’électrocution ou la mort, ne jamais toucher les broches sous tension.»)</span></div>
+<h4 id="s56">جلوی ابزار:</h4>
+<ul>
+<li>اتصال <span class="ltr">CPC</span> چهارده‌پین هدکاری <span class="ltr">Zeeman</span> پشت پوشش سمت چپ (فقط <span class="ltr">Zeeman</span>).</li>
+</ul>
+<div class="warn"><b>هشدار:</b> <b>خطر شوک الکتریکی</b> — برای جلوگیری از آسیب به کانکتور، پیش از جا زدن دوشاخه ابزار را خاموش کنید (<span class="ltr">OFF</span>) و همیشه مهره قفل را کاملاً در جهت عقربه‌های ساعت تا موقعیت چفت (detent) بچرخانید. برای حفظ ایمنی، در این اتصال فقط باید از کانکتور هدکاری <span class="ltr">Zeeman</span> استفاده شود.</div>
+<h4 id="s57">محفظه لامپ:</h4>
+<ul>
+<li>لامپ دوتریوم: اتصال <span class="ltr">Molex</span> سه‌پین، در محفظه لامپ (پشت پنل لامپ در محفظه لامپ در ابزارهای سری <span class="ltr">240/280 AA</span>).</li>
+</ul>
+
+<a id="p35" class="pageanchor"></a>
+<p><span class="ltr">Introduction — Agilent 240/280 Series AA (including Zeeman) — 35</span></p>
+<div class="warn"><b>هشدار:</b> <b>خطر شوک الکتریکی</b> — برای حفظ ایمنی، در این اتصالات فقط باید از لامپ دوتریوم استفاده شود.</div>
+<ul>
+<li>لامپ‌های کاتد توخالی:
+<ul>
+<li>گنجایش چهار لامپ در <span class="ltr">AA</span> سری <span class="ltr">240</span></li>
+<li>گنجایش هشت لامپ در <span class="ltr">AA</span> سری <span class="ltr">280</span></li>
+</ul>
+</li>
+</ul>
+<div class="warn"><b>هشدار:</b> <b>خطر شوک الکتریکی</b> — <i>ولتاژ بالا</i> — برای حفظ ایمنی، در این اتصالات فقط باید از لامپ‌های کاتد توخالی استفاده شود.</div>
+<h3 id="s58">فیوزها</h3>
+<div class="caution"><b>احتیاط:</b> برای حفاظت مداوم در برابر خطر آتش‌سوزی، فیوز را فقط با فیوز هم‌نوع و هم‌مشخصات تعویض کنید.</div>
+<table>
+<tr><th>گروه</th><th>مدل</th><th>مشخصات فیوز / مدارشکن</th></tr>
+<tr><td rowspan="2">غیر-<span class="ltr">Zeeman</span></td><td><span class="ltr">240 series AA</span></td><td><span class="ltr" dir="ltr">T4 A H250 V, 5 x 20 mm (100–120 &amp; 220–240 VAC)</span></td></tr>
+<tr><td><span class="ltr">280FS AA</span></td><td><span class="ltr" dir="ltr">T4 A H250 V, 5 x 20 mm (100–120 &amp; 220–240 VAC)</span></td></tr>
+<tr><td rowspan="6"><span class="ltr">Zeeman</span></td><td rowspan="6"><span class="ltr">240Z/280Z AA</span></td><td>مدارشکن <span class="ltr">15 A</span> با عمل تأخیری طولانی (<span class="ltr">long delayed-action</span>) همراه با قطع حرارتی (<span class="ltr">thermal cutout</span>)</td></tr>
+<tr><td><span class="ltr" dir="ltr">T3.15 A H 250 V, 5 x 20 mm (208–240 VAC)</span></td></tr>
+<tr><td><span class="ltr" dir="ltr">F3.15 mA L 250 V, 5 x 20 mm (208–240 VAC)</span></td></tr>
+<tr><td><span class="ltr" dir="ltr">F1 A L 250 V, 5 x 20 mm (208–240 VAC)</span></td></tr>
+<tr><td><span class="ltr" dir="ltr">T6.3 A L 250 V, 5 x 20</span></td></tr>
+<tr><td><span class="ltr" dir="ltr">F800 mA L 250 V, 5 x 20 mm (208–240 VAC)</span></td></tr>
+</table>
+<div class="note"><b>توجه:</b> به دلایل ایمنی، هر فیوز داخلی یا مدارشکن دیگر در دسترس کاربر نیست و باید فقط توسط مهندسان خدمات میدانی <span class="ltr">Agilent</span> تعویض شود. اطلاعات فیوز روی پشت ابزار به‌روزترین اطلاعات است.</div>
+
+<a id="p36" class="pageanchor"></a>
+<p><span class="ltr">Introduction — Agilent 240/280 Series AA (including Zeeman) — 36</span></p>
+<h3 id="s59">تأمین گازها</h3>
+<table>
+<tr><th></th><th>استیلن (<span class="ltr">C<sub>2</sub>H<sub>2</sub></span>)</th><th>هوا</th><th>اکسید نیتروژن (<span class="ltr">N<sub>2</sub>O</span>)</th><th>تخلیه هوا (<span class="ltr">Air purge</span>)</th></tr>
+<tr><td></td><td>درجه ابزار (<span class="ltr">Instrument grade</span>)، بیش از <span class="ltr" dir="ltr">99.5%</span> خالص</td><td>باید تمیز و خشک باشد. (در صورت نیاز از فیلتر هوا استفاده شود)</td><td>درجه ابزار، بیش از <span class="ltr" dir="ltr">99.5%</span> خالص</td><td></td></tr>
+<tr><td>محدوده مجاز</td><td><span class="ltr" dir="ltr">65–100 kPa (9.5–14.5psi)</span></td><td><span class="ltr" dir="ltr">245–455 kPa (35–65 psi)</span></td><td><span class="ltr" dir="ltr">245–455 kPa (35–65 psi)</span></td><td><span class="ltr" dir="ltr">245–455 kPa (35–65 psi)</span></td></tr>
+<tr><td>توصیه‌شده</td><td><span class="ltr" dir="ltr">75 kPa (11 psi)</span></td><td><span class="ltr" dir="ltr">350 kPa (50 psi)</span></td><td><span class="ltr" dir="ltr">350 kPa (50 psi)</span></td><td></td></tr>
+<tr><td>دبی معمولی</td><td><span class="ltr" dir="ltr">0–10 (L/min)</span></td><td><span class="ltr" dir="ltr">13.5-20 (L/min)</span></td><td><span class="ltr" dir="ltr">11–16 (L/min)</span></td><td><span class="ltr" dir="ltr">10 (L/min)</span></td></tr>
+<tr><td>اتصال</td><td>قطعه‌ای به طول <span class="ltr" dir="ltr">1.8 m (6 ft)</span> از شیلنگ قرمز با قطر داخلی <span class="ltr" dir="ltr">ID 6.3 mm (1/4 in)</span> با اتصال رزوه‌ای <span class="ltr" dir="ltr">9/16 in-18UNF L/H</span>#</td><td>قطعه‌ای به طول <span class="ltr" dir="ltr">1.8 m (6 ft)</span> از شیلنگ مشکی با قطر داخلی <span class="ltr" dir="ltr">ID 6.3 mm (1/4 in)</span> با اتصال <span class="ltr" dir="ltr">9/16 in-18UNF</span>#</td><td>قطعه‌ای به طول <span class="ltr" dir="ltr">1.8 m (6 ft)</span> از شیلنگ آبی با قطر داخلی <span class="ltr" dir="ltr">ID 6.3 mm (1/4 in)</span> با اتصال <span class="ltr" dir="ltr">3/4 in-16UNF</span>#</td><td>اتصال خاردار (<span class="ltr">Barb</span>) برای شیلنگ <span class="ltr" dir="ltr">6.3 mm (1/4 in)</span></td></tr>
+</table>
+<p># آداپتورها موجودند (<span class="ltr">#Adaptors are available</span>).</p>
+<h4 id="s60">اتصالات گاز دیگر</h4>
+<p>محفظه نمونه (<span class="ltr">Sample compartment</span>): کانکتور فشاری هوا/اکسید نیتروژن برای مشعل (<span class="ltr">Push-on Air/N<sub>2</sub>O connector for burner</span>)؛ کانکتور فشاری استیلن برای مشعل (<span class="ltr">Push-on C<sub>2</sub>H<sub>2</sub> connector for burner</span>).</p>
+
+<a id="p37" class="pageanchor"></a>
+<p><span class="ltr">Installation — Agilent 240/280 Series AA (including Zeeman) — 37</span></p>
+<div class="chapnav"><a href="#ch1">← فصل ۱ ـ رویه‌های ایمنی و خطرات</a><a href="#ch3">فصل ۳ ـ نصب →</a></div>
+</section>
+<section class="chapbox" id="ch3">
+<h2 class="chap">فصل ۳: نصب</h2>
+<table>
+<tr><td>الزامات رایانه شخصی (<span class="ltr">PC requirements</span>)</td><td><span class="ltr" dir="ltr">37</span></td></tr>
+<tr><td>مروری بر روش نصب</td><td><span class="ltr" dir="ltr">38</span></td></tr>
+<tr><td>ارتباطات <span class="ltr">GPIB</span></td><td><span class="ltr" dir="ltr">38</span></td></tr>
+<tr><td>اتصال و پیکربندی سیستم دوتایی (<span class="ltr">Duo</span>) طیف‌سنج <span class="ltr">Agilent AA</span></td><td><span class="ltr" dir="ltr">39</span></td></tr>
+<tr><td>پیکربندی خودکار نمونه‌بردار <span class="ltr">SPS 4</span></td><td><span class="ltr" dir="ltr">41</span></td></tr>
+<tr><td>پیکربندی نرم‌افزار برای نمونه‌برداری دستی</td><td><span class="ltr" dir="ltr">42</span></td></tr>
+<tr><td>رابط‌های <span class="ltr">USB</span> به <span class="ltr">RS-232</span></td><td><span class="ltr" dir="ltr">43</span></td></tr>
+<tr><td>راه‌اندازی نرم‌افزار <span class="ltr">SpectrAA</span></td><td><span class="ltr" dir="ltr">44</span></td></tr>
+<tr><td>یادداشت‌های انتشار و بولتن وضعیت نرم‌افزار <span class="ltr">SpectrAA</span></td><td><span class="ltr" dir="ltr">44</span></td></tr>
+<tr><td>نصب درایورهای گزینه دوربین کوره <span class="ltr">Tube-CAM</span></td><td><span class="ltr" dir="ltr">45</span></td></tr>
+<tr><td>راه‌اندازی چاپگر</td><td><span class="ltr" dir="ltr">45</span></td></tr>
+<tr><td>عیب‌یابی</td><td><span class="ltr" dir="ltr">45</span></td></tr>
+<tr><td>ماژول نصب خدمات</td><td><span class="ltr" dir="ltr">45</span></td></tr>
+</table>
+<p>این فصل چگونگی آماده‌سازی رایانه شخصی (<span class="ltr">PC</span>) و چاپگر شما برای استفاده با سیستم <span class="ltr">Agilent AA</span> و نصب نرم‌افزار <span class="ltr">SpectrAA</span> روی رایانه‌تان را شرح می‌دهد. تجهیزات یا لوازم جانبی را چنان قرار ندهید که کار با وسیله قطع اتصال (<span class="ltr">disconnecting device</span>) دشوار باشد.</p>
+<p>این بخش نصب نرم‌افزار <span class="ltr">SpectrAA</span> مربوط به <span class="ltr">Agilent</span> برای ابزارهای سری <span class="ltr">240/280 AA</span> را پوشش می‌دهد. دستورالعمل‌های نصب، بهره‌برداری و نگهداری ابزارها و قطعات در راهنمای <span class="ltr">SpectrAA Help</span> آورده شده‌اند (به صفحه ۵۱ مراجعه کنید). دستورالعمل‌های بهره‌برداری از سیستم پمپ ورود نمونه (<span class="ltr">SIPS</span>) و سایر لوازم جانبی <span class="ltr">AA</span> در دفترچه‌های همراه آن لوازم جانبی یا در <span class="ltr">SpectrAA Help</span> ارائه شده‌اند.</p>
+<h3 id="s61">الزامات رایانه شخصی (<span class="ltr">PC</span>)</h3>
+<p>اگر رایانه شخصی خود را برای استفاده با ابزار <span class="ltr">Agilent AA</span> تهیه می‌کنید، پیکربندی‌های توصیه‌شده آن رایانه در <span class="ltr">AA Site Preparation Guide</span> فهرست شده‌اند.</p>
+
+<a id="p38" class="pageanchor"></a>
+<p><span class="ltr">Installation — Agilent 240/280 Series AA (including Zeeman) — 38</span></p>
+<h3 id="s62">مروری بر روش نصب</h3>
+<p>چهار سناریوی نصب نرم‌افزار وجود دارد:</p>
+<ul>
+<li><span class="ltr">SpectrAA Base</span></li>
+<li><span class="ltr">SpectrAA PRO</span></li>
+<li>ارتقای <span class="ltr">SpectrAA Base</span> به <span class="ltr">PRO</span></li>
+<li><span class="ltr">SpectrAA CFR</span></li>
+</ul>
+<p>برای دستورالعمل نصب، به دستورالعمل‌های مربوط ارائه‌شده همراه نرم‌افزار خود مراجعه کنید:</p>
+<ul>
+<li>دستورالعمل نصب نرم‌افزار <span class="ltr">SpectrAA</span> (<span class="ltr">SpectrAA Software installation instructions</span>)</li>
+<li>دستورالعمل نصب نرم‌افزار <span class="ltr">SpectrAA</span> برای محیط‌های <span class="ltr">21 CFR Part 11</span> (<span class="ltr">SpectrAA Software Installation Instructions for 21 CFR Part 11 Environments</span>)</li>
+</ul>
+<h3 id="s63">ارتباطات <span class="ltr">GPIB</span></h3>
+<p>برای واسط‌بندی رایانه و <span class="ltr">Agilent AA</span>، باید یک مبدل <span class="ltr">USB-GPIB</span> در رایانه شما نصب شده باشد. برای اطلاعات نصب مبدل <span class="ltr">USB-GPIB</span> به ادامه مطلب مراجعه کنید.</p>
+<div class="note"><b>توجه:</b> گرچه مهندس خدمات میدانی <span class="ltr">Agilent</span> در طول فرایند نصب، دستگاه ارتباطی <span class="ltr">GPIB</span> را برای شما نصب خواهد کرد، ممکن است لازم شود در مرحله‌ای بعدی، مثلاً اگر رایانه را عوض کنید، درایور را خودتان پیکربندی کنید.</div>
+<h4 id="s64">نصب مبدل <span class="ltr">USB-GPIB</span></h4>
+<p>برای نصب مبدل <span class="ltr">USB-GPIB</span>:</p>
+<div class="note"><b>توجه:</b> اطمینان حاصل کنید که نرم‌افزار <span class="ltr">SpectrAA</span> نصب شده باشد و در طول نصب، درایور مربوط (یا <span class="ltr">National Instruments</span> یا <span class="ltr">AD-Link</span>) انتخاب شده باشد.</div>
+<ol>
+<li>رایانه را خاموش کنید.</li>
+<li>یک سر مبدل را به ابزار و سر دیگر آن را به اتصال <span class="ltr">USB</span> پشت رایانه وصل کنید.</li>
+<li>رایانه را روشن کنید.</li>
+</ol>
+
+<a id="p39" class="pageanchor"></a>
+<p><span class="ltr">Installation — Agilent 240/280 Series AA (including Zeeman) — 39</span></p>
+<h3 id="s65">اتصال و پیکربندی سیستم دوتایی (<span class="ltr">Duo</span>) طیف‌سنج <span class="ltr">Agilent AA</span></h3>
+<h4 id="s66">راه‌اندازی برای کارکرد دوتایی و اتصال کابل‌های <span class="ltr">IEEE</span></h4>
+<div class="note"><b>توجه:</b> این عملکرد در نسخه <span class="ltr">SpectrAA Base</span> در دسترس نیست.</div>
+<div class="note"><b>توجه:</b> پیش از انجام این روش، ابتدا نرم‌افزارهای <span class="ltr">SpectrAA Base</span> و <span class="ltr">PRO</span> یا <span class="ltr">CFR</span> و مبدل <span class="ltr">USB-GPIB</span> را نصب کنید.</div>
+<p>برای راه‌اندازی و اتصال سیستم دوتایی <span class="ltr">AA</span>:</p>
+<ol>
+<li><span class="ltr">SpectrAA</span> را باز کنید.</li>
+<li>در صفحه <span class="ltr">‘Index’</span>، روی پیوند ابزار در سمت چپ صفحه کلیک کنید. کادر گفت‌وگوی <span class="ltr">‘SpectrAA Instrument Configuration’</span> باز می‌شود.</li>
+<li>اطمینان حاصل کنید که <span class="ltr">‘Duo system’</span> تیک نخورده باشد و در زبانه <span class="ltr">‘Instrument #1’</span> یک ابزار انتخاب شده باشد.</li>
+<li><span class="ltr">SpectrAA</span> را از نو راه‌اندازی کنید تا تغییرات پیکربندی ذخیره شود.</li>
+<li>هر دو ابزار را با استفاده از کابل‌های <span class="ltr">IEEE</span>، همان‌گونه که در نمودار زیر نشان داده شده، به رایانه وصل کنید. ابزارها را روشن نکنید.</li>
+</ol>
+<figure><a href="img/pages/page-39.png" target="_blank" rel="noopener"><img class="pagerender" src="img/pages/page-39.png" alt="نمودار اتصال Duo: Instrument #1 Flame، PC، Instrument #2 Zeeman و GTA"></a><figcaption>شکل ۲. نمونه‌ای از اتصال یک ابزار شعله‌ای و یک ابزار Zeeman همراه با GTA (صفحه ۳۹ دفترچه)</figcaption></figure>
+<ol start="6">
+<li>به صفحه <span class="ltr">‘Index’</span> در <span class="ltr">SpectrAA</span> برگردید و کادر گفت‌وگوی <span class="ltr">‘SpectrAA Instrument Configuration’</span> را دوباره باز کنید.</li>
+<li>چک‌باکس <span class="ltr">Duo System</span> را انتخاب کنید.</li>
+<li>مدل‌های مناسب را در جعبه کشویی ابزارهای #۱ و #۲ انتخاب کنید.</li>
+</ol>
+<div class="note"><b>توجه:</b> اگر سیستم دوتایی شما شامل یک ابزار <span class="ltr">Agilent 55B AA</span> است، <span class="ltr">55B AA</span> باید به‌عنوان <span class="ltr">Instrument #1</span> در کادر گفت‌وگوی <span class="ltr">SpectrAA Instrument Configuration</span> وارد شود.</div>
+<ol start="9">
+<li>برای بستن کادر گفت‌وگو روی <span class="ltr">OK</span> کلیک کنید.</li>
+<li><span class="ltr">SpectrAA</span> را از نو راه‌اندازی کنید تا تنظیمات پیکربندی ذخیره شود.</li>
+<li>به بخش بعدی «پیکربندی آدرس‌های <span class="ltr">IEEE</span> برای کارکرد دوتایی <span class="ltr">Agilent AA</span>» بروید.</li>
+</ol>
+<p><span class="ltr">Instrument #1 — Flame Instrument</span> (ابزار شماره ۱ — ابزار شعله‌ای)؛ <span class="ltr">PC</span>؛ <span class="ltr">Instrument #2 — Zeeman Instrument</span> (ابزار شماره ۲ — ابزار <span class="ltr">Zeeman</span>)؛ <span class="ltr">GTA</span> یا سایر لوازم جانبی اختیاری.</p>
+
+<a id="p40" class="pageanchor"></a>
+<p><span class="ltr">Installation — Agilent 240/280 Series AA (including Zeeman) — 40</span></p>
+<h3 id="s67">پیکربندی آدرس‌های <span class="ltr">IEEE</span> برای کارکرد دوتایی <span class="ltr">Agilent AA</span></h3>
+<p>اگر سیستم دوتایی <span class="ltr">Agilent AA</span> را اجرا می‌کنید، باید یکی از ابزارها را چنان پیکربندی مجدد کنید که آدرس‌های <span class="ltr">IEEE</span> متفاوتی داشته باشند. ابزارهای <span class="ltr">Agilent 55B AA</span> باید آدرس <span class="ltr">IEEE</span> پیش‌فرض ۱ داشته باشند. ابزارهای <span class="ltr">240FS AA</span>، <span class="ltr">240Z AA</span>، <span class="ltr">280FS AA</span> و <span class="ltr">280Z AA</span> باید آدرس <span class="ltr">IEEE</span> پیش‌فرض ۹ داشته باشند. چون <span class="ltr">55B AA</span>ها باید در کادر گفت‌وگوی پیکربندی <span class="ltr">Instrument #1</span> باشند، <span class="ltr">Instrument #2</span> همیشه <span class="ltr">IEEE</span> پیش‌فرض ۹ خواهد داشت. مهم است که آدرس <span class="ltr">IEEE</span> یک <span class="ltr">55B AA</span> را تغییر ندهید، زیرا ممکن است با رایانه داخلی تعارض ایجاد کند.</p>
+<ol>
+<li>اگر <span class="ltr">SpectrAA</span> باز است، آن را ببندید.</li>
+<li>به مسیر <span class="ltr" dir="ltr">C:\Program Files (x86)\Agilent\sp100\Run</span> بروید و سپس روی <span class="ltr">DUAL.EXE</span> دوبار کلیک کنید. برای شروع برنامه روی <span class="ltr">OK</span> کلیک کنید.</li>
+<li>پنجره‌ای ظاهر می‌شود که از شما می‌خواهد ابزاری را که می‌خواهید پیکربندی مجدد کنید روشن کنید. باید در پیکربندی <span class="ltr">‘Instrument #2’</span> را انتخاب کنید. <span class="ltr">Instrument #2</span> را روشن کنید و سپس روی <span class="ltr">OK</span> کلیک کنید. <span class="ltr">Instrument #1</span> را روشن نکنید. پنجره فرمانی (command window) نمایش داده می‌شود. فرایند ممکن است حدود یک دقیقه طول بکشد. در این مدت صدای تنظیم مجدد (reset) ابزار را خواهید شنید. پس از کامل شدن فرایند، پیامی در پنجره فرمان ظاهر می‌شود که می‌گوید <span class="ltr" dir="ltr">‘Addr changed from 9 to 8. Press any key to continue…’</span> اگر این پیام ظاهر نشد، روش زیر را ادامه دهید. اگر ظاهر شد، راه‌اندازی را کامل کرده‌اید.</li>
+<li>در قسمت جستجو <span class="ltr" dir="ltr">cmd.exe</span> را تایپ کنید. <span class="ltr" dir="ltr">cmd.exe</span> را از فهرستی که ظاهر می‌شود انتخاب کنید.
+<figure><img src="img/p40-01.png" alt="اسکرین‌شات مرحله جستجوی cmd.exe در ویندوز — نوار جستجوی Cortana"><figcaption>اسکرین‌شات درج‌شده در گام ۴ «پیکربندی آدرس‌های IEEE»: تایپ cmd.exe در قسمت جستجو (صفحه ۴۰ دفترچه)</figcaption></figure>
+</li>
+<li>اگر <span class="ltr">Instrument #1</span> و <span class="ltr">Instrument #2</span> روشن نیستند، آن‌ها را روشن کنید.</li>
+<li>یکی از گزینه‌های زیر را انتخاب کنید:
+<ul>
+<li>برای سیستم دوتایی با یک <span class="ltr">55B AA</span>: تایپ کنید: <span class="ltr" dir="ltr">CD C:\Program Files (x86)\Agilent\SP100\Run\</span> و سپس <span class="ltr">Enter</span> را بفشارید. تایپ کنید: <span class="ltr" dir="ltr">setaddr.exe –q1:8</span> و سپس <span class="ltr">Enter</span> را بفشارید.</li>
+<li>برای سیستم دوتایی بدون <span class="ltr">55B AA</span>: تایپ کنید: <span class="ltr" dir="ltr">CD C:\Program Files (x86)\Agilent\SP100\Run\</span> و سپس <span class="ltr">Enter</span> را بفشارید. تایپ کنید: <span class="ltr" dir="ltr">setaddr.exe –q9:8</span> و سپس <span class="ltr">Enter</span> را بفشارید.</li>
+</ul>
+فرایند ممکن است حدود یک دقیقه طول بکشد و پس از آن کادر گفت‌وگویی ظاهر شود که می‌گوید هر دو آدرس (۱ و ۸ یا ۸ و ۹) «یافت شدند» (<span class="ltr">‘found’</span>).
+</li>
+<li>رایانه را از نو راه‌اندازی کنید، هر دو ابزار <span class="ltr">AA</span> را روشن کنید و سپس نرم‌افزار <span class="ltr">Agilent SpectrAA</span> را آغاز کنید.</li>
+</ol>
+
+<a id="p41" class="pageanchor"></a>
+<p><span class="ltr">Installation — Agilent 240/280 Series AA (including Zeeman) — 41</span></p>
+<p>ابزارها اکنون آماده استفاده به‌عنوان سیستم دوتایی هستند. برای اطلاعات بیشتر درباره کارکرد دوابزاری به راهنما (<span class="ltr">Help</span>) مراجعه کنید.</p>
+<div class="note"><b>توجه:</b> حالت دوتایی (<span class="ltr">Duo mode</span>) فقط وقتی کار می‌کند که ابزاری که به‌عنوان <span class="ltr">‘Instrument #1’</span> در کادر گفت‌وگوی <span class="ltr">SpectrAA Instrument Configuration</span> انتخاب شده، آدرس <span class="ltr">IEEE</span> پیش‌فرض خود را نگه داشته باشد (یعنی ۱ برای <span class="ltr">55B</span> یا ۹ برای <span class="ltr">240FS</span>، <span class="ltr">240Z</span>، <span class="ltr">280FS</span> یا <span class="ltr">280Z</span>).</div>
+<div class="note"><b>توجه:</b> در طول کارکرد دوابزاری، در حالی که خوانش‌ها در حال انجام‌اند، هیچ ابزار متصل‌شده‌ای را روشن یا خاموش نکنید.</div>
+<div class="note"><b>توجه:</b> در حالت دوتایی فقط می‌توانید با وصل بودن یک نمونه از هر نوع تجهیز جانبی کار کنید. یعنی یک <span class="ltr">GTA</span> و یک <span class="ltr">PSD</span> و یک <span class="ltr">SPS 3/SPS 4</span>. در نسخه <span class="ltr">Base</span> نرم‌افزار <span class="ltr">SpectrAA</span>، چک‌باکس یک ابزار را نشان می‌دهد.</div>
+<div class="note"><b>توجه:</b> برای اطلاعات بیشتر درباره تغییر پیکربندی سیستم دوتایی یا بازگشت به استفاده تک‌ابزاری، دستورالعمل «راه‌اندازی کارکرد دوتایی <span class="ltr">Agilent AA</span>» را در بخش «چگونه» (<span class="ltr">‘How to’</span>) در <span class="ltr">SpectrAA Help</span> ببینید.</div>
+<h3 id="s68">پیکربندی خودکار نمونه‌بردار <span class="ltr">SPS 4</span></h3>
+<p>برای پیکربندی خودکار نمونه‌بردار <span class="ltr">SPS 4</span>:</p>
+<ol>
+<li>اگر باز است، نرم‌افزار <span class="ltr">SpectrAA</span> را خاموش کنید.</li>
+<li>برای راه‌اندازی سخت‌افزار، دستورالعمل‌های ارائه‌شده در <span class="ltr">SPS 4 Autosampler User’s Guide</span> را دنبال کنید.</li>
+<li>یک سر کابل <span class="ltr">USB</span> را به درگاه <span class="ltr">USB</span> روی خودکار نمونه‌بردار و سر دیگر آن را به یک درگاه <span class="ltr">USB</span> روی رایانه وصل کنید.</li>
+<li>به مسیر <span class="ltr" dir="ltr">C:\Program Files (x86)\Agilent\SP100\Run</span> بروید.</li>
+<li>روی برنامه <span class="ltr">IHelper.EXE</span> دوبار کلیک کنید.</li>
+<li>روی زبانه <span class="ltr">Accessories</span> کلیک کنید.</li>
+<li>در صورت نیاز، در بخش <span class="ltr">Flame Auto Sampler</span> گزینه <span class="ltr">Agilent SPS 4 Autosampler</span> را انتخاب کنید.</li>
+<li>برای ذخیره تغییرات روی <span class="ltr">OK</span> کلیک کنید.</li>
+<li>در صورت مربوط بودن، به «نصب نرم‌افزار <span class="ltr">SpectrAA PRO</span>» ادامه دهید یا به «ارتباطات <span class="ltr">GPIB</span>» در صفحه ۳۸ بپرید.</li>
+</ol>
+
+<a id="p42" class="pageanchor"></a>
+<p><span class="ltr">Installation — Agilent 240/280 Series AA (including Zeeman) — 42</span></p>
+<h3 id="s69">تعیین درگاه <span class="ltr">COM</span> مربوط به <span class="ltr">SPS 4</span></h3>
+<p>هنگام اجرای <span class="ltr">Calibration Wizard</span> (جادوگر کالیبراسیون)، باید درگاه <span class="ltr">COM</span> مربوط به <span class="ltr">SPS 4</span> را انتخاب کنید تا ارتباط بین <span class="ltr">SPS 4</span> و رایانه آغاز شود. روش زیر چگونگی تعیین درگاه <span class="ltr">COM</span> را توضیح می‌دهد.</p>
+<p>برای اطلاعات چگونگی استفاده از <span class="ltr">Calibration Wizard</span>، <span class="ltr">SPS 4 Autosampler User’s Guide</span> یا بخش <span class="ltr">SpectrAA Help &gt; Accessories &gt;SPS 4</span> را ببینید.</p>
+<p>برای تعیین درگاه <span class="ltr">COM</span>:</p>
+<ol>
+<li>روی <span class="ltr">Start</span> کلیک راست کنید و سپس <span class="ltr">Device Manager</span> را انتخاب کنید.</li>
+<li>بخش <span class="ltr">‘Ports’</span> را باز (expand) کنید.</li>
+<li>گزینه <span class="ltr">‘SPS4 USB Interface’</span> را بیابید و درگاه <span class="ltr">COM</span> اختصاص‌یافته را یادداشت کنید (در نمونه زیر <span class="ltr" dir="ltr">COM5</span>).</li>
+</ol>
+<figure><img src="img/p42-01.png" alt="درخت Device Manager — SPS4 USB Interface (COM5)"><figcaption>شکل ۳. نمونه درگاه COM رابط USB مربوط به SPS 4 (صفحه ۴۲ دفترچه)</figcaption></figure>
+<h3 id="s70">پیکربندی نرم‌افزار برای نمونه‌برداری دستی</h3>
+<p>اگر از هیچ خودکار نمونه‌بردار شعله‌ای استفاده <i>نمی‌کنید</i> (<span class="ltr">NOT</span>)، نوع نمونه‌بردار (<span class="ltr">Sampler Type</span>) را در زبانه <span class="ltr">Accessories</span> کادر گفت‌وگوی <span class="ltr">‘SpectrAA Instrument Configuration’</span> روی <span class="ltr">SPS 5 Autosampler</span> تنظیم کنید. خودکار نمونه‌بردار <span class="ltr">SPS 5</span> به‌جای ارتباطات <span class="ltr">RS-232</span> از ارتباطات <span class="ltr">IEEE</span> استفاده می‌کند. با مشخص کردن نوع خودکار نمونه‌بردار شعله‌ای به‌عنوان <span class="ltr">SPS 5 Autosampler</span> (حتی اگر هیچ خودکار نمونه‌برداری استفاده نشود)، نرم‌افزار در هنگام راه‌اندازی یا خاموش شدن نرم‌افزار <span class="ltr">SpectrAA</span> درگاه <span class="ltr">RS-232</span> را تصاحب نخواهد کرد. این کار تأخیرها را در هنگام راه‌اندازی، کارکرد و خاموش شدن نرم‌افزار به حداقل می‌رساند.</p>
+<p>برای تعریف خودکار نمونه‌بردار شعله‌ای <span class="ltr">SPS 5</span>:</p>
+<ol>
+<li>برنامه <span class="ltr">IHelper.EXE</span> را فعال کنید (از درایو نصب: پوشه <span class="ltr" dir="ltr">\Program Files (x86)\Agilent\SP100\Run</span>)؛ یا روی شماره مدلی که در صفحه نمایه اصلی (<span class="ltr">Main Index page</span>) نرم‌افزار <span class="ltr">SpectrAA</span> نمایش داده شده کلیک کنید. این کار کادر گفت‌وگوی <span class="ltr">‘SpectrAA Instrument Configuration’</span> را نمایش می‌دهد.</li>
+</ol>
+
+<a id="p43" class="pageanchor"></a>
+<p><span class="ltr">Installation — Agilent 240/280 Series AA (including Zeeman) — 43</span></p>
+<ol start="2">
+<li>از کادر گفت‌وگوی <span class="ltr">‘SpectrAA Instrument Configuration’</span>، روی زبانه <span class="ltr">Accessories</span> کلیک کنید.</li>
+<li>در بخش <span class="ltr">Flame Auto Sampler</span> گزینه <span class="ltr">Varian SPS5 Autosampler</span> را انتخاب کنید.</li>
+<li>برای تکمیل نصب و پیکربندی، همان‌گونه که خواسته می‌شود نرم‌افزار <span class="ltr">SpectrAA</span> را خاموش و دوباره راه‌اندازی کنید.</li>
+</ol>
+<h3 id="s71">رابط‌های <span class="ltr">USB</span> به <span class="ltr">RS-232</span></h3>
+<p>چندین آداپتور <span class="ltr">USB</span> به <span class="ltr">RS-232</span> برای استفاده روی رایانه‌هایی که به رابط‌های <span class="ltr">RS-232</span> کافی مجهز نیستند یا فاقد آن‌اند در دسترس است. بسته به پیکربندی ابزار، کارکرد همه لوازم جانبی ممکن است به استفاده از دو رابط <span class="ltr">RS-232</span> نیاز داشته باشد:</p>
+<ul>
+<li>برای کارکرد با خودکار نمونه‌بردار <span class="ltr">SPS 3</span> یک رابط <span class="ltr">RS-232</span> لازم است</li>
+<li>برای کنترل نرم‌افزاری کنترل‌کننده دمای الکتروحرارتی <span class="ltr">ETC 60</span> یک رابط <span class="ltr">RS-232</span> دیگر لازم است</li>
+</ul>
+<div class="note"><b>توجه:</b> مودم‌ها و سیستم‌های <span class="ltr">LIMS</span> دیگر نیز ممکن است به درگاه‌های <span class="ltr">RS-232 COM</span> در دسترس وصل شوند.</div>
+<p>جایی که رابط‌های <span class="ltr">RS-232</span> کافی برای پشتیبانی از همه دستگاه‌هایی که از این درگاه‌های <span class="ltr">COM</span> استفاده می‌کنند وجود ندارد، جایگزین قابل‌قبولی استفاده از آداپتور <span class="ltr">USB</span> به <span class="ltr">RS-232</span> است.</p>
+<p>برای استفاده از آداپتور <span class="ltr">USB</span> به <span class="ltr">RS-232</span>:</p>
+<ol>
+<li>دستگاه <span class="ltr">USB-RS-232</span> را مطابق مشخصات سازنده نصب کنید.</li>
+<li>روی <span class="ltr">Start</span> کلیک راست کنید و سپس <span class="ltr">Device Manager</span> را انتخاب کنید. درگاه <span class="ltr">COM USB</span> را بیابید و <span class="ltr">Properties</span> را باز کنید.</li>
+<li>زبانه <span class="ltr">Port Settings</span> را انتخاب کنید و تنظیمات پیشرفته (<span class="ltr">Advanced</span>) را باز کنید.</li>
+<li>شماره درگاه <span class="ltr">COM</span> را با استفاده از یک شماره در دسترس از فهرست کشویی روی ۱ تا ۴ تنظیم کنید. اگر شماره‌ها قبلاً در استفاده‌اند، باید یکی از درگاه‌های <span class="ltr">Com</span> دیگر را روی شماره بالاتری تنظیم کنید و سپس درگاهی را که می‌خواهید استفاده کنید روی جای خالی ایجادشده تنظیم کنید. نرم‌افزار <span class="ltr">SpectrAA</span> فقط مقادیر ۱ تا ۴ را می‌پذیرد.</li>
+<li>همه کادرهای گفت‌وگو را ببندید.</li>
+<li>رایانه را خاموش و دوباره راه‌اندازی کنید. اگر درگاه بار اول، به‌دلیل استفاده دستگاه دیگری، فعال نشده باشد ممکن است لازم شود این فرایند را تکرار کنید.</li>
+</ol>
+
+<a id="p44" class="pageanchor"></a>
+<p><span class="ltr">Installation — Agilent 240/280 Series AA (including Zeeman) — 44</span></p>
+<h3 id="s72">راه‌اندازی نرم‌افزار <span class="ltr">SpectrAA</span></h3>
+<p>برای راه‌اندازی نرم‌افزار <span class="ltr">SpectrAA</span>:</p>
+<ol>
+<li>روی نماد <span class="ltr">SpectrAA</span> روی دسکتاپ دوبار کلیک کنید.</li>
+<li>بار اول که نرم‌افزار <span class="ltr">SpectrAA</span> باز می‌شود کادر گفت‌وگوی ثبت نرم‌افزار (<span class="ltr">Software Registration</span>) ظاهر می‌شود. روی <span class="ltr">Next</span> کلیک کنید.</li>
+</ol>
+<div class="note"><b>توجه:</b> اطمینان حاصل کنید که کاربر نرم‌افزار <span class="ltr">SpectrAA</span> ثبت نرم‌افزار را تکمیل کند. برای اطلاعات بیشتر به راهنمای ثبت نرم‌افزار (<span class="ltr">Software Registration Help</span>) مراجعه کنید.</div>
+<ol start="3">
+<li>همه قسمت‌های صفحه <span class="ltr">‘Customer Details’</span> را تکمیل کنید. روی <span class="ltr">Next</span> کلیک کنید.</li>
+</ol>
+<div class="note"><b>توجه:</b> کلید محصول (<span class="ltr">Product Key</span>) روی جلد قاب <span class="ltr">CD</span> نرم‌افزار <span class="ltr">Agilent SpectrAA</span> که همراه ابزار تحویل داده شده یافت می‌شود.</div>
+<ol start="4">
+<li>همه قسمت‌های صفحه <span class="ltr">‘Product Details’</span> را تکمیل کنید. روی <span class="ltr">Next</span> کلیک کنید.</li>
+<li>همه قسمت‌های صفحه <span class="ltr">‘Work Environment Details’</span> را تکمیل کنید.</li>
+<li>روی <span class="ltr">Register</span> کلیک کنید.</li>
+<li>کادر گفت‌وگویی ظاهر می‌شود با این مضمون: «ثبت نرم‌افزار <span class="ltr">Agilent</span> شما با موفقیت انجام شده است» (<span class="ltr" dir="ltr">‘Your Agilent Software Registration has been successful’</span>).</li>
+</ol>
+<div class="note"><b>توجه:</b> اگر رایانه شما به اینترنت متصل نیست، برای اطلاعات بیشتر به راهنمای ثبت نرم‌افزار مراجعه کنید.</div>
+<ol start="8">
+<li>اکنون برنامه باز می‌شود و می‌توانید داده‌های خود را جمع‌آوری کنید.</li>
+</ol>
+<h3 id="s73">یادداشت‌های انتشار و بولتن وضعیت نرم‌افزار <span class="ltr">SpectrAA</span></h3>
+<p>برای جزئیات بیشتر به فایل <span class="ltr" dir="ltr">SpectrAAReleaseNotes.pdf</span> در پوشه نصب و سند بولتن وضعیت نرم‌افزار (<span class="ltr">Software Status Bulletin</span>) مراجعه کنید. این فایل شامل تازه‌ترین اطلاعات انتشار و یادداشت‌های مهم، از جمله شرح هرگونه مشکل شناخته‌شده و راه‌حل‌های پیشنهادی است.</p>
+
+<a id="p45" class="pageanchor"></a>
+<p><span class="ltr">Installation — Agilent 240/280 Series AA (including Zeeman) — 45</span></p>
+<h3 id="s74">نصب درایورهای گزینه دوربین کوره <span class="ltr">Tube-CAM</span></h3>
+<p>برای دستورالعمل نصب درایورهای <span class="ltr">Tube-CAM</span>، «دستورالعمل نصب نرم‌افزار گزینه ویدیویی کوره <span class="ltr">Tube-CAM</span>» (<span class="ltr">“Tube-CAM Furnace Video Option Software Installation Instructions”</span>) که همراه تجهیز جانبی شما آمده است را ببینید.</p>
+<h3 id="s75">راه‌اندازی چاپگر</h3>
+<p>چاپگر باید از ساخت و مدلی باشد که <span class="ltr">Microsoft Windows</span> پشتیبانی کند. برای نصب چاپگر، دستورالعمل‌های ارائه‌شده همراه چاپگر را دنبال کنید. برای اطلاعات بیشتر به مستندات چاپگر یا راهنمای <span class="ltr">Microsoft Windows Help</span> مراجعه کنید.</p>
+<h3 id="s76">عیب‌یابی</h3>
+<p>این بخش راه‌حل‌هایی برای برخی مشکلات رایج که ممکن است در هنگام نصب نرم‌افزار <span class="ltr">SpectrAA</span> با آن‌ها مواجه شوید دربر دارد.</p>
+<h4 id="s77"><span class="ltr">The SpectrAA software is not communicating with the instrument.</span> — نرم‌افزار <span class="ltr">SpectrAA</span> با ابزار ارتباط برقرار نمی‌کند.</h4>
+<ul>
+<li>اطمینان حاصل کنید که رایانه پس از نصب نرم‌افزار و مبدل <span class="ltr">USB-GPIB</span> از نو راه‌اندازی شده باشد.</li>
+<li>کابل‌ها و اتصالات را بررسی کنید.</li>
+<li>بررسی کنید که ابزار و هرگونه تجهیز جانبی وابسته روشن باشند.</li>
+<li>بررسی کنید که نرم‌افزار شبیه‌ساز (<span class="ltr">Simulator</span>) را اجرا نکرده باشید. (گزینه <span class="ltr">Help about system information</span> را انتخاب کنید.)</li>
+</ul>
+<h3 id="s78">ماژول نصب خدمات</h3>
+<p>نرم‌افزار آزمون نصب مستقیماً از پنجره مدیریت (<span class="ltr">Administration window</span>) در دسترس است. همان‌گونه که در زیر نشان داده شده، این کنترل فقط هنگامی فعال می‌شود که نرم‌افزار</p>
+
+<a id="p46" class="pageanchor"></a>
+<p><span class="ltr">Installation — Agilent 240/280 Series AA (including Zeeman) — 46</span></p>
+<p>نصب شده باشد. این نرم‌افزار باید از پوشه <span class="ltr">Service</span> روی <span class="ltr">BASE UFD</span> نصب شود.</p>
+<p>برای انجام این کار:</p>
+<ol>
+<li><span class="ltr">SpectrAA Base UFD</span> را در یک درگاه <span class="ltr">USB</span> روی رایانه قرار دهید.</li>
+<li>با استفاده از <span class="ltr">Windows Explorer</span> پوشه <span class="ltr">Service</span> با مسیر <span class="ltr" dir="ltr">‘D:\service’</span> را باز کنید، که در آن <span class="ltr">‘D’</span> حرف درایو <span class="ltr">USB</span> است.</li>
+<li>فایل <span class="ltr" dir="ltr">setup.exe</span> را بیابید و اجرا کنید تا اجزای لازم نصب شود و دکمه <span class="ltr">VALIDATE</span> در پنجره مدیریت (<span class="ltr">Administration window</span>) فعال گردد.</li>
+</ol>
+<p>آزمون‌های نصب و راه‌اندازی را می‌توان از پنجره آزمون «نصب» (<span class="ltr">‘Installation’ test window</span>) که نمایش داده می‌شود انتخاب و اجرا کرد. این امکان آزمون آسان و ارائه گزارشی از آزمون‌های انجام‌شده، شامل خودآزمایی‌های هنگام روشن شدن (<span class="ltr">power-on self-tests</span>)، قفل‌های ایمنی (<span class="ltr">safety interlocks</span>) و بررسی‌های عملکرد طول موج را فراهم می‌کند.</p>
+
+<a id="p47" class="pageanchor"></a>
+<p><span class="ltr">Software Overview — Agilent 240/280 Series AA (including Zeeman) — 47</span></p>
+<div class="chapnav"><a href="#ch2">← فصل ۲ ـ معرفی دستگاه</a><a href="#ch4">فصل ۴ ـ مروری بر نرم‌افزار →</a></div>
+</section>
+<section class="chapbox" id="ch4">
+<h2 class="chap">فصل ۴: مرور نرم‌افزار</h2>
+<table>
+<tr><td>راه‌اندازی نرم‌افزار <span class="ltr">SpectrAA</span></td><td><span class="ltr" dir="ltr">47</span></td></tr>
+<tr><td>پنجره‌های <span class="ltr">SpectrAA</span></td><td><span class="ltr" dir="ltr">47</span></td></tr>
+<tr><td>کار با نرم‌افزار <span class="ltr">SpectrAA</span></td><td><span class="ltr" dir="ltr">50</span></td></tr>
+<tr><td>راهنما (<span class="ltr">Help</span>)</td><td><span class="ltr" dir="ltr">51</span></td></tr>
+</table>
+<p>نرم‌افزار سیستم <span class="ltr">Agilent AA</span> (<span class="ltr">SpectrAA</span>) واسطی قدرتمند است که کنترل سطح بالایی از طیف‌سنج را فراهم می‌کند و استفاده از آن آسان است. این فصل مروری مختصر از نرم‌افزار <span class="ltr">SpectrAA</span> ارائه می‌دهد تا با پنجره‌های مختلفش آشنا شوید. شرحی مفصل‌تر و دستورالعمل‌های استفاده در راهنمای گسترده (<span class="ltr">Help</span>) گنجانده شده است. نسخه اختیاری نرم‌افزار <span class="ltr">SpectrAA CFR</span> ابزارهایی را برای کمک به دستیابی به انطباق با الزامات <span class="ltr">US FDA 21 CFR Part 11</span> در اختیار شما می‌گذارد. اطلاعات بیشتر درباره ویژگی‌های انطباق <span class="ltr">CFR</span> نرم‌افزار در <span class="ltr">Help</span> به‌تفصیل آمده است.</p>
+<h3 id="s79">راه‌اندازی نرم‌افزار <span class="ltr">SpectrAA</span></h3>
+<p>برای راه‌اندازی نرم‌افزار <span class="ltr">SpectrAA</span>، روی نماد <span class="ltr">SpectrAA</span> روی دسکتاپ (که در هنگام نصب نرم‌افزار ایجاد شده) دوبار کلیک کنید.</p>
+<h3 id="s80">پنجره‌های <span class="ltr">SpectrAA</span></h3>
+<h4 id="s81">صفحه نمایه (<span class="ltr">Index page</span>)</h4>
+<p>هنگامی که نرم‌افزار <span class="ltr">SpectrAA</span> را آغاز می‌کنید، نخستین صفحه‌ای که ظاهر می‌شود صفحه مقدمه است.</p>
+<p>صفحه <span class="ltr">Index</span> شامل چهار دکمه است: <span class="ltr">Worksheet</span>، <span class="ltr">Reports</span>، <span class="ltr">Administration</span> و <span class="ltr">Exit</span>.</p>
+
+<a id="p48" class="pageanchor"></a>
+<p><span class="ltr">Software Overview — Agilent 240/280 Series AA (including Zeeman) — 48</span></p>
+<p>کارکرد هر دکمه به شرح زیر است:</p>
+<table>
+<tr><th>دکمه</th><th>کارکرد</th></tr>
+<tr><td><span class="ltr">Worksheet</span></td><td>پنجره <span class="ltr">Worksheet</span> را باز می‌کند (به صفحه ۴۸ مراجعه کنید)</td></tr>
+<tr><td><span class="ltr">Reports</span></td><td>پنجره <span class="ltr">Reports</span> را باز می‌کند (به صفحه ۴۹ مراجعه کنید)</td></tr>
+<tr><td><span class="ltr">Administration</span></td><td>پنجره <span class="ltr">Administration</span> را باز می‌کند (به صفحه ۵۰ مراجعه کنید)</td></tr>
+<tr><td><span class="ltr">Exit</span></td><td>نرم‌افزار <span class="ltr">SpectrAA</span> را خاموش می‌کند.</td></tr>
+</table>
+<h3 id="s82">پنجره <span class="ltr">Worksheet</span></h3>
+<p>پنجره <span class="ltr">Worksheet</span> به شما امکان می‌دهد روش‌ها، توالی‌ها و برچسب‌ها را توسعه دهید و ویرایش کنید و تحلیل نمونه را آغاز کنید.</p>
+<p>برگه کار (<span class="ltr">worksheet</span>) نوع فایل بنیادین برای <span class="ltr">SpectrAA</span> است و یک یا چند روش، برچسب‌های نمونه، اطلاعات توالی و نتایج تحلیلی را دربر دارد. می‌توانید یک برگه کار موجود را بارگذاری کنید یا برگه کار جدیدی توسعه دهید.</p>
+<p>پنجره <span class="ltr">Worksheet</span> از چهار صفحه زبانه‌دار تشکیل شده است: <span class="ltr">Filing</span>، <span class="ltr">Develop</span>، <span class="ltr">Labels</span> و <span class="ltr">Analysis</span>. برای دسترسی به صفحه‌ای خاص، روی زبانه صفحه مناسب که زیر نوار منو ظاهر می‌شود کلیک کنید.</p>
+<h4 id="s83">صفحه <span class="ltr">Filing</span></h4>
+<p>از صفحه <span class="ltr">Filing</span> برای انجام کارهای پایه برگه کار مانند باز کردن، ذخیره و بستن برگه‌های کار، ایجاد قالبی از یک برگه کار و بارگذاری برگه‌های کار استفاده کنید. همچنین می‌توانید اطلاعات برگه کارِ در حال حاضر باز را مشاهده کنید. اگر نسخه <span class="ltr">CFR</span> نرم‌افزار را دارید، صفحه <span class="ltr">Filing</span> به شما امکان می‌دهد امضاهای الکترونیکی (تأیید) را روی برگه کار اعمال کنید.</p>
+<h4 id="s84">صفحه <span class="ltr">Develop</span></h4>
+<p>از صفحه <span class="ltr">Develop</span> برای افزودن، حذف، بازبینی و اصلاح روش‌ها، اصلاح پارامترهای توالی، تغییر ترتیب روش‌ها و کپی روش‌ها به کتابخانه روش‌ها (<span class="ltr">Method Library</span>) استفاده کنید.</p>
+<h4 id="s85">صفحه <span class="ltr">Labels</span></h4>
+<p>از صفحه <span class="ltr">Labels</span> برای تنظیم برچسب‌های محلول، وزن‌ها، حجم‌ها و ضرایب رقت و برای پیکربندی نمونه‌بردارهای <span class="ltr">SPS</span> یا <span class="ltr">PSD</span> استفاده کنید.</p>
+<h4 id="s86">صفحه <span class="ltr">Analysis</span></h4>
+<p>از صفحه <span class="ltr">Analysis</span> برای کنترل <span class="ltr">AA</span> و آغاز تحلیل استفاده کنید. داده‌ها به‌شکل صفحه گسترده ارائه می‌شوند، با یک ردیف برای هر نمونه. برچسب‌های نمونه در ستون سمت چپ نمایش داده می‌شوند و نتایج غلظت برای هر عنصر در ستون‌های باقی‌مانده قرار می‌گیرند.</p>
+
+<a id="p49" class="pageanchor"></a>
+<h3 class="subchap" id="s87">مرور نرم‌افزار <span class="ltr">(Software Overview)</span> — ادامه</h3>
+<p>نرم‌افزار <span class="ltr">SpectrAA</span> به شما امکان می‌دهد حداکثر <span class="ltr">10</span> کاربرگ (<span class="ltr">Worksheet</span>) را به‌طور هم‌زمان باز نگه دارید. زبانهٔ <span class="ltr">Worksheet</span> در پایین صفحهٔ <span class="ltr">Analysis</span> امکان جابه‌جایی بین کاربرگ‌ها را فراهم می‌کند.</p>
+<h3 id="s88">منوهای کاربرگ <span class="ltr">(Worksheet menus)</span></h3>
+<p>هنگامی که کاربرگ را مشاهده می‌کنید، موارد منوی زیر در دسترس هستند:</p>
+<dl>
+<dt><span class="ltr">File</span></dt>
+<dd>این منو امکان انجام وظایف بایگانی مانند باز کردن، ذخیره کردن و تغییر نام فایل‌ها را می‌دهد.</dd>
+<dt><span class="ltr">Edit</span></dt>
+<dd>منوی <span class="ltr">Edit</span> امکان کپی و چسباندن اطلاعات، ویرایش تکرارها (<span class="ltr">Edit Replicates</span>) و رفتن (<span class="ltr">Go To</span>) به بخش‌های معینی از یک کاربرگ را می‌دهد.</dd>
+<dt><span class="ltr">View</span></dt>
+<dd>منوی <span class="ltr">View</span> امکان تعیین آنچه روی صفحهٔ <span class="ltr">Analysis</span> نمایش داده می‌شود را می‌دهد.</dd>
+<dt><span class="ltr">Instrument</span></dt>
+<dd>این منو امکان انجام بسیاری از عملکردهای دستگاه مانند بهینه‌سازی (<span class="ltr">Optimization</span>)، تنظیم مجدد شیب (<span class="ltr">Reslope</span>) و صفر کردن (<span class="ltr">Zero</span>) را می‌دهد.</dd>
+<dt><span class="ltr">Options</span></dt>
+<dd>منوی <span class="ltr">Options</span> امکان تغییر نمایش‌های صفحهٔ <span class="ltr">Analysis</span> را می‌دهد.</dd>
+<dt><span class="ltr">Window</span></dt>
+<dd>این منو امکان جابه‌جایی سریع در نرم‌افزار را می‌دهد.</dd>
+<dt><span class="ltr">Help</span></dt>
+<dd>این منو امکان دسترسی به <span class="ltr">Help</span> (راهنما) را می‌دهد.</dd>
+</dl>
+<div class="note"><b>توجه:</b> همهٔ موارد منو در همهٔ صفحات پنجرهٔ <span class="ltr">Worksheet</span> در دسترس نیستند. اگر موردی یا منویی خاکستری باشد، در آن صفحه در دسترس نیست.</div>
+<p>به موارد منو می‌توان با کلیک کردن روی مورد دلخواه با ماوس، یا با فشردن <span class="ltr">Alt</span> و حرف فعال (زیرخط‌دار) در نام منو دسترسی پیدا کرد (به‌عنوان مثال، <span class="ltr">Alt+E</span> برای دسترسی به منوی <span class="ltr">“Edit”</span>). با این کار فهرست یک منو نمایش داده می‌شود. گزینه‌های فهرست منو را نیز می‌توان به همین روش انتخاب کرد.</p>
+<h3 id="s89">پنجرهٔ گزارش‌ها <span class="ltr">(Reports window)</span></h3>
+<p>پنجرهٔ <span class="ltr">Reports</span> امکان تولید گزارشی برای کاربرگ فعلی یا هر یک از کاربرگ‌های ذخیره‌شده در سیستم را می‌دهد.</p>
+<p>پنجرهٔ <span class="ltr">Reports</span> از چهار صفحهٔ زبانه‌ای تشکیل شده است: <span class="ltr">Worksheet</span>، <span class="ltr">Select</span>، <span class="ltr">Settings</span> و <span class="ltr">Report</span>. برای انتخاب یک صفحهٔ خاص، روی زبانهٔ صفحهٔ مناسب که زیر نوار منو ظاهر می‌شود کلیک کنید.</p>
+<h4 id="s90">صفحهٔ <span class="ltr">Worksheet</span></h4>
+<p>از صفحهٔ <span class="ltr">Worksheet</span> برای انتخاب نتایج کاربرگی که باید در گزارش گنجانده شوند استفاده کنید. می‌توانید با دکمه‌های <span class="ltr">“Filter”</span> و <span class="ltr">“Search”</span> جست‌وجوی خود را دقیق‌تر کنید.</p>
+<h4 id="s91">صفحهٔ <span class="ltr">Select</span></h4>
+<p>از صفحهٔ <span class="ltr">Select</span> برای انتخاب روش‌ها و محلول‌هایی که باید در گزارش گنجانده شوند استفاده کنید.</p>
+<h4 id="s92">صفحهٔ <span class="ltr">Settings</span></h4>
+<p>از صفحهٔ <span class="ltr">Settings</span> برای تعیین سبک و محتوای گزارش استفاده کنید.</p>
+
+<a id="p50" class="pageanchor"></a>
+<h4 id="s93">صفحهٔ <span class="ltr">Report</span></h4>
+<p>از صفحهٔ <span class="ltr">Report</span> برای مشاهده و چاپ گزارش، نوشتن آن در یک فایل متنی، یا صادر کردن آن به یک فایل <span class="ltr">PRN</span> استفاده کنید.</p>
+<h3 id="s94">پنجرهٔ مدیریت <span class="ltr">(Administration window)</span></h3>
+<p>پنجرهٔ <span class="ltr">Administration</span> امکان انجام کارهای زیر را می‌دهد: انتقال کاربرگ‌ها به سیستم (مانند کاربرگ‌های قدیمی روی <span class="ltr">CD-ROM</span> و غیره)؛ حذف کاربرگ‌ها و روش‌های کتابخانه‌ای؛ و فعال‌سازی و تغییر حفاظت با رمز عبور سیستم. پنجرهٔ <span class="ltr">Administration</span> همچنین امکان پیکربندی سیستم شما را می‌دهد.</p>
+<h3 id="s95">کار با نرم‌افزار <span class="ltr">SpectrAA</span></h3>
+<h4 id="s96">نوار منو <span class="ltr">(Menu bar)</span></h4>
+<p>پنجرهٔ <span class="ltr">Worksheet</span> دارای یک نوار منو درست زیر نوار عنوان پنجره است. این نوار چندین مورد منو را نمایش می‌دهد. برای اطلاعات بیشتر دربارهٔ این منوها، به صفحهٔ <span class="ltr">49</span> مراجعه کنید.</p>
+<div class="note"><b>توجه:</b> هنگامی که موارد منو یا گزینه‌ها خاکستری ظاهر می‌شوند، برای انتخاب در دسترس نیستند.</div>
+<h4 id="s97">نوار ابزار <span class="ltr">(Toolbar)</span></h4>
+<p><span class="ltr">Toolbar</span> روی صفحهٔ <span class="ltr">Index</span> و در پنجرهٔ <span class="ltr">Worksheet</span> ظاهر می‌شود و میان‌برهای آسانی را برای بسیاری از عملکردهای رایج و پنجره‌های دیگر فراهم می‌کند.</p>
+<h4 id="s98">کادرهای محاوره‌ای <span class="ltr">(Dialog boxes)</span></h4>
+<p>در برخی موارد، انتخاب یک گزینهٔ منو یا فشردن یک دکمه، یک کادر محاوره‌ای را فعال می‌کند. این کادری است که چندین فیلد ورودی متفاوت مربوط به آن عملیات را در خود دارد.</p>
+<p>می‌توانید با کلیک کردن روی هر مورد ورودی با ماوس، یا با فشردن کلیدهای <span class="ltr">Tab</span> و کلیدهای جهت‌دار برای حرکت مکان‌نما از فیلدی به فیلد دیگر در یک کادر محاوره‌ای حرکت کنید. پس از وارد کردن/تغییر هر مقداری در یک کادر محاوره‌ای، برای پذیرفتن تغییرات و بستن کادر محاوره‌ای، <span class="ltr">“OK”</span> را فشار دهید.</p>
+
+<a id="p51" class="pageanchor"></a>
+<h3 id="s99">راهنما <span class="ltr">(Help)</span></h3>
+<p>نرم‌افزار <span class="ltr">SpectrAA</span> دارای راهنمای گسترده‌ای است که منبع اصلی اطلاعات شما دربارهٔ نحوهٔ استفاده از نرم‌افزار و دستگاه است. <span class="ltr">Help</span> از راهنمای زمینه‌ای (<span class="ltr">contextual help</span>) و راهنمای چندرسانه‌ای (<span class="ltr">multimedia help</span>) تشکیل شده است. <span class="ltr">Help</span> همچنین دارای بخش گستردهٔ <span class="ltr">‘How To…’</span> است. این بخش دستورالعمل‌های گام‌به‌گام بسیاری دربارهٔ نحوهٔ انجام روش‌های رایج فراهم می‌کند.</p>
+<p>راهنمای زمینه‌ای را می‌توان از هر پنجره، صفحه یا کادر محاوره‌ای در نرم‌افزار <span class="ltr">SpectrAA</span> با فشردن <span class="ltr">F1</span> (کلید عملکرد <span class="ltr">Help</span>)، دکمهٔ <span class="ltr">‘Help’</span> (در صورت وجود)، یا با انتخاب <span class="ltr">‘On-line Help’</span> از منوی <span class="ltr">Help</span> در بالای هر صفحه در پنجرهٔ <span class="ltr">Worksheet</span> دریافت کرد و راهنمای خاص همان صفحه را فراهم می‌کند.</p>
+<p>راهنمای چندرسانه‌ای شامل اطلاعات مربوط به سخت‌افزار و جزئیات دیگر برای کمک به راه‌اندازی، بهره‌برداری و نگهداری از دستگاه <span class="ltr">Agilent AA</span> شما است.</p>
+<p>به‌عنوان مثال، <span class="ltr">Help</span> شامل موارد زیر است:</p>
+<ul>
+<li>روش‌های نصب برای اجزای دستگاه که توسط مشتری قابل نصب هستند</li>
+<li>روش‌های نگهداری برای بخش‌های طیف‌سنج که توسط مشتری قابل سرویس‌دهی هستند</li>
+<li>چک‌لیست‌هایی برای کمک به اطمینان از اینکه سیستم خود را برای آنالیز به‌درستی آماده کرده‌اید.</li>
+</ul>
+<h4 id="s100">جست‌وجوی راهنما <span class="ltr">(Searching for help)</span></h4>
+<p>با استفاده از کلیدواژه‌ها و امکان <span class="ltr">Search</span> می‌توانید به‌سرعت دربارهٔ موضوعی خاص راهنما دریافت کنید. برای جست‌وجوی اطلاعات دربارهٔ موضوعی خاص:</p>
+<ol>
+<li><span class="ltr">Help</span> را باز کنید (اگر از قبل باز نیست).</li>
+<li>زبانهٔ <span class="ltr">Search</span> را در بالای پنجرهٔ <span class="ltr">SpectrAA Help</span> انتخاب کنید.</li>
+<li>واژه(های) مورد نظر برای جست‌وجو را در فیلد ارائه‌شده وارد کنید و <span class="ltr">List Topics</span> را انتخاب کنید.</li>
+<li>فهرستی از همهٔ موضوعات راهنمای مرتبط با کلیدواژه(ها) در فهرست دوم نمایش داده می‌شود.</li>
+<li>موضوع دلخواه را انتخاب کنید و روی <span class="ltr">Display</span> کلیک کنید.</li>
+</ol>
+
+<a id="p52" class="pageanchor"></a>
+<p><i>این صفحه عمداً خالی گذاشته شده است.</i></p>
+
+<a id="p53" class="pageanchor"></a>
+<div class="chapnav"><a href="#ch3">← فصل ۳ ـ نصب</a><a href="#ch5">فصل ۵ ـ شروع کار →</a></div>
+</section>
+<section class="chapbox" id="ch5">
+<h2 class="chap">فصل <span class="ltr">5</span> — شروع کار <span class="ltr">(Getting Started)</span></h2>
+<p>راه‌اندازی دستگاه <span class="ltr">53</span> &nbsp;·&nbsp; شروع سیستم <span class="ltr">55</span> &nbsp;·&nbsp; چک‌لیست پیش از آنالیز <span class="ltr">55</span></p>
+<p>این فصل نحوهٔ راه‌اندازی سیستم <span class="ltr">Agilent AA</span> برای آنالیز و شروع کار با دستگاه را شرح می‌دهد.</p>
+<p>باید از قبل کارهای زیر را انجام داده باشید:</p>
+<ul>
+<li>رایانهٔ شخصی خود را آماده کرده و نرم‌افزار <span class="ltr">SpectrAA</span> شرح داده‌شده در فصل <span class="ltr">3</span> را نصب کرده باشید.</li>
+<li>با رابط کاربری <span class="ltr">SpectrAA</span> شرح داده‌شده در فصل <span class="ltr">4</span> آشنا شده باشید.</li>
+</ul>
+<h3 id="s101">راه‌اندازی دستگاه <span class="ltr">(Instrument setup)</span></h3>
+<p>از چک‌لیست زیر برای اطمینان از راه‌اندازی درست سیستم خود استفاده کنید. باید:</p>
+<ul>
+<li>اجزای سیستم را به یکدیگر متصل کنید (به بخش <span class="ltr">‘Connections’</span> در صفحهٔ <span class="ltr">53</span> مراجعه کنید).</li>
+<li>تجهیزات را به منبع تغذیه متصل کنید و، در صورت وجود، تنظیم دو گیرهٔ ولتاژ را بررسی کنید (به بخش <span class="ltr">‘Power’</span> در صفحهٔ <span class="ltr">54</span> مراجعه کنید).</li>
+<li>اجزای سخت‌افزاری را مطابق نیازهای آنالیزی خود نصب کنید. برای جزئیات به <span class="ltr">Help</span> مراجعه کنید.</li>
+</ul>
+<h4 id="s102">اتصالات <span class="ltr">(Connections)</span></h4>
+<p>دستگاه <span class="ltr">Agilent AA</span> شما همراه با مجموعه‌ای از اتصالات شیلنگ گاز و یک کابل برق شهری عرضه می‌شود که با استاندارد رایج خدمات شهری در منطقهٔ محلی سازگار است. یک <span class="ltr">Country Kit</span> باید همراه با دستگاه <span class="ltr">Agilent AA</span> سفارش داده شود.</p>
+<h4 id="s103">برق <span class="ltr">(Power)</span></h4>
+<p>اتصال برق شهری در پشت دستگاه قرار دارد. برای دستورالعمل‌های اتصال دستگاه به منبع برق شهری به بخش بعدی مراجعه کنید.</p>
+
+<a id="p54" class="pageanchor"></a>
+<h3 id="s104">شیلنگ‌های گاز <span class="ltr">(Gas hoses)</span></h3>
+<p>سه شیلنگ لاستیکی به‌طور دائمی به دستگاه متصل هستند. هر شیلنگ <span class="ltr">1.8</span> متر طول دارد و برای هوا (مشکی)، اکسید نیتروژن (آبی) و استیلن (قرمز) کدگذاری رنگی شده است. هر یک دارای اتصالات ماده‌ای مناسب برای رگولاتورهای استاندارد <span class="ltr">USA</span> است. برای مناطق دیگر آداپتور عرضه می‌شود.</p>
+<div class="note"><b>توجه:</b> اتصالات شیلنگ گاز در این بخش شرح داده نشده‌اند، زیرا در <span class="ltr">Agilent AA Site Preparation Guide</span> شما شرح داده شده‌اند.</div>
+<h3 id="s105">لوازم جانبی <span class="ltr">(Accessories)</span></h3>
+<p>برای جزئیات اتصال لوازم جانبی مانند <span class="ltr">SIPS</span> یا لامپ‌های <span class="ltr">UltrAA</span>، به دفترچه‌های راهنمای همراه لوازم جانبی مراجعه کنید.</p>
+<h3 id="s106">برق <span class="ltr">(Power)</span></h3>
+<h4 id="s107">نیازمندی‌های برق <span class="ltr">(Requirements)</span></h4>
+<p>نیازمندی‌های برق در <span class="ltr">Agilent AA Site Preparation Guide</span> شما شرح داده شده‌اند. نیازمندی‌های برق را بررسی کنید و پیش از اتصال سیستم <span class="ltr">Agilent AA</span> به منبع تغذیه، بخش <span class="ltr">‘Electrical power supplies’</span> را در <span class="ltr">Site Preparation Guide</span> بخوانید.</p>
+<p>برای نیازمندی‌های برق چاپگر و رایانهٔ شخصی خود (در صورت نیاز)، به دفترچه‌های راهنمای عرضه‌شده همراه آن‌ها مراجعه کنید.</p>
+<h4 id="s108">اتصال <span class="ltr">(Connection)</span></h4>
+<p>پیش از اتصال دستگاه به منبع تغذیه، اطمینان حاصل کنید که هم طیف‌سنج و هم منبع برق شهری خاموش هستند. بررسی کنید که دو کلید انتخاب ولتاژ روی پانل پشتی دستگاه (در صورت وجود) روی ولتاژ درست برق شهری تنظیم شده باشند — به جدول روی پانل پشتی مراجعه کنید. مهندس خدمات میدانی <span class="ltr">Agilent</span> هنگام نصب نخستین دستگاه، کلیدهای انتخاب ولتاژ را تنظیم می‌کند.</p>
+<p>برای اتصال دستگاه به منبع تغذیه، سیم برق شهری را به پشت دستگاه وصل کنید و سر آزاد سیم برق را به منبع برق شهری وصل کنید، و سپس منبع برق شهری را روشن کنید.</p>
+
+<a id="p55" class="pageanchor"></a>
+<h3 id="s109">جابه‌جایی دستگاه <span class="ltr">(Moving your instrument)</span></h3>
+<div class="warn"><b>هشدار:</b> <b>وزن سنگین</b> — دستگاه بیش از <span class="ltr">50 kg (110 lb)</span> وزن دارد. تلاش نکنید دستگاه را به‌تنهایی بلند کنید. هنگام بلند کردن یا حمل دستگاه به محل، همیشه از دو نفر یا بیشتر استفاده کنید.</div>
+<h3 id="s110">شروع سیستم <span class="ltr">(Starting the system)</span></h3>
+<p>کلید برق دستگاه از نوع راکر (<span class="ltr">rocker</span>) است و در جلوی دستگاه در سمت چپ قرار دارد. کلید برق را روی <span class="ltr">‘I’</span> بگذارید تا سیستم شروع شود. چراغ نشانگر سبز روشن خواهد شد.</p>
+<p>برای دستورالعمل‌های شروع هر یک از لوازم جانبی، به دفترچه‌های راهنمای عرضه‌شده همراه لوازم جانبی مراجعه کنید.</p>
+<p>اگر هنوز این کار را نکرده‌اید، نرم‌افزار <span class="ltr">SpectrAA</span> را طبق شرح صفحهٔ <span class="ltr">47</span> شروع کنید.</p>
+<h3 id="s111">چک‌لیست پیش از آنالیز <span class="ltr">(Pre-analysis checklist)</span></h3>
+<p>روش کلی آماده‌سازی به شرح زیر است:</p>
+<ol>
+<li>همهٔ سخت‌افزارهای لازم، از جمله هرگونه لوازم جانبی مرتبط مانند <span class="ltr">SIPS</span>، را طبق دستورالعمل‌های <span class="ltr">Help</span> (به صفحهٔ <span class="ltr">51</span> مراجعه کنید) و هر دفترچهٔ راهنمای لوازم جانبی نصب کنید.</li>
+<li>دستگاه و هرگونه لوازم جانبی پیرامونی را طبق شرح بخش پیشین روشن کنید.</li>
+<li>یک دستمال نازک تک‌لایه را در برابر دهانهٔ هود استخراج نگه دارید تا اطمینان حاصل کنید سیستم تخلیه کار می‌کند. دستمال باید به سمت هود کشیده شود.</li>
+<li>منابع گاز را بررسی کنید تا مطمئن شوید گاز کافی برای تکمیل آنالیز خود دارید. همچنین بررسی کنید که فشار سیلندر استیلن بالاتر از <span class="ltr">700 kPa</span> (حدود <span class="ltr">100 psi</span>) باشد تا اطمینان حاصل کنید استون به داخل دستگاه کشیده نمی‌شود.</li>
+</ol>
+
+<a id="p56" class="pageanchor"></a>
+<ol start="5">
+<li>فشار تحویل گازها را روی مقادیر زیر تنظیم کنید:</li>
+</ol>
+<table>
+<thead><tr><th></th><th colspan="2">توصیه‌شده <span class="ltr">(Recommended)</span></th><th colspan="2">مجاز <span class="ltr">(Permissible)</span></th></tr>
+<tr><th>گاز</th><th><span class="ltr">kPa</span></th><th><span class="ltr">psi</span></th><th><span class="ltr">kPa</span></th><th><span class="ltr">psi</span></th></tr></thead>
+<tbody>
+<tr><td>استیلن <span class="ltr">(Acetylene)</span></td><td class="ltr">75</td><td class="ltr">11</td><td class="ltr">65–100</td><td class="ltr">9.5–14.5</td></tr>
+<tr><td>هوا <span class="ltr">(Air)</span></td><td class="ltr">350</td><td class="ltr">50</td><td class="ltr">245–455</td><td class="ltr">35–65</td></tr>
+<tr><td>اکسید نیتروژن <span class="ltr">(Nitrous oxide)</span></td><td class="ltr">350</td><td class="ltr">50</td><td class="ltr">245–455</td><td class="ltr">35–65</td></tr>
+</tbody>
+</table>
+<ol start="6">
+<li>شیلنگ‌های گاز را از نظر آسیب بازرسی کنید و هر شیلنگ آسیب‌دیده را تعویض کنید. منابع گاز دستگاه خود را روشن کنید و همهٔ شیلنگ‌ها و اتصالات را از نظر نشتی آزمایش کنید. اگر نشتی یافت شد، بلافاصله آن را تعمیر کنید.</li>
+<li>یک کاربرگ (<span class="ltr">Worksheet</span>) بارگذاری کنید و روش(ها) را مطابق نیازهای آنالیزی خود <span class="ltr">(Develop)</span> توسعه دهید.</li>
+<li>سیستم را بهینه کنید <span class="ltr">(Optimize)</span>.</li>
+<li>یک اجرای خودکار (<span class="ltr">Autorun</span>) را شروع کنید.</li>
+</ol>
+<div class="note"><b>توجه:</b> راهنمای رویه‌ای دقیق برای گام‌های <span class="ltr">7</span> تا <span class="ltr">9</span> در <span class="ltr">Help</span> ارائه شده است. برای جزئیات نحوهٔ یافتن اطلاعات در <span class="ltr">Help</span> به صفحهٔ <span class="ltr">51</span> مراجعه کنید.</div>
+
+<a id="p57" class="pageanchor"></a>
+<div class="chapnav"><a href="#ch4">← فصل ۴ ـ مروری بر نرم‌افزار</a><a href="#ch6">فصل ۶ ـ نگهداری و عیب‌یابی →</a></div>
+</section>
+<section class="chapbox" id="ch6">
+<h2 class="chap">فصل <span class="ltr">6</span> — نگهداری و عیب‌یابی <span class="ltr">(Maintenance and Troubleshooting)</span></h2>
+<p>برنامهٔ زمانی <span class="ltr">58</span> &nbsp;·&nbsp; تمیز کردن <span class="ltr">59</span> &nbsp;·&nbsp; سیلندرهای گاز <span class="ltr">60</span> &nbsp;·&nbsp; پیشگیری از پس‌زدن شعله (<span class="ltr">flashbacks</span>) <span class="ltr">61</span> &nbsp;·&nbsp; قطعات یدکی <span class="ltr">61</span></p>
+<p>در ادامه فهرستی از روش‌های نگهداری آمده است که باید انجام شوند تا دستگاه شما به‌طور ایمن و با عملکرد بهینه کار کند. برای روش‌های تعویض و تمیز کردن به بخش <span class="ltr">‘Maintenance’</span> در <span class="ltr">SpectrAA Help</span> مراجعه کنید.</p>
+<p>برای دسترسی به <span class="ltr">Help</span> روی <span class="ltr">Start &gt; All Apps &gt; SpectrAA &gt; SpectrAA Help</span> کلیک کنید یا، درحالی‌که نرم‌افزار <span class="ltr">SpectrAA</span> باز است، <span class="ltr">F1</span> را روی صفحه‌کلید فشار دهید.</p>
+<p>هیچ روش دیگری را که در این دفترچه یا در <span class="ltr">SpectrAA Help</span> فهرست نشده است انجام ندهید. اگر اطلاعات بیشتری لازم است با نمایندهٔ <span class="ltr">Agilent</span> خود تماس بگیرید.</p>
+<p>روش‌های فهرست‌شده در زیر ممکن است شامل مواد شیمیایی خطرناک و بخارات، سطوح داغ، و جابه‌جایی لامپ‌ها و شیشه‌های شکننده باشد. همیشه روش درست فهرست‌شده در <span class="ltr">SpectrAA Help</span> را دنبال کنید، به همهٔ مقررات ایمنی و دفع مواد شیمیایی پایبند باشید و تجهیزات ایمنی مناسب بپوشید.</p>
+<div class="warn"><b>هشدار:</b> <b>مایع خورنده</b> — محتویات تلهٔ مایع (<span class="ltr">liquid trap</span>) ممکن است سمی یا خورنده باشد. محتویات را مطابق روش‌های تأییدشده دفع کنید و همیشه تجهیزات ایمنی مناسب بپوشید.</div>
+<div class="warn"><b>هشدار:</b> <b>سطوح داغ</b> — برخی اجزا درون طیف‌سنج ممکن است پس از خاموش کردن دستگاه داغ باقی بمانند. پیش از انجام هرگونه روش نگهداری همیشه اجازه دهید اجزا خنک شوند.</div>
+
+<a id="p58" class="pageanchor"></a>
+<div class="warn"><b>هشدار:</b> <b>اشیای تیز</b> — هنگام کار با قطعات شیشه‌ای یا کوارتزی باید مراقبت زیادی به کار رود تا از شکستن و بریدگی جلوگیری شود.</div>
+<h3 id="s112">برنامهٔ زمانی <span class="ltr">(Schedule)</span></h3>
+<h4 id="s113">روزانه — پیش از بهره‌برداری</h4>
+<ul>
+<li>☐ بررسی کنید که سیستم تخلیه دارای مکش مثبت است</li>
+<li>☐ منابع گاز را بررسی کنید</li>
+<li>☐ همهٔ شیلنگ‌ها و اتصالات را از نظر آسیب، نشتی و فرسودگی بررسی کنید</li>
+<li>☐ اطمینان حاصل کنید انتهای لولهٔ تخلیه پایین‌تر از سطح مایع در ظرف تخلیه قرار نگرفته است</li>
+</ul>
+<h4 id="s114">روزانه — پس از بهره‌برداری</h4>
+<ul>
+<li>☐ دستگاه را تمیز کنید</li>
+<li>☐ مشعل (<span class="ltr">burner</span>) را تمیز کنید (فقط سیستم‌های شعله‌ای)</li>
+<li>☐ محفظهٔ پاشش (<span class="ltr">spray chamber</span>) و تلهٔ مایع را بشویید (فقط سیستم‌های شعله‌ای)</li>
+<li>☐ اجزای گرافیتی شامل پوشش (<span class="ltr">shroud</span>)، الکترود و لوله (<span class="ltr">tube</span>) را بررسی کنید (فقط سیستم‌های کوره‌ای/زیمانی)</li>
+<li>☐ الکترودها را تمیز کنید (فقط سیستم‌های کوره‌ای/زیمانی)</li>
+<li>☐ در صورت لزوم لوله را تعویض کنید (فقط سیستم‌های کوره‌ای/زیمانی)</li>
+<li>☐ ظرف تخلیه را خالی کنید</li>
+<li>☐ منابع گاز را در رگولاتور خاموش کنید</li>
+</ul>
+<h4 id="s115">هفتگی</h4>
+<ul>
+<li>☐ زوال حلقه‌های اورینگ (<span class="ltr">o-ring</span>) را بررسی کنید:
+<ul>
+<li>سه حلقهٔ اورینگ درون مشعل، محفظهٔ پاشش و درپوش (<span class="ltr">bung</span>) (به شکل <span class="ltr">4</span> مراجعه کنید)</li>
+<li>دو حلقهٔ اورینگ که ورودی‌های گاز به محفظهٔ پاشش را آب‌بندی می‌کنند (به شکل <span class="ltr">5</span> مراجعه کنید)</li>
+</ul></li>
+</ul>
+
+<a id="p59" class="pageanchor"></a>
+<div class="note"><b>توجه:</b> همیشه پیش از قرار دادن دوبارهٔ قطعه، اطمینان حاصل کنید سطوح آب‌بندی تمیز و عاری از debris (بقایای مواد) هستند.</div>
+<figure><img src="img/p59-01.png" alt="شکل ۴ دفترچه: محفظه پاشش و مشعل جداشده"><figcaption>شکل <span class="ltr">4</span>. محفظهٔ پاشش و مشعل جداشده، که در آن: <span class="ltr">1.</span> حلقهٔ اورینگ روی مجموعهٔ مشعل؛ <span class="ltr">2.</span> حلقهٔ اورینگ درون محفظهٔ پاشش؛ <span class="ltr">3.</span> حلقهٔ اورینگ درون درپوش (<span class="ltr">bung</span>) (شکل <span class="ltr">4</span> دفترچه، صفحهٔ <span class="ltr">59</span>)</figcaption></figure>
+<figure><img src="img/p59-02.png" alt="شکل ۵ دفترچه: محفظه پاشش جداشده از ورودی گاز"><figcaption>شکل <span class="ltr">5</span>. محفظهٔ پاشش جداشده از ورودی گاز، که در آن: <span class="ltr">1.</span> حلقه‌های اورینگ (×<span class="ltr">2</span>) که ورودی‌های گاز به محفظهٔ پاشش را آب‌بندی می‌کنند (شکل <span class="ltr">5</span> دفترچه، صفحهٔ <span class="ltr">59</span>)</figcaption></figure>
+<p>ادامهٔ چک‌لیست هفتگی:</p>
+<ul>
+<li>☐ پنجره‌های محفظهٔ لامپ و محفظهٔ نمونه را تمیز کنید</li>
+<li>☐ فیلتر کمپرسور هوا را بررسی کنید</li>
+<li>☐ سطح آب در منابع در گردش را بررسی کنید (فقط سیستم‌های کوره‌ای/زیمانی)</li>
+</ul>
+<h4 id="s116">سالانه</h4>
+<p>ترتیب دهید مهندس خدمات <span class="ltr">Agilent</span> نگهداری پیشگیرانه را انجام دهد.</p>
+<h3 id="s117">تمیز کردن <span class="ltr">(Cleaning)</span></h3>
+<h4 id="s118">سطوح دستگاه <span class="ltr">(Instrument surfaces)</span></h4>
+<p>آلودگی را بلافاصله با استفاده از روش‌های تأییدشدهٔ آزمایشگاهی تمیز کنید.</p>
+<p>اگر درون دستگاه آلودگی وجود دارد، بلافاصله دستگاه را خاموش کنید و با نمایندهٔ <span class="ltr">Agilent</span> خود تماس بگیرید.</p>
+<ol>
+<li>دستگاه را خاموش کنید و اجازه دهید خنک شود.</li>
+</ol>
+
+<a id="p60" class="pageanchor"></a>
+<ol start="2">
+<li>هر سخت‌افزاری را که در محفظهٔ نمونه وجود دارد بردارید (در صورت لزوم به دستورالعمل‌های مناسب در این <i>راهنمای کاربر</i> و در <span class="ltr">SpectrAA Help</span> مراجعه کنید).</li>
+<li>با استفاده از پارچه‌ای مرطوب‌شده با آب، محفظهٔ نمونه، پوشش دستگاه و دودکش را تمیز کنید. در سیستم‌های شعله‌ای، پانل جلویی و سپر شعله را نیز تمیز کنید. در صورت لزوم، از شویندهٔ ملایم برای تمیز کردن پوشش استفاده کنید. از پاک‌کنندهٔ ساینده استفاده نکنید. هنگام آنالیز نمونه‌های زیستی، دستگاه را با کلرهگزیدین در اتانول <span class="ltr">95%</span> پاک کنید.</li>
+</ol>
+<h4 id="s119">پنجره‌ها <span class="ltr">(Windows)</span></h4>
+<p>پنجره‌های محفظهٔ نمونه و پنجرهٔ محفظهٔ لامپ را با جریان ملایمی از هوای فیلترشده، یا با برس دمنده‌ای (<span class="ltr">puffer brush</span>)، مانند برس‌هایی که برای تمیز کردن لنز دوربین استفاده می‌شوند، تمیز کنید.</p>
+<p>اگر پنجره‌ها کثیف هستند، آن‌ها را با دستمال اپتیکی نگه‌داشته‌شده بین موچین و مرطوب‌شده با محلول <span class="ltr">50%</span> اتانول/آب پاک کنید.</p>
+<h4 id="s120">فیلترها <span class="ltr">(Filters)</span></h4>
+<p>فیلتر در خط تغذیهٔ کمپرسور هوا را بررسی کنید و در صورت لزوم تمیز کنید (دستورالعمل‌ها همراه فیلتر گنجانده شده‌اند).</p>
+<h3 id="s121">سیلندرهای گاز <span class="ltr">(Gas cylinders)</span></h3>
+<p>سیلندرهای گاز را طبق دستورالعمل‌های عرضه‌شده توسط سازنده تعویض کنید. هنگام تعویض سیلندرهای گاز:</p>
+<ul>
+<li>همهٔ لوله‌ها و شیلنگ‌های تغذیهٔ گاز را بازرسی کنید. هر شیلنگی را که نشانه‌های آسیب یا زوال نشان می‌دهد تعویض کنید.</li>
+<li>همهٔ اتصالات را از نظر نشتی با محلول تجاری آزمون نشتی، محلول ملایم صابون ظرف‌شویی، یا آشکارساز الکترونیکی نشتی آزمایش کنید.</li>
+<li>عملکرد همهٔ رگولاتورها را آزمایش کنید.</li>
+<li>اطمینان حاصل کنید شیرهای قطع‌کننده به‌درستی کار می‌کنند.</li>
+</ul>
+
+<a id="p61" class="pageanchor"></a>
+<h3 id="s122">پیشگیری از پس‌زدن شعله <span class="ltr">(Preventing flashbacks)</span></h3>
+<p>نگهداری دستگاه و اقلام مصرفی برای پیشگیری از پس‌زدن شعله (<span class="ltr">flashbacks</span>) یا رخدادهای غیرمنتظرهٔ شعله مهم است. برای اطلاعات دقیق دربارهٔ نحوهٔ پیشگیری از پس‌زدن شعله به بخش ایمنی در صفحهٔ <span class="ltr">22</span> و برای اینکه در رخداد پس‌زدن شعله چه کاری انجام دهید به صفحهٔ <span class="ltr">25</span> مراجعه کنید.</p>
+<h3 id="s123">قطعات یدکی <span class="ltr">(Spare parts)</span></h3>
+<p>برای اطلاعات سفارش به وب‌سایت <span class="ltr">Agilent</span> مراجعه کنید.</p>
+<p>فقط از قطعات یدکی عرضه‌شده یا تأییدشده توسط <span class="ltr">Agilent</span> با دستگاه خود استفاده کنید.</p>
+
+<a id="p62" class="pageanchor"></a>
+<p><i>این صفحه عمداً خالی گذاشته شده است.</i></p>
+
+<a id="p63" class="pageanchor"></a>
+<p><i>این صفحه خالی است.</i></p>
+
+<a id="p64" class="pageanchor"></a>
+<p><span class="ltr">www.agilent.com</span></p>
+<h3 id="s124">در این راهنما <span class="ltr">(In this guide)</span></h3>
+<ul>
+<li>راهنما موارد زیر را شرح می‌دهد:</li>
+<li>روش‌های ایمنی و خطرات</li>
+<li>مقدمه</li>
+<li>نصب</li>
+<li>مرور نرم‌افزار <span class="ltr">(Software overview)</span></li>
+<li>شروع کار <span class="ltr">(Getting started)</span></li>
+<li>نگهداری و عیب‌یابی <span class="ltr">(Maintenance and troubleshooting)</span></li>
+</ul>
+<p><span class="ltr">www.agilent.com</span></p>
+<p><span class="ltr">© Agilent Technologies Australia [M] Pty Ltd 1997, 2000-2004, 2010-2013, 2015, 2016, 2018, 2021</span></p>
+<p><span class="ltr">Edition 17, 2/21</span></p>
+<p><span class="ltr">*8510154700* 8510154700 DE81187289</span></p>
+<figure><img src="img/p64-01.png" alt="نشان Agilent"><figcaption>نشان <span class="ltr">Agilent</span> (صفحهٔ <span class="ltr">64</span> دفترچه)</figcaption></figure>
+<div class="chapnav"><a href="#ch5">← فصل ۵ ـ شروع کار</a></div>
+</section>
+</main>
+<button id="toTop" title="برگشت به بالای صفحه">↑</button>
+<footer>
+  منبع: Agilent 240/280 Series AA User's Guide, Edition 17. این صفحه ترجمه فارسی آموزشی دفترچه است؛ اولویت با متن اصلی دفترچه، SpectrAA Help (F1) و دستورالعمل ایمنی آزمایشگاه شماست.
+</footer>
+
+<script>
+(function(){
+  var bar=document.getElementById('progress'), btn=document.getElementById('toTop');
+  function onScroll(){
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+    btn.style.display=h.scrollTop>600?'block':'none';
+  }
+  if(innerWidth<640){var det=document.querySelector('nav.toc details'); if(det)det.removeAttribute('open');}
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  btn.onclick=function(){scrollTo({top:0,behavior:'smooth'})};
+  var inp=document.getElementById('q'), st=document.getElementById('qstatus');
+  function go(){
+    var q=inp.value.trim(); if(!q) return;
+    if(window.find(q,false,false,true)){st.textContent='یافت شد — برای مورد بعدی دوباره جست‌وجو کنید';}
+    else{st.textContent='یافت نشد: '+q; inp.focus();}
+  }
+  document.getElementById('qbtn').onclick=go;
+  inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go();}});
+})();
+</script>
+
+</body>
+</html>

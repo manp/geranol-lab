@@ -1,0 +1,37 @@
+Safety Practices and Hazards 
+Agilent 240/280 Series AA (including Zeeman)  
+9 
+functioning correctly. Check the general condition of the instrument during 
+operation for wear or signs of corrosion that are likely to inhibit function or safety. 
+Failure to comply with these precautions or with specific warnings elsewhere in 
+this manual violates safety standards of design, manufacture, and intended use of 
+the instrument. Agilent Technologies assumes no liability for the customer’s 
+failure to comply with these requirements. 
+Electrical hazards 
+The instrument and accessories contain electrical circuits, devices, and 
+components operating at dangerous voltages. Contact with these circuits, devices 
+and components can cause death, serious injury, or painful electric shock. 
+Panels and covers that are retained by fasteners which require the use of a tool for 
+removal must only be opened by Agilent field service engineers. Consult the 
+manuals or product labels supplied with your PC, monitor, printer/plotter, water-
+cooling system, and vacuum pump (where required) to determine which parts are 
+operator-accessible. 
+Application of the wrong supply voltage, connection of the instrument to an 
+incorrectly wired supply outlet, or lack of proper electrical grounding can create a 
+fire hazard or a potentially serious shock hazard. This could seriously damage the 
+instrument and any attached ancillary equipment.  
+Always use a 3-wire outlet with ground connection that is adequately rated for the 
+load. The installation must comply with local and national safety regulations. Use 
+only an Agilent supplied power cord. Replace the power cord only with a cord 
+equivalent to the one specified in the AA Site Preparation Guide. 
+Do not connect the instrument to the mains power supply until you have made 
+sure that the operating voltage is correctly set for the mains power supply in the 
+specific outlet in your laboratory to which the equipment is connected. 
+ 
+WARNING 
+ 
+ 
+Electrical shock hazard 
+To avoid electric shock this equipment must be disconnected from the mains 
+supply before servicing. 
+ 

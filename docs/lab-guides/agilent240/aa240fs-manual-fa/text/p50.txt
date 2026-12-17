@@ -1,0 +1,29 @@
+Software Overview 
+50 
+Agilent 240/280 Series AA (including Zeeman) 
+Report page 
+Use the Report page to view and print the report, write it to a text file, or export it to 
+a PRN file. 
+Administration window 
+The Administration window allows you to: migrate worksheets into the system 
+(such as old worksheets on CD-ROM, etc.); delete worksheets and library methods; 
+and activate and modify password protection of the system. The Administration 
+window also allows you to configure your system. 
+Working with the SpectrAA software 
+Menu bar 
+The Worksheet window contains a menu bar directly beneath the window title bar. 
+This bar displays several menu items. For more information on these menus, see 
+Page 49. 
+NOTE 
+When menu items or options appear grayed, they are unavailable for selection. 
+Toolbar 
+The Toolbar appears on the Index page and the Worksheet window and provides 
+easy shortcuts to many common functions and other windows. 
+Dialog boxes 
+In some cases, selecting a menu option or pressing a button activates a dialog 
+box. This is a box that contains several different input fields relevant to that 
+operation. 
+You can move the focus from field to field in a dialog box either by clicking each 
+entry item with the mouse or by pressing the Tab and arrow keys to move the 
+cursor from field to field. After entering/changing any values in a dialog box, press 
+“OK” to accept the changes and close the dialog. 

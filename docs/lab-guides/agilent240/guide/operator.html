@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>راهنمای اپراتور — Agilent 240FS AA</title>
+<style>
+@font-face{font-family:'Vazirmatn';font-weight:400;src:url('assets/Vazirmatn-Regular.woff2') format('woff2');}
+@font-face{font-family:'Vazirmatn';font-weight:500;src:url('assets/Vazirmatn-Medium.woff2') format('woff2');}
+@font-face{font-family:'Vazirmatn';font-weight:700;src:url('assets/Vazirmatn-Bold.woff2') format('woff2');}
+@font-face{font-family:'Vazirmatn';font-weight:900;src:url('assets/Vazirmatn-Black.woff2') format('woff2');}
+:root{
+  --ink:#1c2430; --muted:#5d6b7a; --line:#d8e0e8;
+  --brand:#0d5c74; --brand-2:#12809f; --accent:#c2410c;
+  --ok:#0f766e; --warn:#b45309; --danger:#b91c1c;
+  --bg-soft:#f4f8fa; --bg-warn:#fff8ed; --bg-ok:#f0faf7; --bg-danger:#fef2f2;
+}
+*{box-sizing:border-box;}
+html{background:#e8edf2;}
+body{
+  font-family:'Vazirmatn',Tahoma,sans-serif; color:var(--ink);
+  max-width:880px; margin:0 auto; background:#fff;
+  line-height:1.95; font-size:15.5px;
+  box-shadow:0 0 0 1px #dde5ec, 0 20px 60px rgba(20,40,60,.12);
+}
+.n{direction:ltr; unicode-bidi:isolate; font-variant-numeric:tabular-nums;}
+/* ---------- hero ---------- */
+.hero{
+  background:linear-gradient(160deg,#0a3d4e 0%,#0d5c74 45%,#12809f 100%);
+  color:#fff; padding:52px 48px 42px; position:relative; overflow:hidden;
+}
+.hero::before{content:''; position:absolute; width:440px; height:440px; border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.15),transparent 65%); top:-160px; left:-120px;}
+.hero .tag{display:inline-block; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.3);
+  padding:3px 14px; border-radius:99px; font-size:12.5px; margin-bottom:14px;}
+.hero h1{font-size:34px; font-weight:900; margin:0 0 10px; line-height:1.4;}
+.hero p{margin:0; color:#d7e6ee; font-size:15px; max-width:640px;}
+.hero .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:20px;}
+.hero .chips span{background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.25);
+  padding:4px 13px; border-radius:99px; font-size:12.5px;}
+/* ---------- layout ---------- */
+main{padding:8px 48px 56px;}
+h2{
+  font-size:23px; font-weight:900; color:var(--brand);
+  margin:46px 0 14px; padding-bottom:10px; border-bottom:2.5px solid var(--line);
+  display:flex; align-items:center; gap:12px;
+}
+h2:first-of-type{margin-top:26px;}
+h2 .num{
+  background:var(--brand); color:#fff; min-width:38px; height:38px; border-radius:10px;
+  display:inline-flex; align-items:center; justify-content:center; font-size:16px; font-weight:700;
+}
+h3{font-size:17.5px; font-weight:700; color:#134e63; margin:28px 0 8px;}
+p{margin:8px 0;}
+.lead{color:var(--muted); font-size:14.5px;}
+ul,ol{padding-inline-start:24px; margin:8px 0;}
+li{margin:5px 0;}
+b,strong{font-weight:700;}
+/* ---------- components ---------- */
+.steps{list-style:none; padding:0; counter-reset:st; margin:14px 0;}
+.steps li{
+  counter-increment:st; position:relative; padding:10px 52px 10px 14px;
+  background:var(--bg-soft); border:1px solid var(--line); border-radius:10px; margin:8px 0;
+}
+.steps li::before{
+  content:counter(st); position:absolute; right:10px; top:50%; transform:translateY(-50%);
+  width:28px; height:28px; background:var(--brand); color:#fff; border-radius:50%;
+  display:flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:700;
+}
+.steps.gold li::before{background:var(--accent);}
+.box{border-radius:12px; padding:14px 18px; margin:14px 0; font-size:14.5px; border:1px solid;}
+.box .bt{font-weight:800; display:block; margin-bottom:4px;}
+.box.ok{background:var(--bg-ok); border-color:#b5ddd4; color:#0c5148;}
+.box.warn{background:var(--bg-warn); border-color:#ecd3a8; color:#7c4a03;}
+.box.danger{background:var(--bg-danger); border-color:#f0c4c4; color:#8f1717;}
+.box.info{background:var(--bg-soft); border-color:#c8d8e2; color:#28455a;}
+table{width:100%; border-collapse:collapse; margin:14px 0; font-size:14px;}
+th{background:#e5eef3; color:#123; font-weight:700;}
+th,td{border:1px solid var(--line); padding:8px 11px; text-align:right; vertical-align:top;}
+tbody tr:nth-child(even){background:#f8fbfd;}
+
+.flag{display:inline-block; min-width:26px; text-align:center; background:#134e63; color:#fff;
+  border-radius:6px; font-weight:800; padding:1px 7px; font-size:13px;}
+.flag.R{background:var(--warn);} .flag.E{background:var(--danger);} .flag.D{background:var(--brand-2);} .flag.U{background:var(--muted);}
+.pill{display:inline-block; background:#e5eef3; color:#134e63; border-radius:99px;
+  padding:2px 12px; font-size:12.5px; font-weight:600; margin:2px;}
+figure{margin:20px 0; text-align:center;}
+figure img{max-width:100%; height:auto; border:1px solid var(--line); border-radius:12px;
+  box-shadow:0 8px 26px rgba(20,40,60,.10);}
+figcaption{font-size:13px; color:var(--muted); margin-top:8px;}
+figure.fig2 img{max-width:520px;}
+.grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+@media(max-width:700px){.grid2{grid-template-columns:1fr;} main{padding:8px 20px 40px;} .hero{padding:36px 24px 30px;}}
+.qcard{background:linear-gradient(150deg,#0d5c74,#12809f); color:#fff; border-radius:16px; padding:22px 26px; margin:18px 0;}
+.qcard h3{color:#fff; margin:0 0 10px; font-size:18px;}
+.qcard ol{margin:0; padding-inline-start:22px; font-size:14.5px;}
+.qcard li{margin:7px 0;}
+.qcard b{color:#ffd9a8;}
+.check{list-style:none; padding:0;}
+.check li{position:relative; padding:7px 30px 7px 8px; border-bottom:1px dashed var(--line);}
+.check li::before{content:''; position:absolute; right:4px; top:14px; width:15px; height:15px;
+  border:2px solid var(--brand-2); border-radius:4px;}
+.flow{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:12px 0; font-size:13.5px;}
+.flow .st{background:var(--bg-soft); border:1.5px solid var(--brand-2); color:#0d5c74;
+  border-radius:10px; padding:6px 13px; font-weight:700;}
+.flow .ar{color:var(--brand-2); font-weight:900;}
+.decision{background:var(--bg-soft); border:1.5px dashed var(--brand-2); border-radius:14px; padding:18px 22px; margin:14px 0;}
+.decision h3{margin-top:0;}
+footer{border-top:2.5px solid var(--line); margin-top:44px; padding:18px 48px 30px; color:var(--muted); font-size:13px;}
+kbd{background:#eef3f7; border:1px solid #c6d3dd; border-bottom-width:2.5px; border-radius:6px;
+  padding:1px 8px; font-family:inherit; font-size:13px; font-weight:700; color:#134e63;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="tag">راهنمای عملیاتی آزمایشگاه — نسخهٔ ساده</span>
+  <h1>راهنمای اپراتور<br>Agilent 240FS AA</h1>
+  <p>هر چیزی که برای کار روزانه با اسپکترومتر جذب اتمی شعله و نرم‌افزار SpectrAA لازم دارید — از روشن‌کردن تا گزارش نتیجه. برای جزئیات نصب و مشخصات فنی، به «راهنمای جامع» مراجعه کنید.</p>
+  <div class="chips">
+    <span>🔥 شعلهٔ Air/استیلن</span>
+    <span>⚡ Fast Sequential — چند عنصر با یک مکش</span>
+    <span>🧪 برای اپراتورهای آزمایشگاه</span>
+  </div>
+</header>
+
+<main>
+
+<h2><span class="num">۱</span>آشنایی یک‌دقیقه‌ای</h2>
+<p>دستگاه 240FS نمونهٔ مایع را مکش می‌کند، به مه ریز تبدیل می‌کند و داخل شعله می‌برد. هر عنصر، نور با طول‌موج مخصوص خودش را جذب می‌کند؛ میزان جذب با غلظت عنصر نسبت مستقیم دارد. نرم‌افزار SpectrAA این جذب را به غلظت تبدیل می‌کند.</p>
+<ul>
+  <li><b>حالت Fast Sequential:</b> چند عنصر (مثلاً Cu، Fe، Zn) را از <b>یک‌بار مکش</b> اندازه می‌گیرد — سریع‌تر و با مصرف گاز کمتر.</li>
+  <li><b>لامپ کاتد توخالی (HCL):</b> برای هر عنصر یک لامپ مخصوص؛ حداکثر <span class="n">4</span> لامپ همزمان روی دستگاه.</li>
+  <li><b>نرخ مکش نرمال:</b> <span class="n">4–6 mL/min</span>. اگر خارج از این محدوده است، قبل از آنالیز تنظیمش کنید.</li>
+</ul>
+<div class="box warn"><span class="bt">⚠ سه خطر اصلی که هرگز فراموش نکنید</span>
+۱) استیلن گاز قابل انفجار است — سیلندر همیشه ایستاده و مهارشده. ۲) شعله تا سردشدن کامل مشعل داغ است — دست نزنید. ۳) هرگز اینترلاک‌های ایمنی را دور نزنید و شعله را بدون مراقبت رها نکنید.</div>
+
+<h2><span class="num">۲</span>کارت سریع روزانه</h2>
+<p>این کارت را چاپ کنید و کنار دستگاه نصب کنید:</p>
+<div class="qcard">
+  <h3>شروع کار — ۷ گام</h3>
+  <ol>
+    <li>هود را بررسی کنید (کاغذ جلوی دهانه بچسبد) و <b>فشار استیلن بالای <span class="n">700 kPa</span></b> باشد.</li>
+    <li>فشار گازها: استیلن <span class="n">75 kPa</span> — هوا <span class="n">350 kPa</span>.</li>
+    <li>آب تلهٔ مایع را چک کنید؛ ظرف پساب را خالی کنید.</li>
+    <li>کلید پنل جلو روی <b>I</b> — چراغ سبز روشن شود؛ SpectrAA را باز کنید.</li>
+    <li>Worksheet را باز کنید — <b>شعله فقط با Worksheet باز روشن می‌شود</b>.</li>
+    <li>مویینه را در آب دیونیزه بگذارید و با Ignite شعله را روشن کنید.</li>
+    <li><b>۳۰ دقیقه صبر کنید</b> تا دستگاه گرم شود؛ در این فاصله مشعل را با کارت تمیز کنید.</li>
+  </ol>
+</div>
+<div class="qcard" style="background:linear-gradient(150deg,#7c2d12,#b45309);">
+  <h3>پایان کار — ترتیب خاموش‌کردن</h3>
+  <ol>
+    <li>۳۰ تا ۶۰ ثانیه مویینه در <b>آب دیونیزه</b> (شست‌وشوی مسیر).</li>
+    <li>دکمهٔ خاموش‌کردن شعله (قرمز) را بزنید؛ صبر کنید مشعل خنک شود.</li>
+    <li>نتایج را <b>ذخیره</b> و گزارش را چاپ کنید.</li>
+    <li>از SpectrAA خارج شوید — لامپ‌ها فقط با خروج از نرم‌افزار خاموش می‌شوند.</li>
+    <li>دستگاه را خاموش کنید؛ شیر استیلن و هوا را ببندید.</li>
+    <li>ظرف پساب را خالی و محلول‌ها را جمع‌آوری کنید.</li>
+  </ol>
+</div>
+<div class="box danger"><span class="bt">🛑 استیلن زیر <span class="n">700 kPa</span> ممنوع</span>
+وقتی فشار سیلندر استیلن به زیر <span class="n">700 kPa (100 psi)</span> رسید، <b>دیگر از آن استفاده نکنید</b>. در فشار پایین، استونِ حل‌شده وارد شعله می‌شود و به دستگاه آسیب می‌زند و نتایج را خراب می‌کند.</div>
+
+<h2><span class="num">۳</span>کار با نرم‌افزار SpectrAA</h2>
+<p>هر فایل کاری «Worksheet» نام دارد و چهار برگهٔ اصلی دارد:</p>
+<table>
+  <thead><tr><th>برگه</th><th>کار شما در این برگه</th></tr></thead>
+  <tbody>
+    <tr><td><b>Filing</b></td><td>بازکردن و ذخیرهٔ Worksheet — همیشه قبل از روشن‌کردن شعله اینجا فایل را باز کنید.</td></tr>
+    <tr><td><b>Develop</b></td><td>ساخت یا ویرایش متد: انتخاب عنصر، نوع شعله و پارامترها.</td></tr>
+    <tr><td><b>Labels</b></td><td>نام‌گذاری نمونه‌ها، وزن/حجم و ضریب رقت.</td></tr>
+    <tr><td><b>Analysis</b></td><td>کنترل دستگاه، روشن‌کردن شعله، اجرای آنالیز و دیدن نتایج.</td></tr>
+  </tbody>
+</table>
+<p>حداکثر <span class="n">10</span> Worksheet همزمان می‌تواند باز باشد؛ بین آن‌ها با تب‌های پایین صفحهٔ Analysis جابه‌جا شوید.</p>
+
+<h3>ساخت متد جدید</h3>
+<ol>
+  <li>در برگهٔ <b>Develop</b> روی <kbd>Add Method</kbd> کلیک کنید.</li>
+  <li>عنصر را انتخاب کنید و تیک <b>Flame</b> را بگذارید.</li>
+  <li>در قسمت <b>Load From</b> گزینهٔ <b>Cookbook</b> را بزنید تا پارامترهای پیشنهادی سازنده بارگذاری شود.</li>
+  <li>با <kbd>Edit Method</kbd> مقادیر را بازبینی و در صورت نیاز تنظیم کنید.</li>
+</ol>
+
+<figure>
+  <img src="assets/ui-develop.svg" alt="صفحهٔ Develop در SpectrAA">
+  <figcaption>صفحهٔ Develop — ویرایش متد. مقادیر Cookbook برای Cu با شعلهٔ Air/استیلن.</figcaption>
+</figure>
+
+<div class="box warn"><span class="bt">⚠ قفل پارامترها</span>
+پس از کلیک <b>OK</b> روی متد، برخی پارامترها قفل می‌شوند و دیگر قابل تغییر نیستند. قبل از تأیید نهایی، همهٔ تنظیمات را یک‌بار مرور کنید.</div>
+
+<h3>پارامترهای کلیدی متد — برگهٔ تقلب</h3>
+<table>
+  <thead><tr><th>پارامتر</th><th>مقدار تیپیک</th></tr></thead>
+  <tbody>
+    <tr><td>Instrument Type / Units</td><td>Flame Conc. — <span class="n">mg/L</span></td></tr>
+    <tr><td>Measurement Mode / Time</td><td>Integrate — <span class="n">3 s</span></td></tr>
+    <tr><td>Pre-Read Delay</td><td><span class="n">3 s</span> (پایداری مکش)</td></tr>
+    <tr><td>Replicates</td><td>استاندارد <span class="n">3–4</span> — نمونه <span class="n">2–4</span></td></tr>
+    <tr><td>Wavelength / Slit / Lamp Current</td><td>از جدول عناصر راهنمای جامع (بخش ۹)</td></tr>
+    <tr><td>Background Correction</td><td>BC On برای اکثر ماتریس‌ها</td></tr>
+    <tr><td>Flame — Air / Acetylene</td><td>مثلاً <span class="n">13.5</span> و <span class="n">2.0 L/min</span> بسته به عنصر</td></tr>
+    <tr><td>Burner Height</td><td>شروع از <span class="n">0 mm</span> سپس بهینه‌سازی</td></tr>
+    <tr><td>Nebulizer Uptake</td><td><span class="n">4–6 mL/min</span></td></tr>
+  </tbody>
+</table>
+
+<h3>اجرای آنالیز و دیدن نتایج</h3>
+<div class="flow">
+  <span class="st">مویینه در بلانک</span><span class="ar">←</span>
+  <span class="st">کالیبراسیون (Std 1 تا آخر)</span><span class="ar">←</span>
+  <span class="st">CCV</span><span class="ar">←</span>
+  <span class="st">نمونه‌ها + شست‌وشو بین‌شان</span><span class="ar">←</span>
+  <span class="st">CCV پایانی</span>
+</div>
+<figure>
+  <img src="assets/ui-analysis.svg" alt="دکمه‌های کنترل در صفحهٔ Analysis">
+  <figcaption>دکمه‌های کنترل در صفحهٔ Analysis — خواندن با Read، جرقه‌زنی با Ignite.</figcaption>
+</figure>
+<ul>
+  <li><kbd>Read</kbd>: خواندن نمونهٔ جاری. <kbd>Read Key</kbd>: خواندن نمونهٔ کلیدی (CCV/بلانک).</li>
+  <li>بین نمونه‌ها مویینه را در آب دیونیزه بگذارید تا جذب به خط پایه برگردد (حذف حافظهٔ بین‌نمونه‌ای).</li>
+  <li>برای عناصر چسبنده (مثل Ca و Cr) از شویندهٔ مناسب بین نمونه‌ها استفاده کنید.</li>
+</ul>
+
+<figure>
+  <img src="assets/ui-worksheet.svg" alt="صفحهٔ Analysis با جدول نتایج و منحنی کالیبراسیون">
+  <figcaption>نمونهٔ یک Worksheet تکمیل‌شده: جدول نتایج سه عنصر (Fast Sequential) و منحنی کالیبراسیون Cu با R² مناسب. پرچم «R» در ردیف Sample C یعنی تکرارپذیری ضعیف — باید بررسی شود.</figcaption>
+</figure>
+
+<h2><span class="num">۴</span>کالیبراسیون و کنترل کیفیت</h2>
+<h3>قواعد طلایی</h3>
+<ol class="steps gold">
+  <li>بلانک را با <b>همان ماتریکس نمونه</b> بسازید — بلانک فقط آب دیونیزه نیست.</li>
+  <li>استانداردها را <b>تازه</b> تهیه و تاریخ تهیه را روی هر ظرف بنویسید.</li>
+  <li>بالاترین استاندارد باید جذب زیر <span class="n">1.0 A</span> داشته باشد؛ در غیر این صورت رقت کنید یا مشعل را بچرخانید.</li>
+  <li>هر <span class="n">10</span> نمونه یک <b>CCV</b> (استاندارد کنترل) بخوانید؛ ابتدا و انتهای سری الزامی است.</li>
+  <li>بازیابی با نمونهٔ مکمل (Spike) یا CRM بین <span class="n">90–110%</span> باشد.</li>
+</ol>
+<h3>معیارهای پذیرش — اگر رد شد چه کنید؟</h3>
+<table>
+  <thead><tr><th>معیار</th><th>حد قابل قبول</th><th>اقدام در صورت رد</th></tr></thead>
+  <tbody>
+    <tr><td>ضریب تعیین منحنی R²</td><td><span class="n">≥ 0.995</span></td><td>استانداردها را تازه‌سازی کنید و کالیبراسیون را تکرار کنید</td></tr>
+    <tr><td>RSD تکرارپذیری</td><td><span class="n">&lt; 1%</span></td><td>شعله را تثبیت و نبیولایزر را بررسی کنید</td></tr>
+    <tr><td>جذب بلانک</td><td>نزدیک صفر</td><td>آلودگی معرف/ظرف یا حافظهٔ دستگاه را بررسی کنید</td></tr>
+    <tr><td>بازیابی CRM / Spike</td><td><span class="n">90–110%</span></td><td>ماتریکس، تداخل شیمیایی یا خطای رقت را بررسی کنید</td></tr>
+    <tr><td>حداکثر جذب استاندارد</td><td><span class="n">≤ 1.0 A</span></td><td>رقت کنید یا مشعل را بچرخانید (خارج از محدودهٔ خطی)</td></tr>
+  </tbody>
+</table>
+<div class="box ok"><span class="bt">✅ قاعدهٔ شروع</span>
+اگر پاسخ این سه پرسش «بله» نیست، اندازه‌گیری را شروع نکنید: آیا شعله <b>۳۰ دقیقه</b> پایدار بوده؟ آیا نرخ مکش <span class="n">4–6 mL/min</span> است؟ آیا CCV در محدودهٔ مجاز است؟</div>
+
+<h2><span class="num">۵</span>پرچم‌های نرم‌افزار</h2>
+<p>کنار هر نتیجه ممکن است یک حرف بیاید. هر پرچم یعنی «قبل از تأیید گزارش من را بررسی کن»:</p>
+<table>
+  <thead><tr><th>پرچم</th><th>معنا</th><th>اقدام</th></tr></thead>
+  <tbody>
+    <tr><td><span class="flag D">D</span></td><td>نمونه به‌صورت خودکار رقیق شد</td><td>ضریب رقت در گزارش لحاظ می‌شود؛ صحت را با دوبلت تأیید کنید</td></tr>
+    <tr><td><span class="flag U">U</span></td><td>غلظت زیر حد تشخیص</td><td>گزارش به‌صورت «کمتر از LOD» ارائه می‌شود</td></tr>
+    <tr><td><span class="flag E">E</span></td><td>فراتر از محدودهٔ کالیبراسیون یا خطای خوانش</td><td>نمونه را رقیق کنید و دوباره بخوانید</td></tr>
+    <tr><td><span class="flag R">R</span></td><td>تکرارپذیری ضعیف</td><td>نبیولایزر، شعله و حباب هوا را بررسی کنید</td></tr>
+  </tbody>
+</table>
+<div class="box danger"><span class="bt">🚫 هرگز</span>گزارشی که پرچم دارد را بدون بررسی و رفع علت تأیید و امضا نکنید.</div>
+
+<h2><span class="num">۶</span>عیب‌یابی سریع</h2>
+<h3>جذب پایین یا ناپایدار؟ این ترتیب را بروید</h3>
+<div class="decision">
+  <ol>
+    <li><b>مویینه</b> — خم نشده؟ درست داخل محلول است؟ حباب هوا ندارد؟</li>
+    <li><b>نرخ مکش</b> — <span class="n">4–6 mL/min</span> است؟ اگر کم است، مویینه و نبیولایزر را تمیز کنید.</li>
+    <li><b>شعله</b> — آبی و پایدار؟ شعلهٔ زرد یعنی نسبت گاز خراب یا مشعل کثیف.</li>
+    <li><b>لامپ</b> — انرژی و جریان درست؟ اگر لازم است با <kbd>Lamp Align</kbd> موقعیت لامپ را بهینه کنید.</li>
+    <li><b>گرمایش</b> — ۳۰ دقیقه گذشته؟ دستگاه سرد = نتیجهٔ ناپایدار.</li>
+  </ol>
+</div>
+<h3>جدول عیب‌یابی</h3>
+<table>
+  <thead><tr><th>نشانه</th><th>علت احتمالی</th><th>اقدام</th></tr></thead>
+  <tbody>
+    <tr><td>شعله روشن نمی‌شود</td><td>اینترلاک: آب تله، فشار گاز، نشستن مشعل</td><td>سطح آب تله، فشار گازها و جای مشعل را بررسی کنید</td></tr>
+    <tr><td>شعله زرد یا پرصدا</td><td>نسبت گاز نامناسب یا انسداد</td><td><b>فوراً خاموش کنید</b>، مشعل را تمیز و فشارها را چک کنید</td></tr>
+    <tr><td>شعله وسط کار خاموش می‌شود</td><td>افت فشار گاز یا رگولاتور معیوب</td><td>رگولاتور دومرحله‌ای و موجودی سیلندر را بررسی کنید</td></tr>
+    <tr><td>سیگنال نوسانی</td><td>حباب هوا در مویینه، درین غرق‌شده</td><td>حباب را خارج کنید، انتهای لولهٔ پساب را آزاد کنید</td></tr>
+    <tr><td>دریفت تدریجی</td><td>گرمایش ناکافی یا تغییر دمای اتاق</td><td>۳۰ دقیقه پیش‌گرمایش و کنترل دمای اتاق <span class="n">20–25°C</span></td></tr>
+    <tr><td>منحنی کالیبراسیون خمیده</td><td>غلظت خارج از محدودهٔ خطی</td><td>رقت، استفاده از خط ثانویه یا چرخاندن مشعل</td></tr>
+    <tr><td>نتیجهٔ بالا با بلانک تمیز</td><td>حافظهٔ بین‌نمونه‌ای</td><td>شست‌وشوی بیشتر و بلانک هم‌ماتریکس</td></tr>
+    <tr><td>دستگاه در نرم‌افزار دیده نمی‌شود</td><td>کابل USB، درایور یا پورت</td><td>کابل مستقیم، پورت دیگر، نصب مجدد درایور</td></tr>
+    <tr><td>لامپ سیگنال ندارد</td><td>لامپ سوخته یا جریان صفر</td><td>جای لامپ را عوض کنید، جریان را تنظیم، در صورت نیاز لامپ را تعویض</td></tr>
+  </tbody>
+</table>
+<div class="box info"><span class="bt">📞 چه زمانی با سرویس تماس بگیریم</span>
+خروج شعله از محفظه، نشتی گاز که با محلول کف رفع نمی‌شود، پیام‌های خطای سخت‌افزاری، خرابی منبع تغذیه یا هر موردی که به بازکردن قطعات داخلی نیاز دارد — اینها کار تکنسین مجاز است.</div>
+
+<h2><span class="num">۷</span>ایمنی — شش قانون</h2>
+<ol class="steps">
+  <li>شعله را <b>هرگز بدون مراقبت</b> رها نکنید و جرقه‌زن دستی استفاده نکنید — فقط Ignite داخلی.</li>
+  <li>اینترلاک‌های ایمنی را <b>هرگز دور نزنید</b>.</li>
+  <li>قبل از تعویض مشعل یا نبیولایزر، شعله را خاموش کنید و بگذارید خنک شود.</li>
+  <li>سیلندرها ایستاده، مهارشده و دور از جرقه؛ استیلن فقط با رگولاتور دومرحله‌ای.</li>
+  <li>عینک ایمنی، روپوش و دستکش در تمام مراحل؛ هنگام کار با مشعل داغ دستکش حرارتی.</li>
+  <li>تمام رانش شعله به هود مکش تخلیه می‌شود — هود باید همیشه روشن باشد.</li>
+</ol>
+
+<h2><span class="num">۸</span>شرایط کاری عناصر پرکاربرد</h2>
+<p>مقادیر متداول شعلهٔ Air/استیلن (Cookbook) — جزئیات کامل و بقیهٔ عناصر در بخش ۹ راهنمای جامع:</p>
+<table>
+  <thead><tr><th>عنصر</th><th>طول‌موج (nm)</th><th>شکاف (nm)</th><th>جریان لامپ (mA)</th><th>شعله</th><th>ارتفاع مشعل (mm)</th></tr></thead>
+  <tbody>
+    <tr><td>Cu</td><td class="n">324.8</td><td class="n">0.5</td><td class="n">3.0</td><td>Air/C₂H₂ اکسیدکننده</td><td class="n">0</td></tr>
+    <tr><td>Fe</td><td class="n">248.3</td><td class="n">0.2</td><td class="n">5.0</td><td>Air/C₂H₂ اکسیدکننده</td><td class="n">0</td></tr>
+    <tr><td>Zn</td><td class="n">213.9</td><td class="n">1.0</td><td class="n">5.0</td><td>Air/C₂H₂ اکسیدکننده</td><td class="n">0</td></tr>
+    <tr><td>Mn</td><td class="n">279.5</td><td class="n">0.2</td><td class="n">5.0</td><td>Air/C₂H₂ اکسیدکننده</td><td class="n">0</td></tr>
+    <tr><td>Pb</td><td class="n">217.0</td><td class="n">1.0</td><td class="n">5.0</td><td>Air/C₂H₂ اکسیدکننده</td><td class="n">0</td></tr>
+    <tr><td>Ca</td><td class="n">422.7</td><td class="n">0.5</td><td class="n">3.0</td><td>Air/C₂H₂ اکسیدکننده</td><td class="n">0</td></tr>
+  </tbody>
+</table>
+<div class="box info"><span class="bt">ℹ</span>برای نمونه‌های غلیظ‌تر از محدودهٔ خطی، به خط جایگزین حساسیت پایین‌تر بروید (مثلاً برای Cu از <span class="n">324.8</span> به <span class="n">327.4 nm</span>) یا رقت بگیرید.</div>
+
+</main>
+
+<footer>
+  راهنمای اپراتور Agilent 240FS AA — نسخهٔ سادهٔ مبتنی بر «راهنمای جامع نصب و بهره‌برداری» · اسناد مبنای Agilent: 8510154700 (Site Prep &amp; Safety)، 8510119300 (User's Guide) · مقادیر نهایی همیشه با دفترچهٔ دستگاه و برچسب پشت آن تطبیق داده شود.
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+Software Overview 
+Agilent 240/280 Series AA (including Zeeman)  
+49 
+The SpectrAA software enables you to have up to a maximum of 10 worksheets 
+open at the same time. The Worksheet tab at the bottom of the Analysis page 
+enables you to switch between worksheets.  
+Worksheet menus 
+When you are viewing the worksheet, the following menu items are available: 
+File 
+This menu allows you to perform filing tasks such as opening, saving and renaming 
+files. 
+Edit 
+The Edit menu allows you to copy and paste information, Edit Replicates and Go To 
+certain parts of a worksheet. 
+View 
+The View menu enables you to nominate what is displayed on the Analysis page. 
+Instrument 
+This menu enables you to perform many Instrument functions such as Optimization, 
+Reslope, and Zero. 
+Options 
+The Options menu enables you to alter the displays on the Analysis page. 
+Window 
+This menu enables you to quickly move around the software. 
+Help 
+This menu enables you to access the Help. 
+ 
+NOTE 
+Not all menu items are available on all pages of the Worksheet window. If an item 
+or menu is grayed, it is unavailable on that page. 
+Menu items can be accessed by clicking the desired item with the mouse, or 
+pressing Alt and the active (underlined) letter in the menu name (for example, 
+Alt+E to access the “Edit” menu). This displays a menu list. The options in the 
+menu list can be accessed in the same manner. 
+Reports window 
+The Reports window allows you to generate a report for the current worksheet or 
+any of the worksheets saved in the system. 
+The Reports window consists of four tabbed pages: Worksheet, Select, Settings, 
+and Report. To select a particular page, click on the appropriate page tab 
+appearing under the menu bar. 
+Worksheet page 
+Use the Worksheet page to select the worksheet results to include in the report. 
+You can use the “Filter” and “Search” buttons to refine your search. 
+Select page 
+Use the Select page to choose methods and solutions to include in the report. 
+Settings page 
+Use the Settings page to specify the report style and content. 

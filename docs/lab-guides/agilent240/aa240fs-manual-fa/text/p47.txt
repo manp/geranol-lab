@@ -1,0 +1,31 @@
+Software Overview 
+Agilent 240/280 Series AA (including Zeeman)  
+47 
+4 
+Software Overview 
+Starting the SpectrAA software 
+47 
+SpectrAA windows 
+47 
+Working with the SpectrAA software 
+50 
+Help 
+51 
+The Agilent AA system software (SpectrAA) is a powerful interface that provides 
+high levels of spectrometer control and is easy to use. This chapter provides a 
+brief overview of the SpectrAA software to help you familiarize yourself with its 
+various windows. A more detailed description and instructions for use are included 
+in the extensive Help. The optional SpectrAA CFR version software offers you the 
+tools to help you achieve compliance with the US FDA 21 CFR Part 11 
+requirements. More information on the CFR compliance features of the software is 
+detailed in the Help. 
+Starting the SpectrAA software 
+To start the SpectrAA software double-click on the desktop SpectrAA icon (created 
+during the installation of the software). 
+SpectrAA windows 
+Index page 
+When you start the SpectrAA software, the first screen to appear is the 
+introductory screen. 
+The Index page contains four buttons: Worksheet, Reports, Administration, and 
+Exit. 
+ 

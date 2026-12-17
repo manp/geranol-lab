@@ -1,0 +1,31 @@
+Safety Practices and Hazards 
+8 
+Agilent 240/280 Series AA (including Zeeman) 
+the instrument and always operate the spectrometer in accordance with these 
+safety practices. Only trained operators should use this instrument. 
+Agilent AA documentation 
+This manual covers the installation of the Agilent 240/280 series AA instruments. 
+Instructions for installing, operating, and maintaining the instruments and 
+components are included in the SpectrAA Help (see Page 51). 
+Operating instructions for the Sample Introduction Pump System (SIPS) and other 
+AA accessories are given in the manuals accompanying the accessories or in the 
+SpectrAA Help  
+Conventions 
+The following conventions have been used throughout this manual: 
+ 
+Single quotes (‘ ’) indicate a selection that you can make from several choices, 
+such as radio buttons, checkboxes, and software items. 
+ 
+ALL CAPITALS indicates text that you must type in from the keyboard (for 
+example, type SETUP at the prompt). 
+Other messages 
+Other messages appear in the manual and in the online Help where appropriate, 
+and detail advice, information specific to the topic, or helpful tips.  
+NOTE 
+A ‘Note’ message is used to give advice or information. 
+Verifying safe state 
+The following general safety precautions must be observed during all phases of 
+operation, maintenance and service of this instrument.  
+To ensure continued safety of the instrument after maintenance or service 
+procedures, verify the instrument is returned to a safe state for the user. This 
+includes running performance checks to verify the instruments safety systems are 

@@ -1,0 +1,44 @@
+Introduction 
+Agilent 240/280 Series AA (including Zeeman)  
+35 
+WARNING 
+ 
+Shock Hazard 
+To maintain safety, only the deuterium lamp should be used at these 
+connections. 
+ 
+ 
+Hollow cathode lamps: 
+ 
+Four lamp capacity on the 240 series AA 
+ 
+Eight lamp capacity on the 280 series AA 
+ 
+WARNING 
+ 
+Shock Hazard 
+High voltage – To maintain safety, only hollow cathode lamps should be used 
+at these connections. 
+Fuses 
+ 
+CAUTION 
+For continued protection against fire hazard replace fuse only with same type 
+and rating. 
+ 
+Non-Zeeman 
+240 series AA 
+T4 A H250 V, 5 x 20 mm (100–120 & 220–240 VAC) 
+280FS AA  
+T4 A H250 V, 5 x 20 mm (100–120 & 220–240 VAC) 
+Zeeman 
+240Z/280Z AA 
+15 A long delayed-action circuit breaker with a thermal cutout. 
+T3.15 A H 250 V, 5 x 20 mm (208–240 VAC) 
+F3.15 mA L 250 V, 5 x 20 mm (208–240 VAC) 
+F1 A L 250 V, 5 x 20 mm (208–240 VAC) 
+T6.3 A L 250 V, 5 x 20 
+F800 mA L 250 V, 5 x 20 mm (208–240 VAC) 
+NOTE 
+For safety reasons, any other internal fuse or circuit breaker is not operator 
+accessible and should be replaced only by Agilent field service engineers. 
+Fuse information on the rear of the instrument is the most up to date. 

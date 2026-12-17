@@ -1,0 +1,40 @@
+Introduction 
+30 
+Agilent 240/280 Series AA (including Zeeman) 
+Furnace (Zeeman) instruments front view  
+ 
+ 
+Where: 
+1. GTA 120 Graphite Tube Atomizer 
+7. Zeeman AA instrument status LED and 
+power switch 
+2. Zeeman workhead 
+8. PSD 120 waste port 
+3. PSD 120 sample tray 
+9. PSD 120 rinse tube 
+4. PSD 120 Programmable Sample 
+Dispenser 
+10. PSD 120 probe 
+5. Rinse solution 
+11. Lamp compartment (Eight lamps are 
+shown here. A four lamp compartment is 
+also available.) 
+6. GTA 120 instrument status LED and 
+power switch 
+ 
+See the User’s Guides supplied with the GTA 120 and PSD 120 for more 
+information about those accessories. 
+ 
+ 
+ 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 

@@ -1,0 +1,48 @@
+Safety Practices and Hazards 
+Agilent 240/280 Series AA (including Zeeman)  
+13 
+Warning symbols 
+The following is a list of symbols that appear in conjunction with warnings in this 
+manual and on the spectrometer. The hazard they describe is also shown. A 
+warning icon indicates the beginning of the warning text: 
+WARNING 
+A triangular symbol indicates a warning. The meanings of the symbols that appear 
+alongside warnings in the documentation or on the instrument itself are as 
+follows: 
+ 
+Corrosive liquids 
+ 
+Electrical shock 
+ 
+Explosion hazard 
+  
+Eye hazard 
+ 
+Fire hazard 
+ 
+Heavy weight 
+(danger to feet) 
+ 
+Heavy weight 
+(danger to hands) 
+ 
+Hot surface 
+ 
+Magnetic field 
+ 
+Moving part 
+ 
+Noxious gases 
+ 
+Sharp object 
+ 
+Toxic material 
+ 
+ 
+ 
+Read all warnings and cautions carefully and observe them always. 
+The following symbol may be used on warning labels attached to the instrument. 
+When you see this symbol, refer to the relevant operation or service manual for the 
+correct procedure referred to by that warning label. 
+ 
+The following symbols may appear on the instrument for your information. 

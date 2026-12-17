@@ -1,0 +1,32 @@
+Safety Practices and Hazards 
+12 
+Agilent 240/280 Series AA (including Zeeman) 
+For cylinder connections, left-hand thread fittings are used for fuel; right-hand 
+thread fittings are used for support gases. 
+When your analytical program is complete, or at the end of the working day, 
+always ensure that all gas supplies are turned off at the cylinder. 
+If air is supplied from a compressor, all moisture must be extracted from the air 
+before it is supplied to the gas control module. Moisture can affect the internal 
+tubing and components of the gas control system and create a potentially 
+hazardous situation. 
+Gas hoses and connections 
+Use only approved regulators, connectors, and fittings. If in any doubt, consult your 
+local gas supplier or your Agilent representative. 
+Ensure that all gas connectors and hoses are correctly assembled. 
+Arrange gas hoses so that they will not be damaged, stepped on, or have things 
+dropped on them.  
+Never use frayed or damaged hoses. 
+Perform leak tests at all joints and seals every day before the instrument is used. 
+Test for leaks with a brush and soapy water or a proprietary leak-detecting 
+solution. Never use a naked flame when testing for leaks. 
+Ultraviolet radiation 
+Flames, hollow cathode lamps, and deuterium lamps emit hazardous ultraviolet 
+radiation. This radiation can cause serious damage to human eyes and skin. 
+ 
+Always wear safety glasses conforming to an approved standard, and certified 
+or otherwise warranted to protect the eyes from ultraviolet radiation.  
+ 
+Never look directly at the light emitted by a hollow cathode lamp. 
+ 
+When using a flame, always operate your spectrometer with the flame shield 
+closed, and the sample compartment front panel and chimney in place. 

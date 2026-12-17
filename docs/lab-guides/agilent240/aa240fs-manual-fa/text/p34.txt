@@ -1,0 +1,46 @@
+Introduction 
+34 
+Agilent 240/280 Series AA (including Zeeman) 
+Electrical Connections 
+Rear of instrument: 
+ 
+IEEE 488 
+ 
+Accessory, 9-way female D-range type 
+ 
+Accessory, MCA, 6-way DIN type (AA280FS and AA280Z only) 
+ 
+USB port, optional 
+ 
+UltrAA lamp connections: Burndy circular 6-way, optional (actual number 
+depends on the model and option selected) 
+WARNING 
+ 
+ 
+Shock Hazard 
+High voltage– To maintain safety, only the UltrAA lamp power supplies should 
+be used at these connections. 
+Some pins will become energized (300 VDC) when an UltrAA lamp is in a 
+matching socket. To avoid death or electric shock, NEVER touch any exposed 
+pins. 
+Certaines broches du culot des lampes sont sous tension (300 VCC) à la mise 
+en place d’une UltrAA lampe. Pour éviter l’électrocution ou la mort, ne jamais 
+toucher les broches sous tension. 
+ 
+Front of instrument: 
+ 
+Zeeman workhead CPC 14 way connection behind the left cover (Zeeman 
+only). 
+ 
+WARNING 
+ 
+Shock Hazard 
+To prevent connector damage, switch OFF the instrument before inserting the 
+plug and always turn the locknut fully clockwise to the detent position. To 
+maintain safety, only the Zeeman workhead connector should be used at this 
+connection. 
+Lamp bay: 
+ 
+Deuterium lamp: 
+Molex 3-way connection, in lamp compartment (behind lamp panel in lamp 
+compartment on 240/280 series AA instruments). 

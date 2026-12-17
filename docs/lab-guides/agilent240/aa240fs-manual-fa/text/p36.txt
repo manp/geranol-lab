@@ -1,0 +1,62 @@
+Introduction 
+36 
+Agilent 240/280 Series AA (including Zeeman) 
+Gas supplies 
+ 
+Acetylene (C2H2) 
+Air 
+Nitrous oxide (N2O) 
+Air purge  
+ 
+Instrument grade 
+>99.5% pure 
+Must be clean and 
+dry. (Air filter to be 
+used if required) 
+Instrument grade 
+>99.5% pure 
+ 
+Allowed range 
+65–100 kPa  
+(9.5–14.5psi) 
+245–455 kPa  
+(35–65 psi) 
+245–455 kPa 
+(35–65 psi) 
+245–455 kPa 
+(35–65 psi) 
+Recommended  
+75 kPa (11 psi) 
+350 kPa (50 psi) 
+350 kPa (50 psi) 
+ 
+Typical flow rate  
+0–10 (L/min) 
+13.5-20 (L/min) 
+11–16 (L/min) 
+10 (L/min) 
+Connection  
+1.8 m (6 ft) length of 
+6.3 mm (1/4 in) ID red 
+hose with 9/16 in-
+18UNF L/H thread 
+fitting# 
+1.8 m (6 ft) length of 
+6.3 mm (1/4 in) ID 
+black hose with 9/16 
+in-18UNF fitting# 
+1.8 m (6 ft) length of 
+6.3 mm (1/4 in) ID 
+blue hose with 3/4 in-
+16UNF fitting# 
+Barb to take 6.3 mm 
+(1/4 in) hose 
+#Adaptors are available 
+Other gas connections 
+Sample compartment: 
+Push-on Air/N2O connector for burner 
+ 
+ 
+ 
+Push-on C2H2 connector for burner 
+ 

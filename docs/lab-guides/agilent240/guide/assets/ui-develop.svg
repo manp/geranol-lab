@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Vazirmatn, Tahoma, sans-serif">
+  <defs>
+    <linearGradient id="titlebar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2c3a"/><stop offset="1" stop-color="#12212d"/>
+    </linearGradient>
+    <linearGradient id="active" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf2f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" rx="10" fill="#f7fafc" stroke="#9db4c4" stroke-width="1.4"/>
+  <!-- title bar -->
+  <path d="M10,10 h880 a0,0 0 0 1 0,0 v34 h-880 z" fill="url(#titlebar)"/>
+  <rect x="10" y="10" width="880" height="34" rx="10" fill="url(#titlebar)"/>
+  <rect x="10" y="32" width="880" height="12" fill="url(#titlebar)"/>
+  <circle cx="30" cy="27" r="7" fill="#12809f"/>
+  <text x="44" y="31.5" font-size="12.5" fill="#dfe9f0" font-weight="600">SpectrAA — Develop / Edit Method (Cu — Flame)</text>
+  <g fill="#c3d2dc" font-size="13" text-anchor="middle">
+    <text x="808" y="31.5">—</text><text x="842" y="30">□</text><text x="874" y="31" fill="#e88">✕</text>
+  </g>
+  <!-- menu bar -->
+  <rect x="10" y="44" width="880" height="26" fill="#eef4f8"/>
+  <line x1="10" y1="70" x2="890" y2="70" stroke="#c9d7e1"/>
+  <g font-size="12" fill="#2b3a47">
+    <rect x="22" y="48" width="52" height="19" rx="3" fill="#0d5c74"/>
+    <text x="48" y="61.5" fill="#fff" text-anchor="middle" font-weight="600">Filing</text>
+    <text x="96" y="61.5">Develop</text>
+    <text x="164" y="61.5">Labels</text>
+    <text x="226" y="61.5">Results</text>
+    <text x="292" y="61.5">Window</text>
+    <text x="360" y="61.5">Help</text>
+  </g>
+  
+<text x="24" y="106" font-size="12" fill="#0d5c74" font-weight="700">Method: Cu — Flame   (Cookbook)</text>
+<rect x="24" y="108" width="218" height="27" fill="#dceef7" stroke="#12809f"/><text x="38" y="126" font-size="11.5" fill="#22303c" font-weight="700">Instrument</text><rect x="24" y="135" width="218" height="27" fill="#fff" stroke="#c3d2dc"/><text x="38" y="153" font-size="11.5" fill="#22303c">Type / Mode</text><rect x="24" y="162" width="218" height="27" fill="#fff" stroke="#c3d2dc"/><text x="38" y="180" font-size="11.5" fill="#22303c">Lamp — Cu 324.8 nm</text><rect x="24" y="189" width="218" height="27" fill="#fff" stroke="#c3d2dc"/><text x="38" y="207" font-size="11.5" fill="#22303c">Flame — Air/C₂H₂</text><rect x="24" y="216" width="218" height="27" fill="#fff" stroke="#c3d2dc"/><text x="38" y="234" font-size="11.5" fill="#22303c">Read Parameters</text><rect x="24" y="243" width="218" height="27" fill="#fff" stroke="#c3d2dc"/><text x="38" y="261" font-size="11.5" fill="#22303c">Calibration</text><rect x="24" y="270" width="218" height="27" fill="#fff" stroke="#c3d2dc"/><text x="38" y="288" font-size="11.5" fill="#22303c">Autosampler</text>
+<rect x="254" y="100" width="436" height="330" fill="#fff" stroke="#b9c9d4"/>
+<rect x="254" y="100" width="436" height="26" fill="#dde8ef"/>
+<text x="268" y="117.5" font-size="11.5" fill="#1c2b36" font-weight="700">Edit Method — Instrument</text>
+<text x="270" y="128" font-size="11.5" fill="#42525f">Instrument Type</text><text x="500" y="128" font-size="11.5" fill="#123" font-weight="600">Flame Conc.</text><text x="270" y="150.5" font-size="11.5" fill="#42525f">Concentration Units</text><text x="500" y="150.5" font-size="11.5" fill="#123" font-weight="600">mg/L</text><text x="270" y="173.0" font-size="11.5" fill="#42525f">Instrument Mode</text><text x="500" y="173.0" font-size="11.5" fill="#123" font-weight="600">Absorbance</text><text x="270" y="195.5" font-size="11.5" fill="#42525f">Measurement Mode</text><text x="500" y="195.5" font-size="11.5" fill="#123" font-weight="600">Integrate</text><text x="270" y="218.0" font-size="11.5" fill="#42525f">Measurement Time</text><text x="500" y="218.0" font-size="11.5" fill="#123" font-weight="600">3.0 s</text><text x="270" y="240.5" font-size="11.5" fill="#42525f">Pre-Read Delay</text><text x="500" y="240.5" font-size="11.5" fill="#123" font-weight="600">3.0 s</text><text x="270" y="263.0" font-size="11.5" fill="#42525f">Smoothing</text><text x="500" y="263.0" font-size="11.5" fill="#123" font-weight="600">9 Points</text><text x="270" y="285.5" font-size="11.5" fill="#42525f">Lamp Current (Cu)</text><text x="500" y="285.5" font-size="11.5" fill="#123" font-weight="600">3.0 mA</text><text x="270" y="308.0" font-size="11.5" fill="#42525f">Slit Width</text><text x="500" y="308.0" font-size="11.5" fill="#123" font-weight="600">0.5 nm</text><text x="270" y="330.5" font-size="11.5" fill="#42525f">Background Correction</text><text x="500" y="330.5" font-size="11.5" fill="#123" font-weight="600">BC On</text><text x="270" y="353.0" font-size="11.5" fill="#42525f">Flame Type</text><text x="500" y="353.0" font-size="11.5" fill="#123" font-weight="600">Air/C₂H₂</text><text x="270" y="375.5" font-size="11.5" fill="#42525f">Air Flow / Acetylene Flow</text><text x="500" y="375.5" font-size="11.5" fill="#123" font-weight="600">13.5 / 2.0 L/min</text><text x="270" y="398.0" font-size="11.5" fill="#42525f">Burner Height</text><text x="500" y="398.0" font-size="11.5" fill="#123" font-weight="600">0 mm</text>
+<rect x="254" y="398" width="436" height="32" fill="#fdf6ec" stroke="#e5cfa8"/>
+<text x="268" y="418" font-size="11" fill="#8a5a12" font-weight="700">⚠ قفل پارامترها: پس از کلیک OK برخی مقادیر قفل می‌شوند — پیش از تأیید، همه را مرور کنید.</text>
+<rect x="702" y="100" width="174" height="330" rx="7" fill="#f0f6fa" stroke="#c3d2dc"/>
+<text x="789" y="126" font-size="12" text-anchor="middle" fill="#0d5c74" font-weight="700">مراحل ساخت متد</text>
+<g font-size="11" fill="#33434f">
+<circle cx="722" cy="152" r="9" fill="#0d5c74"/><text x="722" y="156" font-size="10" fill="#fff" text-anchor="middle">۱</text>
+<text x="738" y="156">Add Method</text>
+<circle cx="722" cy="186" r="9" fill="#0d5c74"/><text x="722" y="190" font-size="10" fill="#fff" text-anchor="middle">۲</text>
+<text x="738" y="190">انتخاب عنصر + تیک Flame</text>
+<circle cx="722" cy="220" r="9" fill="#0d5c74"/><text x="722" y="224" font-size="10" fill="#fff" text-anchor="middle">۳</text>
+<text x="738" y="224">Load From: Cookbook</text>
+<circle cx="722" cy="254" r="9" fill="#0d5c74"/><text x="722" y="258" font-size="10" fill="#fff" text-anchor="middle">۴</text>
+<text x="738" y="258">Edit Method و بازبینی</text>
+<circle cx="722" cy="288" r="9" fill="#0d5c74"/><text x="722" y="292" font-size="10" fill="#fff" text-anchor="middle">۵</text>
+<text x="738" y="292">OK → قفل مقادیر</text>
+</g>
+<rect x="620" y="446" width="76" height="28" rx="5" fill="#0d5c74"/>
+<text x="658" y="464.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">OK</text>
+<rect x="706" y="446" width="76" height="28" rx="5" fill="#fff" stroke="#9db4c4"/>
+<text x="744" y="464.5" font-size="12" fill="#33434f" text-anchor="middle">Cancel</text>
+<rect x="792" y="446" width="76" height="28" rx="5" fill="#fff" stroke="#9db4c4"/>
+<text x="830" y="464.5" font-size="12" fill="#33434f" text-anchor="middle">Help</text>
+  <!-- status bar -->
+  <rect x="10" y="530" width="880" height="20" fill="#eef4f8"/>
+  <line x1="10" y1="530" x2="890" y2="530" stroke="#c9d7e1"/>
+  <text x="24" y="544.5" font-size="11" fill="#41525f">Method Library: Water_Metals.mth  •  Source: Cookbook  •  Element: Cu 324.8 nm</text>
+</svg>

@@ -1,0 +1,44 @@
+Safety Practices and Hazards 
+24 
+Agilent 240/280 Series AA (including Zeeman) 
+adjuster barbs prior to reassembly. (See the Maintenance and 
+Troubleshooting section on Page 57.) 
+5 
+The liquid trap must be filled with the same solution as the matrix used for the 
+standards and samples. 
+6 
+The drain tube must be attached to the lower nipple of the liquid trap. The 
+tubing must slope downwards all the way to the drain vessel so that the waste 
+liquid drains smoothly. 
+The end of the drain tube must not be allowed to drop below the level of the 
+liquid in the vessel. (Conversely, the level of liquid must not be allowed to rise 
+sufficiently to cover the end of the tube.) 
+When using organic or toxic liquids in the spray chamber, a vent tube must be 
+attached to the upper vent nipple of the liquid trap. It must slope downwards 
+(running parallel to the drain tube) to prevent it becoming blocked should any 
+liquid drain out, and be vented to an active exhaust system. 
+All the above points must be observed because a sudden surge of waste liquid 
+can affect the pressure in the spray chamber and result in a flashback. 
+7 
+Since N2O is stored in the cylinder under pressure as a liquid, when it expands 
+through the regulator it can cool the regulator sufficiently to form ice on the 
+outside and prevent it from operating correctly. 
+Prevent freezing by using a heater on the N2O regulator on the supply cylinder. 
+Contact the supplier of the regulator for a suitable heater. 
+8 
+As free acetylene is unstable at elevated pressure, it has to be stored in the 
+cylinder by dissolving it in acetone. 
+If the gas is withdrawn too quickly, or the cylinder pressure is allowed to drop 
+below 700 kPa, acetone may be drawn off in sufficient quantities to affect 
+analytical performance, damage seals, O-rings and hoses, or even cause a 
+flashback. Observe the recommendations concerning the use of acetylene. 
+9 
+Where possible, do not perform digests with perchloric acid. As this acid is 
+known for forming unstable salts, operators using this acid should ensure that 
+the minimum amount is allowed to reach the spectrometer, and that the 
+burner, spray chamber and liquid trap are thoroughly cleaned after each 
+analysis to ensure that unstable salts are not allowed to build up. Failure to do 
+this can result in unpredictable flashbacks. 
+10 Aspirating solutions (especially alkaline/ammoniacal ones) that contain high 
+concentrations of Ag and Cu can lead to the formation of acetylides that can 
+spontaneously decompose and cause a flashback. 

@@ -1,0 +1,35 @@
+Safety Practices and Hazards 
+Agilent 240/280 Series AA (including Zeeman)  
+21 
+becoming blocked. Do not lead the vapor tubing to the waste vessel. If necessary, 
+an active exhaust system should be used to draw away toxic vapors. If you are not 
+analyzing solutions of a toxic nature, leave the vapor outlet uncovered. 
+Heat hazards 
+An open flame, burners, and other hot surfaces can present heat hazards that can 
+result in severe burns. 
+When operating a flame system, always operate your spectrometer with the flame 
+shield closed, and the sample compartment front panel in place. Keep your hands 
+out of the sample compartment while a flame is burning. 
+When operating a flame system make sure that the chimney is in place. Before 
+you touch the instrument chimney, turn off the flame and allow the chimney to 
+cool.  
+ 
+WARNING 
+ 
+Hot Surface 
+The burner and flame compartment become extremely hot during instrument 
+operation and remain hot for some time after the instrument has been switched 
+off.  
+Allow the system time to cool before attempting to access the burner or sample 
+compartment components. 
+Always use protective gloves when removing a burner from the instrument. 
+Perchloric acid 
+ 
+WARNING 
+ 
+ 
+Explosion Hazard, Fire Hazard 
+Aspiration of perchloric acid and perchlorates into a nitrous oxide-acetylene 
+flame can create an explosion hazard which can result in death or serious injury, 
+including temporary or permanent impairment of hearing. 
+ 

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>کار با Water Trap در Agilent 240FS AA — راهنمای تصویری</title>
+<style>
+  body{font-family:Tahoma,Verdana,sans-serif;background:#f4f6f8;color:#17202a;margin:0;line-height:1.9}
+  header{background:#5b3a12;color:#fff;padding:26px 16px;text-align:center}
+  header h1{margin:0 0 6px;font-size:22px} header p{margin:0;opacity:.93;font-size:14px}
+  main{max-width:920px;margin:0 auto;padding:18px 14px 44px}
+  .warn{background:#fdecea;border:1px solid #e57373;border-radius:10px;padding:12px 16px;margin:16px 0;font-size:14px}
+  .info{background:#e8f3ff;border:1px solid #7fb2e5;border-radius:10px;padding:12px 16px;margin:16px 0;font-size:15px}
+  section{background:#fff;border:1px solid #dde3ea;border-radius:12px;padding:18px;margin:18px 0}
+  h2{margin:0 0 10px;font-size:18px;color:#5b3a12}
+  h2 .n{background:#5b3a12;color:#fff;border-radius:50%;display:inline-block;width:30px;height:30px;line-height:30px;text-align:center;margin-left:8px;font-size:15px}
+  figure{margin:14px 0;text-align:center}
+  figure img{max-width:100%;height:auto;border:1px solid #c9d2dd;border-radius:8px;background:#fff}
+  figcaption{font-size:13px;color:#52606d;margin-top:8px}
+  .row{display:flex;gap:16px;flex-wrap:wrap}.row figure{flex:1 1 320px}
+  ul,ol{margin:6px 0;padding-right:22px}
+  code,.ltr{direction:ltr;unicode-bidi:embed;font-family:Consolas,monospace;background:#eef2f7;padding:1px 6px;border-radius:5px}
+  table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d5dde6;padding:8px 10px;text-align:right} th{background:#f3e9d8}
+  footer{font-size:12.5px;color:#66788a;text-align:center;padding:0 16px 30px}
+  @media(max-width:640px){header h1{font-size:18px}section{padding:14px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>کار با Water Trap در Agilent 240FS AA</h1>
+  <p>در دفترچه نام درست آن <span class="ltr">Liquid Trap</span> است — همان تله مایع زیر Spray Chamber</p>
+</header>
+<main>
+
+<div class="warn">
+  ⚠️ روش کار با این قطعه مستقیماً به ایمنی شعله مربوط است: مایع داخل آن <b>سیل (آب‌بندی مایع)</b> ایجاد می‌کند تا گاز قابل‌اشتعال از مسیر تخلیه بیرون نزند و شعله به داخل Spray Chamber برنگردد (Flashback).
+  اینترلاک آن را <b>هرگز دور نزنید</b>. اگر تله خالی باشد یا شلنگ تخلیه جا نباشد، دستگاه اجازه روشن‌کردن شعله نمی‌دهد.
+</div>
+
+<section>
+  <h2><span class="n">۱</span>تله کجاست و چه کاری می‌کند؟</h2>
+  <figure>
+    <img src="img/00-front-panel.png" alt="نمای جلوی 240FS و محل Spray Chamber و Liquid Trap">
+    <figcaption>در نمای جلوی دفترچه، «Spray chamber and liquid trap assembly» با شماره ۱۰ مشخص شده و <b>پشت قاب خاکستری</b> (grey cover) قرار دارد.</figcaption>
+  </figure>
+  <div class="row">
+    <figure>
+      <img src="img/front-centre-crop.png" alt="برش بزرگ مرکز پنل و خروجی زیر Spray Chamber">
+      <figcaption>برش بزرگ از مرکز پنل: زیر Spray Chamber، خروجی سفیدرنگ تله/تخلیه دیده می‌شود.</figcaption>
+    </figure>
+  </div>
+  <ul>
+    <li>تمام مایع اضافی Spray Chamber (قطره‌های برگشتی از مکش نمونه) به این تله می‌ریزد و از شلنگ تخلیه به ظرف زباله می‌رود.</li>
+    <li>مایع داخل تله مثل یک <b>شیر یک‌طرفه آبی</b> عمل می‌کند: گاز از داخل آن به بیرون نشت نمی‌کند، ولی مایع تخلیه می‌شود.</li>
+    <li>یک <b>شناور (Float)</b> و اینترلاک سطح مایع دارد؛ خالی‌بودن تله یعنی شعله روشن نمی‌شود.</li>
+    <li>تله باید با <b>همان حلال ماتریس نمونه و استانداردها</b> پر شود: برای نمونه‌های آبی معمولاً آب دیونیزه/مقطر؛ برای نمونه آلی، همان حلال آلی.</li>
+  </ul>
+  <div class="info">حلالی با وزن مخصوص کمتر از <b>0.75</b> استفاده نکنید؛ سیل مایع آن شکسته می‌شود و خطر Flashback و آتش‌سوزی ایجاد می‌کند.</div>
+</section>
+
+<section>
+  <h2><span class="n">۲</span>چک روزانه قبل از کار — مسیر تخلیه</h2>
+  <figure>
+    <img src="img/fig1-system-setup.png" alt="دیاگرام مسیر Drain و Vapor Vent و ظرف waste">
+    <figcaption>دیاگرام رسمی نصب سیستم (Figure 1 دفترچه Agilent): مسیر شلنگ‌ها و جای ظرف زباله.</figcaption>
+  </figure>
+  <ol>
+    <li><b>شلنگ تخلیه (Drain tube)</b> به نیپل پایینی تله وصل باشد و در تمام مسیر <b>شیب رو به پایین</b> داشته باشد؛ هیچ‌جا خم/تاخورده (Kink) نباشد.</li>
+    <li>سر شلنگ تخلیه <b>بالای سطح مایع</b> داخل ظرف زباله بایستد؛ نه زیر آن فرو برود و نه سطح مایع آن‌قدر بالا بیاید که سر شلنگ را بپوشاند.</li>
+    <li>ظرف زباله: <b>کوچک، دهانه‌گشاد، غیرشیشه‌ای، با پایه بزرگ و پایدار</b>، زیر دستگاه و جلوی چشم اپراتور. ظرف را مکرراً خالی کنید.</li>
+    <li><b>Vapor Vent (نیپل بالایی):</b> اگر با مایع آلی/سمی کار می‌کنید، شلنگ Vent را موازی و با شیب رو به پایین به سمت سیستم Exhaust فعال ببرید — هرگز به ظرف زباله وصلش نکنید. اگر محلول غیرسمی است، Vent را باز بگذارید.</li>
+    <li>مطمئن شوید تله از قبل پر است (مرحله بعد اگر خالی بود).</li>
+  </ol>
+</section>
+
+<section>
+  <h2><span class="n">۳</span>پر کردن تله (روش سریع، از روی سر مشعل)</h2>
+  <div class="warn" style="background:#fff8e1;border-color:#e6c200">
+    فقط وقتی شعله خاموش است و دستگاه خنک شده انجام دهید.
+  </div>
+  <ol>
+    <li>سر مشعل (Burner Head) را بردارید.</li>
+    <li>از دهانه/کالر محل سر مشعل، به‌آرامی <b>آب دیونیزه/مقطر</b> (یا همان حلال ماتریس نمونه) داخل Spray Chamber بریزید.</li>
+    <li>ریختن را ادامه دهید تا آب از شلنگ تخلیه به ظرف زباله جاری شود؛ یعنی تله پر شده است.</li>
+    <li>سر مشعل را درست و محکم سر جایش برگردانید.</li>
+    <li>قبل از جاگذاری، سطوح آب‌بندی و O-ringها تمیز و عاری از debris باشند.</li>
+  </ol>
+
+  <h3 style="color:#5b3a12;margin:18px 0 8px">سر مشعل دقیقاً چطور برداشته و جا زده می‌شود؟</h3>
+  <p>سر مشعل (Burner — در این مدل Mark 7) <b>پیچ و بست ندارد</b>؛ فقط با گردن (Neck) خودش داخل سوراخ بالای Spray Chamber نشسته، یک O-ring زیر آن آب‌بندی گاز را می‌سازد و یک پین اینترلاک (Interlock pin) آن را در راهنمای Burner Adjuster قفل می‌کند. پس برداشتنش یعنی: اول درپوش‌ها، بعد بلند کردن مستقیم رو به بالا با یک کمی چرخش.</p>
+  <div class="warn" style="background:#fff8e1;border-color:#e6c200">
+    ⏱️ بعد از کار با شعله، مشعل و اطرافش خیلی داغ می‌ماند: شعله را خاموش کنید، بگذارید کاملاً خنک شود (دفترچه حداقل حدود ۲۵ دقیقه صبر خواسته) و <b>حتماً دستکش حرارتی</b> بپوشید.
+  </div>
+  <ol>
+    <li><b>دودکش (Chimney)</b> بالای محفظه مشعل را بردارید.</li>
+    <li><b>Flame Shield</b> (صفحه/پنجره محافظ شعله، همان شیلد جلوی مشعل) را بردارید.</li>
+    <li><b>پنل جلوی محفظه نمونه (Sample Compartment Front Panel)</b> را بردارید تا خود سر مشعل دیده شود.</li>
+    <li>دستگیره‌های تنظیم ارتفاع/چرخش روی پنل (سمت چپ دستگاه) مربوط به <b>Burner Adjuster</b> هستند و سر کارِ ما نیستند؛ پیچ‌های knurled کنار مجموعه Spray Chamber را هم باز نکنید — آن‌ها نگهدارنده کل مجموعه Nebulizer/Spray Chamber هستند، نه سر مشعل.</li>
+    <li>سر مشعل را با هر دو دست از دو طرف بدنه بگیرید و <b>مستقیم رو به بالا</b> بلند کنید؛ اگر به‌خاطر O-ring کمی سفت است، هم‌زمان یک <b>چرخش ملایم</b> بدهید. به شیار (Slot) بالای مشعل ضربه نزنید و مشعل را باز نکنید — یک مجموعه سربسته است و هرگز نباید باز یا دستکاری شود.</li>
+    <li>مشعل را روی یک سطح تمیز و مقاوم به حرارت بگذارید. حالا سوراخ/کالر محل مشعل روی Spray Chamber باز است و می‌توانید طبق مراحل ۱ تا ۳ بالا آب را داخلش بریزید.</li>
+  </ol>
+  <figure>
+    <img src="img/fig4-pagecrop.png" alt="مشعل و Spray Chamber بازشده و محل O-ring مشعل">
+    <figcaption>شکل ۴ دفترچه (مجموعه بازشده): شماره ۱ همان O-ring روی گردن مشعل است که هنگام جاگذاری باید سالم، نرم و تمیز باشد و کاملاً داخل Spray Chamber بنشیند.</figcaption>
+  </figure>
+  <p><b>جا زدن مشعل (برعکس برداشتن):</b></p>
+  <ol>
+    <li>O-ring روی گردن مشعل و سطح آب‌بندی Spray Chamber را چک و تمیز کنید: O-ring باید نرم و ارتجاعی باشد، ترک/بریدگی نداشته باشد و تخت نشده باشد.</li>
+    <li>مشعل را طوری بگیرید که <b>شیار (Slot) در راستای مسیر نور</b> قرار بگیرد و پلاک هشدار روی مشعل رو به جلوی دستگاه باشد.</li>
+    <li><b>پین اینترلاک</b> زیر مشعل را با راهنمای روی Burner Adjuster هم‌راستا کنید، بعد آرام پایین بیاورید تا هم پین وارد راهنما شود و هم گردن مشعل وارد سوراخ Spray Chamber شود.</li>
+    <li>با یک چرخش ملایم، مشعل را تا آخر فشار دهید. گردن و O-ring باید <b>کاملاً داخل Spray Chamber</b> بروند و دیده نشوند؛ اگر بیرون ماندند یعنی آب‌بندی نشده و خطر نشت گاز و Flashback دارید (شعله هم به‌علت اینترلاک روشن نمی‌شود).</li>
+    <li>به‌ترتیب برعکس: پنل جلو، Flame Shield و Chimney را سر جایشان بگذارید. اگر بعد از جاگذاری شعله کج به نظر رسید، از داخل نرم‌افزار Burner Alignment/Optimization را انجام دهید.</li>
+  </ol>
+</section>
+
+<section>
+  <h2><span class="n">۴</span>تمیزکاری کامل و بازکردن مجموعه (فقط در صورت نیاز)</h2>
+  <div class="row">
+    <figure>
+      <img src="img/fig4-pagecrop.png" alt="Spray Chamber و Burner بازشده با محل O-ringها">
+      <figcaption>شکل ۴ دفترچه: مجموعه بازشده Spray Chamber و Burner — ۱) O-ring روی Burner، ۲) O-ring داخل Spray Chamber، ۳) O-ring داخل Bung.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/fig5-pagecrop.png" alt="Spray Chamber جدا شده از ورودی گاز">
+      <figcaption>شکل ۵ دفترچه: Spray Chamber جداشده از ورودی گاز — دو O-ring ورودی گاز (با شماره ۱ مشخص شده‌اند).</figcaption>
+    </figure>
+  </div>
+  <ul>
+    <li>محتویات تله ممکن است <b>سمی یا خورنده</b> باشد: دستکش و تجهیزات حفاظتی، و دفع طبق مقررات تأییدشده آزمایشگاه.</li>
+    <li>تله، شناور (Float) و شلنگ تخلیه را مرتب بشویید تا لجن (Sludge) جمع نشود؛ خصوصاً با نمونه‌های کثیف مثل روغن موتور.</li>
+    <li>در مونتاژ مجدد، هر ۵ O-ring را بررسی کنید: O-ring مشعل، O-ring داخل چمبر، O-ring درپوش (Bung) و دو O-ring ورودی گاز. O-ring آسیب‌دیده می‌تواند باعث نشت گاز و آتش‌سوزی چمبر شود.</li>
+    <li>پس از نصب، تله را با همان حلال ماتریس پر کنید (مرحله ۳).</li>
+    <li>باقی‌مانده اسید نیتریک/پرکلریک را با حلال آلی مخلوط نکنید؛ برای آنالیز پرکلریک و آلی از مجموعه جدا استفاده کنید.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="n">۵</span>حین کار و پایان روز</h2>
+  <ul>
+    <li>حین کار، مکش هوا را به حداقل برسانید و بین نمونه‌ها آب مقطر بمکید.</li>
+    <li>ظرف زباله را مرتب خالی کنید؛ سر شلنگ همیشه بالای سطح مایع بماند.</li>
+    <li><b>پایان هر روز کاری:</b> تله و Spray Chamber را خالی، شست‌وشو و دوباره پر کنید؛ ظرف زباله را خالی و بشویید؛ گازها را از رگلاتور ببندید.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="n">۶</span>اگر علامت غیرعادی دیدید</h2>
+  <table>
+    <tr><th>علامت</th><th>احتمال و اقدام</th></tr>
+    <tr><td>شعله روشن نمی‌شود</td><td>اینترلاک تله: تله خالی است، شلنگ تخلیه جانیست، یا شناور گیر کرده. تله را پر کنید و جای شلنگ‌ها را بررسی کنید؛ اینترلاک را دور نزنید.</td></tr>
+    <tr><td>صدای قل‌قل / ناپایداری شعله / موج مایع</td><td>شلنگ تخلیه تاخورده یا سر آن زیر مایع رفته، یا تله خالی/نامناسب پر شده. شعله را خاموش و مسیر را اصلاح کنید.</td></tr>
+    <tr><td>افزایش فشار داخل چمبر</td><td>ممکن است اسلات مشعل (Burner Slot) مسدود شده و سیل تله را بشکند. شعله را خاموش کنید و اسلات را طبق دفترچه تمیز کنید — هرگز با شعله روشن تمیز نکنید.</td></tr>
+    <tr><td>نشتی گاز از اطراف چمبر/مشعل</td><td>O-ring آسیب‌دیده یا کثیف بودن سطح آب‌بندی. مجموعه را باز، تمیز و O-ringها را تعویض کنید.</td></tr>
+  </table>
+</section>
+
+</main>
+<footer>
+  منبع: راهنمای کاربر Agilent سری 240/280 (صفحات Safety ‏Liquid Trap، Figure 1 و Figure 4/5 نگهداری)، بخش Replacing the Burner در Agilent 140/240/280 Service Manual (برداشتن Chimney، Flame Shield و پنل جلو، بلندکردن مستقیم مشعل با چرخش ملایم و جاگذاری با هم‌راستایی پین اینترلاک)، و SOP عملیاتی Varian AA240FS برای روش پرکردن از روی سر مشعل.
+  این صفحه آموزشی است؛ اولویت همیشه با دفترچه همان دستگاه، SpectrAA Help (دکمه F1 در نرم‌افزار) و دستورالعمل ایمنی آزمایشگاه شماست.
+</footer>
+</body>
+</html>

@@ -1,0 +1,47 @@
+Safety Practices and Hazards 
+Agilent 240/280 Series AA (including Zeeman)  
+23 
+Analysis over many years has shown that in most cases, flashbacks are 
+associated with one or more of the following points. If you experience a flashback, 
+check this list to see if any of the points are relevant, and take steps to remedy the 
+situation. 
+1 
+Keep the burner clean. Deposits must not be allowed to build up in or on the 
+burner slot because they can partially block it. Blockages can cause the 
+pressure to build up in the spray chamber and breach the seal provided by the 
+liquid trap. Alternatively, glowing particles can fall down through the slot into 
+the spray chamber and ignite the combustible gas mixture inside. 
+Be especially careful of very small deposits in the ends of the burner slot 
+because they disrupt the laminar gas flow and allow the flame to burn back 
+into the spraychamber at “Flame Off” when the gas flow is reduced. 
+The use of a hard object to brush off glowing carbon particles during flame 
+operation is not recommended because of the increased risk of knocking one 
+of the particles down the slot. 
+When using an organic solvent, a reduced uptake rate should be used to 
+restrict the amount of liquid fuel that is fed to the flame. 
+2 
+The width of the burner slot must not exceed the maximum design 
+specifications: 
+ 
+Mark 7 0.46 mm (0.0181 in) for N2O/Acetylene burner  
+ 
+Mark 7 0.54 mm (0.021 in) for Air/Acetylene burner  
+Even a small increase in width can greatly increase the possibility of a 
+flashback occurring. 
+The burner slot must be regularly cleaned according to the instructions 
+included in the ‘Maintenance’ chapter of this manual. 
+3 
+Ensure that the spray chamber and liquid trap are kept clean. 
+If dirty solutions are being analyzed (for example, engine oils), ensure that the 
+spray chamber, liquid trap, float, and drain tube are regularly cleaned and 
+flushed with a suitable solvent so that sludge does not build up in the parts. 
+4 
+Ensure that the correct O-rings are used on the burner, nebulizer block and 
+nebulizer, and that they remain undamaged. 
+Damage to O-rings in the spray chamber can result in the leakage of gas that 
+can be ignited by the flame and in turn set fire to the spray chamber. 
+Damage to O-rings in the nebulizer can allow leakage of the oxidant that can 
+reduce the total flow of gas through the burner slot and so increase the 
+possibility of a flashback occurring. Any cracked or deformed O-rings must be 
+replaced immediately.  
+Ensure O-rings are correctly seated in the spray chamber, burner and flame 

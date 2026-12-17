@@ -1,0 +1,39 @@
+Software Overview 
+48 
+Agilent 240/280 Series AA (including Zeeman) 
+The function of each button is as follows: 
+Worksheet 
+Opens the Worksheet window (see Page 48) 
+Reports 
+Opens the Reports window (see Page 49) 
+Administration 
+Opens the Administration window (see Page 50) 
+Exit 
+Shuts down the SpectrAA software. 
+Worksheet window 
+The Worksheet window allows you to develop and edit methods, sequences and 
+labels, and initiate sample analysis. 
+The worksheet is the fundamental file type for SpectrAA, containing one or more 
+methods, sample labels, sequence information, and analytical results. You can 
+load an existing worksheet or develop a new one. 
+The Worksheet window consists of four tabbed pages: Filing, Develop, Labels, and 
+Analysis. To access a particular page, click on the appropriate page tab appearing 
+under the menu bar. 
+The Filing page 
+Use the Filing page to perform basic worksheet operations such as opening, 
+saving, and closing worksheets, creating a template from a worksheet, and loading 
+worksheets. You can also view information about the worksheet currently open. If 
+you have the CFR version of the software, the Filing page enables you to apply 
+electronic signatures (approval) to the worksheet. 
+The Develop page 
+Use the Develop page to add, delete, review and modify methods, modify 
+sequence parameters, change the order of methods and copy methods to the 
+Method Library. 
+The Labels page 
+Use the Labels page to set up solution labels, weights, volumes, and dilution 
+factors and to configure SPS or PSD samplers. 
+The Analysis page 
+Use the Analysis page to control the AA and initiate analysis. Data is presented in 
+the form of a spreadsheet, with one row per sample. The sample labels are 
+displayed in the left-hand column with concentration results for each element 
+across the remaining columns. 

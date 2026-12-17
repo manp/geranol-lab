@@ -1,0 +1,35 @@
+Introduction 
+Agilent 240/280 Series AA (including Zeeman)  
+29 
+Flame instruments back view 
+ 
+ 
+ 
+ 
+ 
+Where: 
+1. Accessories serial port, such as the GTA 
+Viewing/Fume Extraction accessory 
+7. Acetylene (C2H2) gas line 
+2. USB camera cable port 
+8. Air gas line 
+3. IEEE 488 cable port  
+9. Nitrous oxide (N2O) gas line 
+4. Power cable 
+10. Air purge port 
+5. Fuse and power setting housing 
+11. SIPS pump option port 
+6. UltrAA lamp option ports 
+ 
+ 
+5 
+4 
+11 
+1 
+2 
+3 
+6 
+8 
+7 
+9 
+10 
